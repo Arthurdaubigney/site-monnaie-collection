@@ -40,3 +40,8 @@ Seules les références avec prix vérifié ET photographie Wikimedia Commons du
 
 Créez un formulaire Tally avec un champ caché `reference`, puis renseignez `NEXT_PUBLIC_TALLY_FORM_ID`.
 `TallyForm.tsx` fournit la modale (header, accueil, chaque fiche).
+
+## Alimenter le catalogue
+
+Remplir `data/import-template.csv` (une ligne par lot : prix, lien de l'archive et photographie obligatoires), puis `npm run import -- data/mon-export.csv --dry-run`.
+Pour obtenir des exports légitimes, voir `docs/demande-partenariat.md`.
