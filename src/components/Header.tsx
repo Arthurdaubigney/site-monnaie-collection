@@ -7,8 +7,8 @@ import { TallyForm } from './TallyForm';
 
 const LINKS = [
   { href: '/catalogue', label: 'Catalogue' },
-  { href: '/catalogue?objet=pieces', label: 'Pièces' },
-  { href: '/catalogue?objet=billets', label: 'Billets' },
+  { href: '/pieces', label: 'Pièces' },
+  { href: '/billets', label: 'Billets' },
   { href: '/estimation', label: 'Estimer ma monnaie' },
 ];
 

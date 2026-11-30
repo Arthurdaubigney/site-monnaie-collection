@@ -14,28 +14,28 @@ const DEFAULT: State = { q: '', cat: '', obj: '', pays: '', metal: '', from: '',
 function readUrl(initialCat?: string): State {
   const u = new URLSearchParams(typeof window === 'undefined' ? '' : window.location.search);
   return {
-    q: u.get('q') ?? '', cat: u.get('cat') ?? initialCat ?? '', obj: u.get('objet') ?? '', pays: u.get('pays') ?? '', metal: u.get('metal') ?? '',
+    q: u.get('q') ?? '', cat: u.get('cat') ?? initialCat ?? '', obj: '', pays: u.get('pays') ?? '', metal: u.get('metal') ?? '',
     from: u.get('de') ?? '', to: u.get('a') ?? '', sort: (u.get('tri') as Sort) || 'pertinence', page: Math.max(1, Number(u.get('p')) || 1),
   };
 }
 
-export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: IndexEntry[]; total: number; lockedCategory?: string }) {
+export function ArchiveCatalogue({ initial, total, lockedCategory, lockedObject }: { initial: IndexEntry[]; total: number; lockedCategory?: string; lockedObject?: 'pieces' | 'billets' }) {
   const [index, setIndex] = useState<IndexEntry[] | null>(null);
   const [error, setError] = useState(false);
-  const [st, setSt] = useState<State>({ ...DEFAULT, cat: lockedCategory ?? '' });
+  const [st, setSt] = useState<State>({ ...DEFAULT, cat: lockedCategory ?? '', obj: lockedObject ?? '' });
   const [collapsed, setCollapsed] = useState(true);
   const [debounced, setDebounced] = useState('');
   const top = useRef<HTMLDivElement>(null);
   const hydrated = useRef(false);
 
   useEffect(() => {
-    setSt(readUrl(lockedCategory));
+    setSt({ ...readUrl(lockedCategory), obj: lockedObject ?? '' });
     hydrated.current = true;
     fetch('/search-index.json')
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((d: IndexEntry[]) => setIndex(d))
       .catch(() => setError(true));
-  }, [lockedCategory]);
+  }, [lockedCategory, lockedObject]);
 
   useEffect(() => {
     const t = setTimeout(() => setDebounced(st.q), 120);
@@ -47,7 +47,6 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
     const u = new URLSearchParams();
     if (st.q) u.set('q', st.q);
     if (st.cat && !lockedCategory) u.set('cat', st.cat);
-    if (st.obj) u.set('objet', st.obj);
     if (st.pays) u.set('pays', st.pays);
     if (st.metal) u.set('metal', st.metal);
     if (st.from) u.set('de', st.from);
@@ -100,14 +99,6 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
           <label htmlFor="q">Recherche</label>
           <input id="q" className="input" type="search" placeholder="Année, pays, mot-clé…" value={st.q} onChange={(e) => set({ q: e.target.value })} autoComplete="off" />
         </div>
-        <div className="field">
-          <label htmlFor="objet">Type d’objet</label>
-          <select id="objet" className="select" value={st.obj} onChange={(e) => set({ obj: e.target.value })}>
-            <option value="">Pièces et billets</option>
-            <option value="pieces">Pièces</option>
-            <option value="billets">Billets</option>
-          </select>
-        </div>
         {!lockedCategory && (
           <div className="field">
             <label htmlFor="cat">Catégorie</label>
@@ -148,7 +139,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
             <option value="annee-desc">Année décroissante</option>
           </select>
         </div>
-        <button type="button" className="btn btn--ghost" onClick={() => setSt({ ...DEFAULT, cat: lockedCategory ?? '' })}>Réinitialiser</button>
+        <button type="button" className="btn btn--ghost" onClick={() => setSt({ ...DEFAULT, cat: lockedCategory ?? '', obj: lockedObject ?? '' })}>Réinitialiser</button>
       </form>
 
       <div>
