@@ -44,4 +44,3 @@ Créez un formulaire Tally avec un champ caché `reference`, puis renseignez `NE
 ## Alimenter le catalogue
 
 Remplir `data/import-template.csv` (une ligne par lot : prix, lien de l'archive et photographie obligatoires), puis `npm run import -- data/mon-export.csv --dry-run`.
-Pour obtenir des exports légitimes, voir `docs/demande-partenariat.md`.
