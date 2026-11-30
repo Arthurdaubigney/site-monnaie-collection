@@ -14,7 +14,7 @@ export default function Home() {
   const featured = top.slice(0, 8);
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: abs('/'), inLanguage: 'fr-FR' },
-    itemListJsonLd('Adjudications numismatiques les plus élevées', featured, '/'),
+    itemListJsonLd('Prix les plus élevés', featured, '/'),
   ];
   return (
     <>
@@ -22,18 +22,18 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow" data-enter="1">Registre d’adjudications numismatiques</p>
+            <p className="eyebrow" data-enter="1">Cote et valeur des monnaies et billets</p>
             <h1 data-enter="2">Ce que valent vraiment <em>vos pièces et billets</em>, prouvé par les ventes aux enchères</h1>
             <p className="lead" data-enter="3">
               Chaque fiche affiche la photo de l’exemplaire, le prix réellement atteint en vente, l’archive qui l’atteste et le détail technique qui explique ce prix.
             </p>
             <div className="hero-actions" data-enter="3">
-              <Link href="/archives" className="btn">Consulter les archives</Link>
+              <Link href="/catalogue" className="btn">Consulter le catalogue</Link>
               <TallyForm label="Estimation gratuite" />
             </div>
           </div>
           {lead && (
-            <Link href={`/archives/${lead.slug}`} className="hero-card card" aria-label={`Voir la fiche : ${lead.titre}`}>
+            <Link href={`/catalogue/${lead.slug}`} className="hero-card card" aria-label={`Voir la fiche : ${lead.titre}`}>
               <div className="figure">
                 {lead.imageUrl && (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -41,7 +41,7 @@ export default function Home() {
                 )}
               </div>
               <div className="meta">
-                <div><span className="tag">Adjudication à la une</span><h3 style={{ marginTop: 6 }}>{lead.titre}</h3></div>
+                <div><span className="tag">À la une</span><h3 style={{ marginTop: 6 }}>{lead.titre}</h3></div>
                 <span className="price">{eur(prixAffiche(lead))}</span>
               </div>
             </Link>
@@ -52,8 +52,8 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <div className="stats" aria-label="Chiffres du registre">
-            <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>fiches : adjudications et estimations sourcées</span></div>
-            <div className="stat"><b>{eur(s.max)}</b><span>plus haute adjudication du registre</span></div>
+            <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>fiches de valeur, toutes sourcées</span></div>
+            <div className="stat"><b>{eur(s.max)}</b><span>plus haut prix de vente constaté</span></div>
             <div className="stat"><b>{activeCategories().length}</b><span>familles de collection</span></div>
             <div className="stat"><b>100&nbsp;%</b><span>des prix reliés à une source publique</span></div>
           </div>
@@ -63,8 +63,8 @@ export default function Home() {
       <section className="section section--tint">
         <div className="wrap">
           <div className="section-head">
-            <div><p className="eyebrow">À la une</p><h2>Les plus belles adjudications</h2></div>
-            <Link href="/archives?tri=prix-desc" className="btn btn--ghost">Tout voir</Link>
+            <div><p className="eyebrow">À la une</p><h2>Les plus belles pièces et billets</h2></div>
+            <Link href="/catalogue?tri=prix-desc" className="btn btn--ghost">Tout voir</Link>
           </div>
           <div className="grid">{featured.map((a, i) => <ArchiveCard key={a.slug} e={toIndexEntry(a)} priority={i < 4} />)}</div>
         </div>
@@ -77,9 +77,9 @@ export default function Home() {
             {activeCategories().map((c) => (
               <Link key={c} href={`/categorie/${categorieSlug(c)}`} className="card">
                 <div className="card-body" style={{ padding: 26 }}>
-                  <span className="tag">{byCategorie(c).length} archive{byCategorie(c).length > 1 ? 's' : ''}</span>
+                  <span className="tag">{byCategorie(c).length} fiche{byCategorie(c).length > 1 ? 's' : ''}</span>
                   <h3 style={{ fontSize: '1.3rem' }}>{c}</h3>
-                  <p className="muted" style={{ margin: 0 }}>Voir les adjudications →</p>
+                  <p className="muted" style={{ margin: 0 }}>Voir les fiches →</p>
                 </div>
               </Link>
             ))}

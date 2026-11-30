@@ -8,9 +8,9 @@ import { SITE_NAME, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `${SITE_NAME} — Adjudications & estimations numismatiques`, template: `%s | ${SITE_NAME}` },
+  title: { default: `${SITE_NAME} — Cote et valeur des monnaies et billets`, template: `%s | ${SITE_NAME}` },
   description:
-    'Archives d’adjudications numismatiques : pièces et billets français, euros rares, monnaies de voyage, or et argent. Prix réels constatés en vente, sources vérifiables, estimation gratuite.',
+    'Catalogue des pièces et billets : pièces et billets français, euros rares, monnaies de voyage, or et argent. Prix réels constatés en vente, sources vérifiables, estimation gratuite.',
   alternates: { canonical: '/' },
   openGraph: { type: 'website', locale: 'fr_FR', siteName: SITE_NAME },
 };

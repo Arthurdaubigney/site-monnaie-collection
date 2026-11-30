@@ -8,13 +8,13 @@ const PAGE_SIZE = 24;
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 type Sort = 'pertinence' | 'prix-desc' | 'prix-asc' | 'annee-asc' | 'annee-desc';
-interface State { q: string; cat: string; pays: string; metal: string; from: string; to: string; sort: Sort; page: number }
-const DEFAULT: State = { q: '', cat: '', pays: '', metal: '', from: '', to: '', sort: 'pertinence', page: 1 };
+interface State { q: string; cat: string; obj: string; pays: string; metal: string; from: string; to: string; sort: Sort; page: number }
+const DEFAULT: State = { q: '', cat: '', obj: '', pays: '', metal: '', from: '', to: '', sort: 'pertinence', page: 1 };
 
 function readUrl(initialCat?: string): State {
   const u = new URLSearchParams(typeof window === 'undefined' ? '' : window.location.search);
   return {
-    q: u.get('q') ?? '', cat: u.get('cat') ?? initialCat ?? '', pays: u.get('pays') ?? '', metal: u.get('metal') ?? '',
+    q: u.get('q') ?? '', cat: u.get('cat') ?? initialCat ?? '', obj: u.get('objet') ?? '', pays: u.get('pays') ?? '', metal: u.get('metal') ?? '',
     from: u.get('de') ?? '', to: u.get('a') ?? '', sort: (u.get('tri') as Sort) || 'pertinence', page: Math.max(1, Number(u.get('p')) || 1),
   };
 }
@@ -47,6 +47,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
     const u = new URLSearchParams();
     if (st.q) u.set('q', st.q);
     if (st.cat && !lockedCategory) u.set('cat', st.cat);
+    if (st.obj) u.set('objet', st.obj);
     if (st.pays) u.set('pays', st.pays);
     if (st.metal) u.set('metal', st.metal);
     if (st.from) u.set('de', st.from);
@@ -68,7 +69,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
     const terms = norm(debounced).split(/\s+/).filter(Boolean);
     const from = Number(st.from) || -Infinity, to = Number(st.to) || Infinity;
     const out = data.filter((e) =>
-      (!st.cat || e.c === st.cat) && (!st.pays || e.p === st.pays) && (!st.metal || e.m === st.metal) &&
+      (!st.cat || e.c === st.cat) && (!st.obj || (st.obj === 'billets' ? e.m === 'Papier' : e.m !== 'Papier')) && (!st.pays || e.p === st.pays) && (!st.metal || e.m === st.metal) &&
       e.a >= from && e.a <= to && terms.every((t) => e.k.includes(t)));
     const cmp: Record<Sort, (a: IndexEntry, b: IndexEntry) => number> = {
       pertinence: () => 0,
@@ -76,7 +77,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
       'annee-asc': (a, b) => a.a - b.a, 'annee-desc': (a, b) => b.a - a.a,
     };
     return st.sort === 'pertinence' ? out : [...out].sort(cmp[st.sort]);
-  }, [data, debounced, st.cat, st.pays, st.metal, st.from, st.to, st.sort]);
+  }, [data, debounced, st.cat, st.obj, st.pays, st.metal, st.from, st.to, st.sort]);
 
   const pages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
   const page = Math.min(st.page, pages);
@@ -94,10 +95,18 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
       <button type="button" className="btn btn--ghost mobile-filter-btn" aria-expanded={!collapsed} onClick={() => setCollapsed((c) => !c)}>
         {collapsed ? 'Afficher la recherche et les filtres' : 'Masquer les filtres'}
       </button>
-      <form className="filters" data-collapsed={collapsed} role="search" aria-label="Rechercher dans les archives" onSubmit={(e) => e.preventDefault()}>
+      <form className="filters" data-collapsed={collapsed} role="search" aria-label="Rechercher dans le catalogue" onSubmit={(e) => e.preventDefault()}>
         <div className="field">
           <label htmlFor="q">Recherche</label>
           <input id="q" className="input" type="search" placeholder="Année, pays, mot-clé…" value={st.q} onChange={(e) => set({ q: e.target.value })} autoComplete="off" />
+        </div>
+        <div className="field">
+          <label htmlFor="objet">Type d’objet</label>
+          <select id="objet" className="select" value={st.obj} onChange={(e) => set({ obj: e.target.value })}>
+            <option value="">Pièces et billets</option>
+            <option value="pieces">Pièces</option>
+            <option value="billets">Billets</option>
+          </select>
         </div>
         {!lockedCategory && (
           <div className="field">
@@ -133,8 +142,8 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
           <label htmlFor="tri">Trier par</label>
           <select id="tri" className="select" value={st.sort} onChange={(e) => set({ sort: e.target.value as Sort })}>
             <option value="pertinence">Pertinence</option>
-            <option value="prix-desc">Prix d’adjudication décroissant</option>
-            <option value="prix-asc">Prix d’adjudication croissant</option>
+            <option value="prix-desc">Prix décroissant</option>
+            <option value="prix-asc">Prix croissant</option>
             <option value="annee-asc">Année croissante</option>
             <option value="annee-desc">Année décroissante</option>
           </select>
@@ -145,7 +154,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
       <div>
         <div className="toolbar">
           <p className="count" role="status" aria-live="polite" style={{ margin: 0 }}>
-            <strong>{(index ? results.length : total).toLocaleString('fr-FR')}</strong> archive{results.length > 1 ? 's' : ''}
+            <strong>{(index ? results.length : total).toLocaleString('fr-FR')}</strong> fiche{results.length > 1 ? 's' : ''}
             {st.q && index ? <> pour « {st.q} »</> : null}
           </p>
           {error && <p className="muted" style={{ margin: 0 }}>Recherche indisponible : affichage des premières fiches.</p>}
@@ -155,7 +164,7 @@ export function ArchiveCatalogue({ initial, total, lockedCategory }: { initial: 
             {slice.map((e, i) => <ArchiveCard key={e.s} e={e} priority={i < 4} />)}
           </div>
         ) : (
-          <p className="empty">Aucune archive ne correspond. Essayez une autre année ou retirez un filtre.</p>
+          <p className="empty">Aucune fiche ne correspond. Essayez une autre année ou retirez un filtre.</p>
         )}
         {index && pages > 1 && (
           <nav className="pager" aria-label="Pagination">

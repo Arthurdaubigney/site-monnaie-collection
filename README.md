@@ -1,4 +1,4 @@
-# Archives Numismatiques
+# Cabinet Numismatique
 
 Plateforme Next.js (App Router, TypeScript, SSG) d'archives d'adjudications numismatiques.
 Une page SEO par référence (`/archives/[slug]`), recherche instantanée, filtres, tri, pagination.

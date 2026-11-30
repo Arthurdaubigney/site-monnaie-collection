@@ -7,9 +7,9 @@ export function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div>
-            <h2>Archives Numismatiques</h2>
+            <h2>Cabinet Numismatique</h2>
             <p style={{ maxWidth: '46ch', fontSize: '.95rem' }}>
-              Registre indépendant d’adjudications numismatiques : chaque prix publié renvoie à l’archive de vente qui l’atteste.
+              Cote et valeur des pièces et billets : chaque prix publié renvoie à sa source (résultat de vente ou catalogue).
             </p>
           </div>
           <div>
@@ -23,13 +23,13 @@ export function Footer() {
           <div>
             <h2>Le site</h2>
             <ul>
-              <li><Link href="/archives">Toutes les archives</Link></li>
+              <li><Link href="/catalogue">Tout le catalogue</Link></li>
               <li><Link href="/estimation">Estimation gratuite</Link></li>
             </ul>
           </div>
         </div>
         <p className="foot-small">
-          Les prix d’adjudication sont des constats historiques et ne constituent pas une garantie de valeur. Images :
+          Les prix de vente sont des constats historiques et les estimations des cotes indicatives : aucune garantie de valeur. Images :
           Wikimedia Commons, licences libres indiquées sur chaque fiche.
         </p>
       </div>

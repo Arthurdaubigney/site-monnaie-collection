@@ -6,7 +6,7 @@ import { Thumb } from './Thumb';
 export function ArchiveCard({ e, priority = false }: { e: IndexEntry; priority?: boolean }) {
   const label = e.t.split(/\s+/)[0].slice(0, 6);
   return (
-    <Link href={`/archives/${e.s}`} className="card">
+    <Link href={`/catalogue/${e.s}`} className="card">
       <div className="card-fig">
         {e.i ? (
           <Thumb src={e.i} alt={`${e.t} — photographie`} title={e.t} label={label} priority={priority} />
@@ -18,7 +18,7 @@ export function ArchiveCard({ e, priority = false }: { e: IndexEntry; priority?:
         <span className="tag">{e.c}</span>
         <h3>{e.t}</h3>
         <div className="card-foot">
-          <span><small className="plabel">{e.y === 'e' ? 'Estimé' : 'Adjugé'}</small><br /><span className="price" style={{ fontSize: '1.25rem' }}>{eur(e.e)}</span></span>
+          <span><small className="plabel">{e.y === 'e' ? 'Estimé' : 'Vendu'}</small><br /><span className="price" style={{ fontSize: '1.25rem' }}>{eur(e.e)}</span></span>
           <small>{e.g ? `${e.g} · ` : ''}{e.a}</small>
         </div>
       </div>

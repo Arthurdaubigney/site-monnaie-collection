@@ -6,9 +6,9 @@ import { useState } from 'react';
 import { TallyForm } from './TallyForm';
 
 const LINKS = [
-  { href: '/archives', label: 'Archives' },
-  { href: '/categorie/pieces-francaises', label: 'Pièces' },
-  { href: '/categorie/billets-francais', label: 'Billets' },
+  { href: '/catalogue', label: 'Catalogue' },
+  { href: '/catalogue?objet=pieces', label: 'Pièces' },
+  { href: '/catalogue?objet=billets', label: 'Billets' },
   { href: '/estimation', label: 'Estimer ma monnaie' },
 ];
 
@@ -18,16 +18,16 @@ export function Header() {
   return (
     <header className="site-head">
       <div className="wrap">
-        <Link href="/" className="brand" aria-label="Archives Numismatiques — accueil">
+        <Link href="/" className="brand" aria-label="Cabinet Numismatique — accueil">
           <span className="brand-mark" aria-hidden="true">AN</span>
-          Archives Numismatiques
+          Cabinet Numismatique
         </Link>
         <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="nav" onClick={() => setOpen((o) => !o)}>
           {open ? 'Fermer' : 'Menu'}
         </button>
         <nav id="nav" className="nav" data-open={open} aria-label="Navigation principale">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} aria-current={path === l.href || path.startsWith(`${l.href}/`) ? 'page' : undefined} onClick={() => setOpen(false)}>
+            <Link key={l.href} href={l.href} aria-current={!l.href.includes('?') && (path === l.href || path.startsWith(`${l.href}/`)) ? 'page' : undefined} onClick={() => setOpen(false)}>
               {l.label}
             </Link>
           ))}

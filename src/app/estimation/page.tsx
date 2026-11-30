@@ -12,7 +12,7 @@ export default function Estimation() {
     <section className="section"><div className="wrap" style={{ maxWidth: 820 }}>
       <p className="eyebrow">Estimation</p>
       <h1>Estimer ma monnaie</h1>
-      <p className="lead">Photographiez l’avers et le revers à la lumière du jour, sans nettoyer l’objet. Nous comparons votre exemplaire aux adjudications archivées.</p>
+      <p className="lead">Photographiez l’avers et le revers à la lumière du jour, sans nettoyer l’objet. Nous comparons votre exemplaire aux prix constatés en vente et aux cotes du catalogue.</p>
       <h2 style={{ fontSize: '1.3rem', margin: '28px 0 10px' }}>Les détails qui font varier la valeur</h2>
       <ul className="muted" style={{ paddingLeft: '1.1em' }}>
         <li>La lettre d’atelier ou la marque d’atelier, et la date exacte</li>

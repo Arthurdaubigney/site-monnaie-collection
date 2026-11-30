@@ -15,12 +15,12 @@ type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const a = getBySlug((await params).slug);
   if (!a) return {};
-  const title = `${a.titre} : valeur & adjudication`;
+  const title = `${a.titre} : valeur & prix`;
   const description = (isEstimation(a) ? `${a.titre} : estimation ${eur(prixAffiche(a))} (état ${a.gradeReference?.toUpperCase()}). ${a.raisonTechnique}` : `${a.titre} adjugé ${eur(prixAffiche(a))}${a.grade ? ` (état ${a.grade})` : ''}. ${a.raisonTechnique}`).slice(0, 158);
   return {
     title, description,
-    alternates: { canonical: `/archives/${a.slug}` },
-    openGraph: { title, description, type: 'article', url: abs(`/archives/${a.slug}`), images: a.imageUrl ? [{ url: a.imageUrl, alt: a.imageAlt ?? a.titre }] : undefined },
+    alternates: { canonical: `/catalogue/${a.slug}` },
+    openGraph: { title, description, type: 'article', url: abs(`/catalogue/${a.slug}`), images: a.imageUrl ? [{ url: a.imageUrl, alt: a.imageAlt ?? a.titre }] : undefined },
   };
 }
 
@@ -37,14 +37,14 @@ export default async function Fiche({ params }: P) {
     ['Dimensions', c.dimensions ?? null], ['Atelier / émission', c.atelier], ['Référence catalogue', c.reference], ['État (grade)', a.grade ?? null],
     ['Enchérisseurs', a.encherisseurs ? String(a.encherisseurs) : null], ['Estimation avant vente', a.estimation ? eur(a.estimation) : null],
   ];
-  const trail = [{ name: 'Accueil', path: '/' }, { name: 'Archives', path: '/archives' }, { name: a.titre, path: `/archives/${a.slug}` }];
+  const trail = [{ name: 'Accueil', path: '/' }, { name: 'Catalogue', path: '/catalogue' }, { name: a.titre, path: `/catalogue/${a.slug}` }];
   return (
     <article className="wrap">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([productJsonLd(a), faqJsonLd(a), breadcrumbJsonLd(trail)]) }} />
       <nav className="crumbs" aria-label="Fil d’Ariane">
         <ol>
           <li><Link href="/">Accueil</Link></li>
-          <li><Link href="/archives">Archives</Link></li>
+          <li><Link href="/catalogue">Catalogue</Link></li>
           <li><Link href={`/categorie/${categorieSlug(a.categorie)}`}>{a.categorie}</Link></li>
         </ol>
       </nav>
@@ -60,10 +60,10 @@ export default async function Fiche({ params }: P) {
         </div>
         <div>
           <p className="eyebrow">{a.categorie}</p>
-          <h1>{a.titre}<span className="h1-sub">{est ? 'Valeur & Estimation' : 'Valeur & Adjudication'}</span></h1>
+          <h1>{a.titre}<span className="h1-sub">{est ? 'Valeur & Estimation' : 'Valeur & Prix de vente'}</span></h1>
           <div className="verdict">
             <span className="big">{eur(prixAffiche(a))}</span>
-            <span>{est ? `Estimation catalogue, état ${GRADES[a.gradeReference ?? '']?.split(' ')[0] ?? a.gradeReference}` : `Prix d’adjudication constaté${vente ? ` le ${vente}` : ''}`}</span>
+            <span>{est ? `Estimation catalogue, état ${GRADES[a.gradeReference ?? '']?.split(' ')[0] ?? a.gradeReference}` : `Prix de vente constaté${vente ? ` le ${vente}` : ''}`}</span>
             <small>Source : <a href={a.urlSource} rel="noopener nofollow">{a.sourceAdjudication}</a>{a.lot ? ` — lot ${a.lot}` : ''}</small>
           </div>
           {est && a.estimations && (
@@ -90,7 +90,7 @@ export default async function Fiche({ params }: P) {
       </section>
       {rel.length > 0 && (
         <section style={{ paddingBottom: 72 }} aria-labelledby="rel-t">
-          <h2 id="rel-t" style={{ marginBottom: 24 }}>Archives proches</h2>
+          <h2 id="rel-t" style={{ marginBottom: 24 }}>Fiches proches</h2>
           <div className="grid">{rel.map((e) => <ArchiveCard key={e.s} e={e} />)}</div>
         </section>
       )}

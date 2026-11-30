@@ -1,8 +1,8 @@
 import type { Adjudication } from '@/types/adjudication';
 import { eur, isEstimation, prixAffiche } from './data';
 
-export const SITE_NAME = 'Archives Numismatiques';
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.exemple-archives-numismatiques.fr').replace(/\/$/, '');
+export const SITE_NAME = 'Cabinet Numismatique';
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.exemple-cabinet-numismatique.fr').replace(/\/$/, '');
 export const abs = (path: string) => `${SITE_URL}${path}`;
 
 export function faqFor(a: Adjudication) {
@@ -11,7 +11,7 @@ export function faqFor(a: Adjudication) {
       q: isEstimation(a) ? `Quelle est la valeur de « ${a.titre} » ?` : `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
       r: isEstimation(a)
         ? `Le catalogue Numista estime ce type à ${eur(prixAffiche(a))} en état ${a.gradeReference?.toUpperCase()}. Il s’agit d’une cote indicative, pas d’un prix constaté en vente.`
-        : `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été adjugé ${eur(prixAffiche(a))}. Source : ${a.sourceAdjudication}.`,
+        : `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été vendu ${eur(prixAffiche(a))}. Source : ${a.sourceAdjudication}.`,
     },
     {
       q: 'Pourquoi le prix varie-t-il d’un exemplaire à l’autre ?',
@@ -30,7 +30,7 @@ export function productJsonLd(a: Adjudication) {
   return {
     '@context': 'https://schema.org',
     '@type': ['Product', 'IndividualProduct'],
-    '@id': abs(`/archives/${a.slug}`),
+    '@id': abs(`/catalogue/${a.slug}`),
     name: a.titre,
     description: a.raisonTechnique,
     sku: a.id,
@@ -47,7 +47,7 @@ export function productJsonLd(a: Adjudication) {
     ],
     subjectOf: {
       '@type': 'WebPage',
-      name: isEstimation(a) ? `Estimation catalogue — ${a.sourceAdjudication}` : `Archive d'adjudication — ${a.sourceAdjudication}`,
+      name: isEstimation(a) ? `Estimation catalogue — ${a.sourceAdjudication}` : `Résultat de vente — ${a.sourceAdjudication}`,
       url: a.urlSource,
     },
     // Prix constaté en vente (archive) : offre historique. Une estimation de catalogue n'est pas une offre : aucune balise `offers`.
@@ -88,7 +88,7 @@ export function itemListJsonLd(name: string, items: Adjudication[], path: string
     itemListElement: items.map((a, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      url: abs(`/archives/${a.slug}`),
+      url: abs(`/catalogue/${a.slug}`),
       name: a.titre,
     })),
   };
