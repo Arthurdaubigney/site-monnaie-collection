@@ -9,8 +9,7 @@ const LINKS = [
   { href: '/archives', label: 'Archives' },
   { href: '/categorie/pieces-francaises', label: 'Pièces' },
   { href: '/categorie/billets-francais', label: 'Billets' },
-  { href: '/estimation', label: 'Estimer ma pièce' },
-  { href: '/methodologie', label: 'Méthodologie' },
+  { href: '/estimation', label: 'Estimer ma monnaie' },
 ];
 
 export function Header() {

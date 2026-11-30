@@ -32,10 +32,9 @@ Colonnes CSV : voir l'en-tête de `scripts/import-data.js`. Images : Wikimedia C
 
 ## Jeu de données initial
 
-86 références issues des archives publiques e-auctions de cgb.fr (clôtures 2018 à 2024). Chaque lot a été
+31 références issues des archives publiques e-auctions de cgb.fr (clôtures 2018 à 2024). Chaque lot a été
 recoupé (numéro de lot et prix identiques à la liste de vente) ; prix hors frais acheteur.
-31 fiches ont une photographie Wikimedia Commons du **type** décrit ; les autres affichent « Photographie à venir »
-tant qu'une image strictement correspondante n'est pas trouvée.
+Seules les références avec prix vérifié ET photographie Wikimedia Commons du **type** décrit sont publiées.
 
 ## Tally
 

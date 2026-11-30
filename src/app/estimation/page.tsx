@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { EstimationCta } from '@/components/EstimationCta';
 
 export const metadata: Metadata = {
-  title: 'Estimation gratuite de pièces et billets',
+  title: 'Estimer ma monnaie : estimation gratuite',
   description: 'Soumettez les photos de vos pièces ou billets : estimation numismatique gratuite et confidentielle, sans engagement.',
   alternates: { canonical: '/estimation' },
 };
@@ -11,7 +11,7 @@ export default function Estimation() {
   return (
     <section className="section"><div className="wrap" style={{ maxWidth: 820 }}>
       <p className="eyebrow">Estimation</p>
-      <h1>Faire estimer une pièce ou un billet</h1>
+      <h1>Estimer ma monnaie</h1>
       <p className="lead">Photographiez l’avers et le revers à la lumière du jour, sans nettoyer l’objet. Nous comparons votre exemplaire aux adjudications archivées.</p>
       <h2 style={{ fontSize: '1.3rem', margin: '28px 0 10px' }}>Les détails qui font varier la valeur</h2>
       <ul className="muted" style={{ paddingLeft: '1.1em' }}>

@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { byCategorie, categorieSlug, eur, getAll, stats } from '@/lib/data';
-import { CATEGORIES } from '@/types/adjudication';
+import { activeCategories, byCategorie, categorieSlug, eur, getAll, stats } from '@/lib/data';
 import { toIndexEntry } from '@/lib/index-entry';
 import { ArchiveCard } from '@/components/ArchiveCard';
 import { TallyForm } from '@/components/TallyForm';
@@ -55,7 +54,7 @@ export default function Home() {
           <div className="stats" aria-label="Chiffres du registre">
             <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>archives d’adjudication sourcées</span></div>
             <div className="stat"><b>{eur(s.max)}</b><span>plus haut prix du registre</span></div>
-            <div className="stat"><b>{CATEGORIES.length}</b><span>grandes familles de collection</span></div>
+            <div className="stat"><b>{activeCategories().length}</b><span>familles de collection</span></div>
             <div className="stat"><b>100&nbsp;%</b><span>des prix reliés à une archive publique</span></div>
           </div>
         </div>
@@ -73,9 +72,9 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap">
-          <div className="section-head"><div><p className="eyebrow">Parcourir</p><h2>Cinq familles de collection</h2></div></div>
+          <div className="section-head"><div><p className="eyebrow">Parcourir</p><h2>Les familles de collection</h2></div></div>
           <div className="grid">
-            {CATEGORIES.map((c) => (
+            {activeCategories().map((c) => (
               <Link key={c} href={`/categorie/${categorieSlug(c)}`} className="card">
                 <div className="card-body" style={{ padding: 26 }}>
                   <span className="tag">{byCategorie(c).length} archive{byCategorie(c).length > 1 ? 's' : ''}</span>

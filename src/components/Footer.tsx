@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { CATEGORIES } from '@/types/adjudication';
-import { categorieSlug } from '@/lib/data';
+import { activeCategories, categorieSlug } from '@/lib/data';
 
 export function Footer() {
   return (
@@ -16,7 +15,7 @@ export function Footer() {
           <div>
             <h2>Catalogue</h2>
             <ul>
-              {CATEGORIES.map((c) => (
+              {activeCategories().map((c) => (
                 <li key={c}><Link href={`/categorie/${categorieSlug(c)}`}>{c}</Link></li>
               ))}
             </ul>
@@ -26,7 +25,6 @@ export function Footer() {
             <ul>
               <li><Link href="/archives">Toutes les archives</Link></li>
               <li><Link href="/estimation">Estimation gratuite</Link></li>
-              <li><Link href="/methodologie">Sources &amp; méthodologie</Link></li>
             </ul>
           </div>
         </div>

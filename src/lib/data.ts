@@ -24,6 +24,9 @@ export function categorieFromSlug(slug: string): Categorie | undefined {
   return CATEGORIES.find((c) => categorieSlug(c) === slug);
 }
 
+/** Catégories qui contiennent au moins une fiche publiée. */
+export const activeCategories = (): Categorie[] => CATEGORIES.filter((c) => all.some((a) => a.categorie === c));
+
 export function byCategorie(c: Categorie): Adjudication[] {
   return all.filter((a) => a.categorie === c);
 }

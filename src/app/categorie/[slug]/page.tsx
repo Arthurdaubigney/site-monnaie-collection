@@ -1,13 +1,12 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { CATEGORIES } from '@/types/adjudication';
-import { byCategorie, categorieFromSlug, categorieSlug } from '@/lib/data';
+import { activeCategories, byCategorie, categorieFromSlug, categorieSlug } from '@/lib/data';
 import { toIndexEntry } from '@/lib/index-entry';
 import { ArchiveCatalogue } from '@/components/ArchiveCatalogue';
 import { breadcrumbJsonLd, itemListJsonLd } from '@/lib/seo';
 
 export const dynamicParams = false;
-export const generateStaticParams = () => CATEGORIES.map((c) => ({ slug: categorieSlug(c) }));
+export const generateStaticParams = () => activeCategories().map((c) => ({ slug: categorieSlug(c) }));
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const c = categorieFromSlug((await params).slug);
