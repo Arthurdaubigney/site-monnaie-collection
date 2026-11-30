@@ -24,10 +24,12 @@ export function EstimationTicker({ items }: { items: TickerItem[] }) {
           <Link href={`/catalogue/${it.slug}`} tabIndex={hidden ? -1 : undefined} className="ticker-item">
             {it.image && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={it.image.replace(/\/960px-/, '/250px-')} alt="" width={44} height={44} loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+              <img src={it.image.replace(/\/960px-/, '/250px-')} alt="" width={112} height={112} loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
             )}
-            <span className="ticker-title">{it.titre}</span>
-            <span className="ticker-price">{it.min === it.max ? eur(it.max) : `${eur(it.min)} – ${eur(it.max)}`}</span>
+            <span className="ticker-text">
+              <span className="ticker-title">{it.titre}</span>
+              <span className="ticker-price">{it.min === it.max ? eur(it.max) : `${eur(it.min)} – ${eur(it.max)}`}</span>
+            </span>
           </Link>
         </li>
       ))}
@@ -37,7 +39,8 @@ export function EstimationTicker({ items }: { items: TickerItem[] }) {
     <section className="ticker" aria-label="Estimations de pièces et billets courants" data-paused={paused}>
       <div className="wrap ticker-head">
         <p className="ticker-lead">
-          <strong>Dans un tiroir, une boîte à chaussures ou un héritage :</strong> voici ce que valent des pièces et billets que l’on retrouve souvent à la maison.
+          <strong>Estimations de référence</strong>
+          Fourchettes de valeur, selon l’état de conservation, pour des pièces et billets courants en France.
         </p>
         <div className="ticker-actions">
           <TallyForm label="Faire estimer les miens" />
