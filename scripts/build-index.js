@@ -13,7 +13,7 @@ const norm = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
 function build() {
   const data = JSON.parse(fs.readFileSync(path.join(root, 'src/data/adjudications.json'), 'utf8'));
   const index = data.map((a) => ({
-    s: a.slug, t: a.titre, c: a.categorie, p: a.pays, a: a.annee, e: a.prixAdjudication, i: cardImage(a.imageUrl),
+    s: a.slug, t: a.titre, c: a.categorie, p: a.pays, a: a.annee, e: a.type === 'estimation' ? a.prixEstime : a.prixAdjudication, ...(a.type === 'estimation' ? { y: 'e' } : {}), i: cardImage(a.imageUrl),
     m: a.caracteristiques.metal, g: a.grade || null,
     k: norm([a.titre, a.pays, a.annee, a.caracteristiques.metal, a.caracteristiques.reference, a.categorie, a.grade || ''].join(' ')),
   }));

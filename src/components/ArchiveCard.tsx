@@ -18,7 +18,7 @@ export function ArchiveCard({ e, priority = false }: { e: IndexEntry; priority?:
         <span className="tag">{e.c}</span>
         <h3>{e.t}</h3>
         <div className="card-foot">
-          <span className="price" style={{ fontSize: '1.25rem' }}>{eur(e.e)}</span>
+          <span><small className="plabel">{e.y === 'e' ? 'Estimé' : 'Adjugé'}</small><br /><span className="price" style={{ fontSize: '1.25rem' }}>{eur(e.e)}</span></span>
           <small>{e.g ? `${e.g} · ` : ''}{e.a}</small>
         </div>
       </div>

@@ -33,8 +33,16 @@ export interface Adjudication {
   categorie: Categorie;
   pays: string;
   annee: number;
-  /** Montant en euros constaté en vente (hors frais acheteur quand la source l'indique). */
-  prixAdjudication: number;
+  /** `adjudication` : prix constaté en vente. `estimation` : cote indicative d'un catalogue (Numista), jamais présentée comme une vente. */
+  type?: 'adjudication' | 'estimation';
+  /** Montant en euros constaté en vente (hors frais acheteur quand la source l'indique). Absent pour une estimation. */
+  prixAdjudication?: number;
+  /** Estimation par état de conservation, en euros (f, vf, xf, au, unc…). */
+  estimations?: Record<string, number>;
+  /** Grade qui sert de prix d'appel pour l'estimation (ex. « xf »). */
+  gradeReference?: string;
+  prixEstime?: number;
+  numistaId?: number;
   /** Estimation basse publiée avant la vente, en euros (optionnelle). */
   estimation?: number | null;
   sourceAdjudication: string;
@@ -69,5 +77,6 @@ export interface IndexEntry {
   i: string | null; // image
   m: string; // métal
   g?: string | null; // grade
+  y?: 'e'; // présent si le prix est une estimation
   k: string; // texte de recherche normalisé (titre, pays, année, métal, référence…)
 }

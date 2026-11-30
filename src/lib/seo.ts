@@ -1,5 +1,5 @@
 import type { Adjudication } from '@/types/adjudication';
-import { eur } from './data';
+import { eur, isEstimation, prixAffiche } from './data';
 
 export const SITE_NAME = 'Archives Numismatiques';
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.exemple-archives-numismatiques.fr').replace(/\/$/, '');
@@ -8,8 +8,10 @@ export const abs = (path: string) => `${SITE_URL}${path}`;
 export function faqFor(a: Adjudication) {
   const qa = [
     {
-      q: `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
-      r: `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été adjugé ${eur(a.prixAdjudication)}. Source : ${a.sourceAdjudication}.`,
+      q: isEstimation(a) ? `Quelle est la valeur de « ${a.titre} » ?` : `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
+      r: isEstimation(a)
+        ? `Le catalogue Numista estime ce type à ${eur(prixAffiche(a))} en état ${a.gradeReference?.toUpperCase()}. Il s’agit d’une cote indicative, pas d’un prix constaté en vente.`
+        : `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été adjugé ${eur(prixAffiche(a))}. Source : ${a.sourceAdjudication}.`,
     },
     {
       q: 'Pourquoi le prix varie-t-il d’un exemplaire à l’autre ?',
@@ -45,18 +47,22 @@ export function productJsonLd(a: Adjudication) {
     ],
     subjectOf: {
       '@type': 'WebPage',
-      name: `Archive d'adjudication — ${a.sourceAdjudication}`,
+      name: isEstimation(a) ? `Estimation catalogue — ${a.sourceAdjudication}` : `Archive d'adjudication — ${a.sourceAdjudication}`,
       url: a.urlSource,
     },
-    // Prix constaté en vente (archive) : exposé comme offre historique, non comme annonce de vente.
-    offers: {
-      '@type': 'Offer',
-      price: a.prixAdjudication,
-      priceCurrency: 'EUR',
-      availability: 'https://schema.org/SoldOut',
-      ...(a.dateVente ? { priceValidUntil: a.dateVente } : {}),
-      url: a.urlSource,
-    },
+    // Prix constaté en vente (archive) : offre historique. Une estimation de catalogue n'est pas une offre : aucune balise `offers`.
+    ...(isEstimation(a)
+      ? {}
+      : {
+          offers: {
+            '@type': 'Offer',
+            price: a.prixAdjudication,
+            priceCurrency: 'EUR',
+            availability: 'https://schema.org/SoldOut',
+            ...(a.dateVente ? { priceValidUntil: a.dateVente } : {}),
+            url: a.urlSource,
+          },
+        }),
   };
 }
 

@@ -34,7 +34,7 @@ Colonnes CSV : voir l'en-tête de `scripts/import-data.js`. Images : Wikimedia C
 
 31 références issues des archives publiques e-auctions de cgb.fr (clôtures 2018 à 2024). Chaque lot a été
 recoupé (numéro de lot et prix identiques à la liste de vente) ; prix hors frais acheteur.
-Seules les références avec prix vérifié ET photographie Wikimedia Commons du **type** décrit sont publiées.
+Deux types de fiches : **adjudications** (archives cgb.fr) et **estimations** (cote indicative du catalogue Numista, par état de conservation, clairement distinguées). Seules les références avec prix vérifié ET photographie Wikimedia Commons du **type** décrit sont publiées.
 
 ## Tally
 

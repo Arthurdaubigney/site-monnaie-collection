@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { activeCategories, byCategorie, categorieSlug, eur, getAll, stats } from '@/lib/data';
+import { activeCategories, byCategorie, categorieSlug, eur, getAll, isEstimation, prixAffiche, stats } from '@/lib/data';
 import { toIndexEntry } from '@/lib/index-entry';
 import { ArchiveCard } from '@/components/ArchiveCard';
 import { TallyForm } from '@/components/TallyForm';
@@ -9,8 +9,8 @@ import { itemListJsonLd, abs, SITE_NAME } from '@/lib/seo';
 export default function Home() {
   const all = getAll();
   const s = stats();
-  const top = [...all].sort((a, b) => b.prixAdjudication - a.prixAdjudication);
-  const lead = top.find((a) => a.imageUrl) ?? top[0]; // plus haute adjudication illustrée par une photographie
+  const top = [...all].sort((a, b) => prixAffiche(b) - prixAffiche(a));
+  const lead = top.find((a) => a.imageUrl && !isEstimation(a)) ?? top[0]; // plus haute adjudication illustrée par une photographie
   const featured = top.slice(0, 8);
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: abs('/'), inLanguage: 'fr-FR' },
@@ -42,7 +42,7 @@ export default function Home() {
               </div>
               <div className="meta">
                 <div><span className="tag">Adjudication à la une</span><h3 style={{ marginTop: 6 }}>{lead.titre}</h3></div>
-                <span className="price">{eur(lead.prixAdjudication)}</span>
+                <span className="price">{eur(prixAffiche(lead))}</span>
               </div>
             </Link>
           )}
@@ -52,10 +52,10 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <div className="stats" aria-label="Chiffres du registre">
-            <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>archives d’adjudication sourcées</span></div>
-            <div className="stat"><b>{eur(s.max)}</b><span>plus haut prix du registre</span></div>
+            <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>fiches : adjudications et estimations sourcées</span></div>
+            <div className="stat"><b>{eur(s.max)}</b><span>plus haute adjudication du registre</span></div>
             <div className="stat"><b>{activeCategories().length}</b><span>familles de collection</span></div>
-            <div className="stat"><b>100&nbsp;%</b><span>des prix reliés à une archive publique</span></div>
+            <div className="stat"><b>100&nbsp;%</b><span>des prix reliés à une source publique</span></div>
           </div>
         </div>
       </section>

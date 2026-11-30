@@ -39,6 +39,11 @@ export function related(a: Adjudication, n = 4): Adjudication[] {
     .slice(0, n);
 }
 
+export const isEstimation = (a: Adjudication): boolean => a.type === 'estimation';
+/** Prix affiché : adjudication constatée, ou estimation catalogue. */
+export const prixAffiche = (a: Adjudication): number => (isEstimation(a) ? a.prixEstime ?? 0 : a.prixAdjudication ?? 0);
+export const GRADES: Record<string, string> = { g: 'Usé (G)', vg: 'Très abîmé (VG)', f: 'Abîmé (F)', vf: 'TB (VF)', xf: 'TTB (XF)', au: 'SUP (AU)', unc: 'SPL/Neuf (UNC)' };
+
 export const eur = (n: number): string =>
   new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: n % 1 ? 2 : 0 }).format(n);
 
@@ -51,9 +56,10 @@ export const dateFr = (iso?: string | null): string | null => {
 };
 
 export function stats() {
-  const prices = all.map((a) => a.prixAdjudication);
+  const prices = all.filter((a) => !isEstimation(a)).map((a) => prixAffiche(a));
   return {
     total: all.length,
+    adjudications: prices.length,
     max: prices.length ? Math.max(...prices) : 0,
     categories: CATEGORIES.map((c) => ({ nom: c, slug: categorieSlug(c), n: byCategorie(c).length })),
   };
