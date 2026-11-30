@@ -941,7 +941,7 @@
       "diametre": 21,
       "dimensions": null,
       "atelier": null,
-      "reference": "Franc 2014 535/2 ; Franc 2014 535 ; KM 857"
+      "reference": "Le Franc 535/2 ; KM 857 ; Wikidata Q3560164"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_Francs_1908_MarianneL_RoosterR.jpg",
@@ -976,7 +976,7 @@
       "diametre": 21,
       "dimensions": null,
       "atelier": "Paris (A)",
-      "reference": "KM 781.1 ; Franc 2023 531/15 ; Franc 2014 531"
+      "reference": "KM 781.1 ; Le Franc 531/15"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1859,_NM225.jpg",
@@ -1010,7 +1010,7 @@
       "diametre": 21,
       "dimensions": null,
       "atelier": "Paris (A)",
-      "reference": "Franc 2014 532/13 ; KM 801.1 ; Franc 2014 532"
+      "reference": "Le Franc 532/13 ; KM 801.1 ; Fr 585"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1866,_NM232.jpg",
@@ -1040,11 +1040,11 @@
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20_francs_or_1848.jpg/960px-20_francs_or_1848.jpg",
     "caracteristiques": {
       "metal": "Or 900‰",
-      "poids": 6.45161,
+      "poids": 6.45,
       "diametre": 21,
       "dimensions": null,
       "atelier": "Paris (A)",
-      "reference": "Franc 2014 528/1 ; Franc 2014 528 ; KM 757"
+      "reference": "Le Franc 528/1 ; KM 757"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_1848.jpg",
@@ -1075,15 +1075,15 @@
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Napol%C3%A9on_III_100_francs_or_1857_A.jpg/960px-Napol%C3%A9on_III_100_francs_or_1857_A.jpg",
     "caracteristiques": {
       "metal": "Or 900‰",
-      "poids": 32.25806,
+      "poids": 32.26,
       "diametre": 35,
       "dimensions": null,
       "atelier": "Paris (A)",
-      "reference": "Franc 2014 550/4 ; KM 786.1 ; Franc 2014 550"
+      "reference": "Le Franc 550/4 ; KM 786.1"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_III_100_francs_or_1857_A.jpg",
-    "imageCredit": "Désiré-Albert Barre — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageCredit": "Creator:Désiré-Albert Barre — CC BY-SA 4.0 (Wikimedia Commons)",
     "imageAlt": "100 francs Napoléon III (Tête nue) — 1857 : photographie du type de pièce décrit"
   },
   {
@@ -1116,7 +1116,7 @@
       "diametre": 41,
       "dimensions": null,
       "atelier": null,
-      "reference": "Franc 2014 427/6 ; KM 941.1 ; Franc 2014 426-427"
+      "reference": "Le Franc 427/6 ; KM 941.1 ; Gadoury 882"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:50_French_francs_Hercule_de_Dupr%C3%A9_1978_F427-6_obverse.png",
@@ -1150,7 +1150,7 @@
       "diametre": 37,
       "dimensions": null,
       "atelier": "Lille (W)",
-      "reference": "KM 749.13 ; KM 749 ; Franc 2014 324"
+      "reference": "KM 749.13 ; Le Franc 324 ; Gadoury 678"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:Louis-Philippe_Ier_5_francs_1841_at_BB.jpg",
@@ -1187,7 +1187,7 @@
       "diametre": 23,
       "dimensions": null,
       "atelier": null,
-      "reference": "Franc 2014 217/22 ; KM 844.1 ; Franc 2014 217"
+      "reference": "Le Franc 217/22 ; KM 844.1 ; Gadoury 467"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:F120_1_franc_Semeuse_1916_(19267889405).jpg",
@@ -1220,7 +1220,7 @@
       "diametre": null,
       "dimensions": "120 x 78 mm",
       "atelier": "Banque de France",
-      "reference": "Fay 20/16 ; P 127c ; Fay 20"
+      "reference": "Fayette 20/16 ; Pick 127c"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:France_50_francs_Le_Verrier_01.jpg",
@@ -1254,12 +1254,324 @@
       "diametre": null,
       "dimensions": "140 x 75 mm",
       "atelier": "Banque de France",
-      "reference": "P 151a ; Fay 66/01 ; Fay 66"
+      "reference": "Pick 151a ; Fayette 66/01"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:20francs-debussy.jpg",
     "imageCredit": "Banque de France — Copyrighted free use (Wikimedia Commons)",
     "imageAlt": "20 francs Debussy — 1980 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-7366-42103",
+    "slug": "20-francs-louis-xviii-buste-nu-1819-n7366",
+    "titre": "20 francs Louis XVIII (buste nu) — 1819",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1819,
+    "type": "estimation",
+    "estimations": {
+      "f": 651,
+      "vf": 651,
+      "xf": 651,
+      "au": 707,
+      "unc": 1159
+    },
+    "gradeReference": "xf",
+    "prixEstime": 651,
+    "sourceAdjudication": "Numista — catalogue (type n°7366, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/7366",
+    "numistaId": 7366,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1819, atelier Paris (A). Tirage : 2 349 150 exemplaires. Le prix dépend de l'état de conservation : de 651 € à 1 159 € selon le grade (F 651 €, TB 651 €, TTB 651 €, SUP 707 €, SPL/NEUF 1 159 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/20_francs_or_Louis_XVIII.jpg/960px-20_francs_or_Louis_XVIII.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 6.45,
+      "diametre": 21,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "KM 712.1 ; Le Franc 519"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Louis_XVIII.jpg",
+    "imageCredit": "Cgb — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "20 francs Louis XVIII (buste nu) — 1819 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-7999-431437",
+    "slug": "20-francs-charles-x-1828-n7999",
+    "titre": "20 francs Charles X — 1828",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1828,
+    "type": "estimation",
+    "estimations": {
+      "vf": 694,
+      "xf": 773,
+      "au": 871
+    },
+    "gradeReference": "xf",
+    "prixEstime": 773,
+    "sourceAdjudication": "Numista — catalogue (type n°7999, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/7999",
+    "numistaId": 7999,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1828, atelier Paris (A). Tirage : 278 428 exemplaires. Le prix dépend de l'état de conservation : de 694 € à 871 € selon le grade (TB 694 €, TTB 773 €, SUP 871 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20_francs_or_Charles_X.jpg/960px-20_francs_or_Charles_X.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 6.45,
+      "diametre": 21,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "KM 726.1 ; Le Franc 520"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Charles_X.jpg",
+    "imageCredit": "cgb.fr — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "20 francs Charles X — 1828 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-8001-91890",
+    "slug": "20-francs-louis-philippe-i-type-domard-tete-lauree-1847-n8001",
+    "titre": "20 francs Louis-Philippe I (Type Domard, tête laurée) — 1847",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1847,
+    "type": "estimation",
+    "estimations": {
+      "vf": 589,
+      "xf": 589,
+      "au": 684,
+      "unc": 809
+    },
+    "gradeReference": "xf",
+    "prixEstime": 589,
+    "sourceAdjudication": "Numista — catalogue (type n°8001, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/8001",
+    "numistaId": 8001,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1847, atelier Paris (A). Tirage : 284 497 exemplaires. Le prix dépend de l'état de conservation : de 589 € à 809 € selon le grade (TB 589 €, TTB 589 €, SUP 684 €, SPL/NEUF 809 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20_francs_or_Louis-Philippe%2C1847.jpg/960px-20_francs_or_Louis-Philippe%2C1847.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 6.45,
+      "diametre": 21,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "KM 750.1 ; Le Franc 527"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Louis-Philippe,1847.jpg",
+    "imageCredit": "cgb — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "20 francs Louis-Philippe I (Type Domard, tête laurée) — 1847 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-356585-772433",
+    "slug": "10-francs-napoleon-iii-tete-nue-grand-module-1856-n356585",
+    "titre": "10 francs - Napoléon III (Tête nue, grand module) — 1856",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1856,
+    "type": "estimation",
+    "estimations": {
+      "vg": 318,
+      "f": 318,
+      "vf": 318,
+      "xf": 322,
+      "au": 336
+    },
+    "gradeReference": "xf",
+    "prixEstime": 322,
+    "sourceAdjudication": "Numista — catalogue (type n°356585, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/356585",
+    "numistaId": 356585,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1856, atelier Paris (A). Tirage : 10 774 115 exemplaires. Le prix dépend de l'état de conservation : de 318 € à 336 € selon le grade (TB- 318 €, F 318 €, TB 318 €, TTB 322 €, SUP 336 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Avers_10_francs_Napol%C3%A9on_III_Or_%28T%C3%AAte_nue%29.png",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 3.23,
+      "diametre": 19,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 506/3 ; KM 784.3"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Avers_10_francs_Napol%C3%A9on_III_Or_(T%C3%AAte_nue).png",
+    "imageCredit": "Jacques-Jean Barre — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "10 francs - Napoléon III (Tête nue, grand module) — 1856 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-6007-47587",
+    "slug": "10-francs-coq-marianne-1906-n6007",
+    "titre": "10 francs Coq (Marianne) — 1906",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1906,
+    "type": "estimation",
+    "estimations": {
+      "f": 308,
+      "vf": 342,
+      "xf": 342,
+      "au": 383
+    },
+    "gradeReference": "xf",
+    "prixEstime": 342,
+    "sourceAdjudication": "Numista — catalogue (type n°6007, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/6007",
+    "numistaId": 6007,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1906. Tirage : 3 665 353 exemplaires. Le prix dépend de l'état de conservation : de 308 € à 383 € selon le grade (F 308 €, TB 342 €, TTB 342 €, SUP 383 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Marianne-Coq-1906-10_F-2.jpg/960px-Marianne-Coq-1906-10_F-2.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 3.23,
+      "diametre": 19,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Le Franc 509/7 ; KM 846 ; Gadoury 1017"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Marianne-Coq-1906-10_F-2.jpg",
+    "imageCredit": "Петров Эдуард — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageAlt": "10 francs Coq (Marianne) — 1906 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-1183-5429",
+    "slug": "5-francs-napoleon-iii-tete-nue-1856-n1183",
+    "titre": "5 francs Napoléon III (tête nue) — 1856",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1856,
+    "type": "estimation",
+    "estimations": {
+      "vg": 31,
+      "f": 31,
+      "vf": 38,
+      "xf": 85
+    },
+    "gradeReference": "xf",
+    "prixEstime": 85,
+    "sourceAdjudication": "Numista — catalogue (type n°1183, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/1183",
+    "numistaId": 1183,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1856, atelier Paris (A). Tirage : 4 678 445 exemplaires. Le prix dépend de l'état de conservation : de 31 € à 85 € selon le grade (TB- 31 €, F 31 €, TB 38 €, TTB 85 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Pi%C3%A8ce_de_5_francs_en_argent_de_Napol%C3%A9on_III%2C_1856%2C_NM2442.jpg/960px-Pi%C3%A8ce_de_5_francs_en_argent_de_Napol%C3%A9on_III%2C_1856%2C_NM2442.jpg",
+    "caracteristiques": {
+      "metal": "Argent 900‰",
+      "poids": 25,
+      "diametre": 37,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "KM 782.1 ; Le Franc 330 ; Gadoury 734"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_5_francs_en_argent_de_Napol%C3%A9on_III,_1856,_NM2442.jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "5 francs Napoléon III (tête nue) — 1856 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-684-5540",
+    "slug": "20-francs-turin-1929-n684",
+    "titre": "20 francs Turin — 1929",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1929,
+    "type": "estimation",
+    "estimations": {
+      "g": 16,
+      "vg": 16,
+      "f": 16,
+      "vf": 18,
+      "xf": 20,
+      "au": 21
+    },
+    "gradeReference": "xf",
+    "prixEstime": 20,
+    "sourceAdjudication": "Numista — catalogue (type n°684, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/684",
+    "numistaId": 684,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1929. Tirage : 3 234 436 exemplaires. Le prix dépend de l'état de conservation : de 16 € à 21 € selon le grade (B 16 €, TB- 16 €, F 16 €, TB 18 €, TTB 20 €, SUP 21 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20_francs_Turin_Avers.png",
+    "caracteristiques": {
+      "metal": "Argent 680‰",
+      "poids": 20,
+      "diametre": 35,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Le Franc 400/2 ; Gadoury 852 ; KM 879"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_Turin_Avers.png",
+    "imageCredit": "Kos — Public domain (Wikimedia Commons)",
+    "imageAlt": "20 francs Turin — 1929 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-1178-5374",
+    "slug": "2-francs-ceres-iiie-republique-avec-legende-1887-n1178",
+    "titre": "2 francs Cérès (IIIe République, avec légende) — 1887",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1887,
+    "type": "estimation",
+    "estimations": {
+      "vg": 8,
+      "f": 12,
+      "vf": 16,
+      "xf": 22,
+      "au": 31
+    },
+    "gradeReference": "xf",
+    "prixEstime": 22,
+    "sourceAdjudication": "Numista — catalogue (type n°1178, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/1178",
+    "numistaId": 1178,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1887, atelier Paris (A). Tirage : 2 342 903 exemplaires. Le prix dépend de l'état de conservation : de 8 € à 31 € selon le grade (TB- 8 €, F 12 €, TB 16 €, TTB 22 €, SUP 31 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/F178_IIIe_R%C3%A9publique_1887_A_2_francs_%2817900414798%29.jpg/960px-F178_IIIe_R%C3%A9publique_1887_A_2_francs_%2817900414798%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 835‰",
+      "poids": 10,
+      "diametre": 27,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 265/13 ; KM 817.1 ; Gadoury 530"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:F178_IIIe_R%C3%A9publique_1887_A_2_francs_(17900414798).jpg",
+    "imageCredit": "CC BY 2.0 (Wikimedia Commons)",
+    "imageAlt": "2 francs Cérès (IIIe République, avec légende) — 1887 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-1173-5309",
+    "slug": "1-franc-ceres-iiie-republique-1895-n1173",
+    "titre": "1 franc Cérès (IIIe République) — 1895",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1895,
+    "type": "estimation",
+    "estimations": {
+      "vg": 6,
+      "f": 7,
+      "vf": 9,
+      "xf": 12,
+      "au": 27,
+      "unc": 91
+    },
+    "gradeReference": "xf",
+    "prixEstime": 12,
+    "sourceAdjudication": "Numista — catalogue (type n°1173, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/1173",
+    "numistaId": 1173,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1895, atelier Paris (A). Tirage : 3 200 000 exemplaires. Le prix dépend de l'état de conservation : de 6 € à 91 € selon le grade (TB- 6 €, F 7 €, TB 9 €, TTB 12 €, SUP 27 €, SPL/NEUF 91 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/F163_IIIR%C3%A9publiqueCeres_1895A_1franc_1_%2816769872969%29.jpg/960px-F163_IIIR%C3%A9publiqueCeres_1895A_1franc_1_%2816769872969%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 835‰",
+      "poids": 5,
+      "diametre": 23,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "KM 822.1 ; Le Franc 216 ; Gadoury 465"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:F163_IIIR%C3%A9publiqueCeres_1895A_1franc_1_(16769872969).jpg",
+    "imageCredit": "CC BY 2.0 (Wikimedia Commons)",
+    "imageAlt": "1 franc Cérès (IIIe République) — 1895 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-206018-510513",
@@ -1288,7 +1600,7 @@
       "diametre": null,
       "dimensions": "180 x 92 mm",
       "atelier": "Banque de France",
-      "reference": "P 94a ; Fay 26/44 ; P 94"
+      "reference": "Pick 94a ; Fayette 26/44 ; BDF 193903"
     },
     "verification": "verifie",
     "imagePage": "https://commons.wikimedia.org/wiki/File:France_100_Francs-1941.jpg",

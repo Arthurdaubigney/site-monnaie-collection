@@ -3,7 +3,9 @@ import { activeCategories, byCategorie, categorieSlug, eur, getAll, isEstimation
 import { toIndexEntry } from '@/lib/index-entry';
 import { ArchiveCard } from '@/components/ArchiveCard';
 import { TallyForm } from '@/components/TallyForm';
+import { Thumb } from '@/components/Thumb';
 import { EstimationCta } from '@/components/EstimationCta';
+import { EstimationTicker, type TickerItem } from '@/components/EstimationTicker';
 import { itemListJsonLd, abs, SITE_NAME } from '@/lib/seo';
 
 export default function Home() {
@@ -12,6 +14,13 @@ export default function Home() {
   const top = [...all].sort((a, b) => prixAffiche(b) - prixAffiche(a));
   const lead = top.find((a) => a.imageUrl && !isEstimation(a)) ?? top[0]; // plus haute adjudication illustrée par une photographie
   const featured = top.slice(0, 8);
+  // Bandeau : estimations de pièces et billets que l'on retrouve couramment à la maison (cotes Numista, avec photo)
+  const ticker: TickerItem[] = all
+    .filter((a) => isEstimation(a) && a.estimations && a.imageUrl)
+    .map((a) => {
+      const v = Object.values(a.estimations as Record<string, number>);
+      return { slug: a.slug, titre: a.titre.replace(/\s+—\s+\d{4}$/, ''), min: Math.min(...v), max: Math.max(...v), image: a.imageUrl };
+    });
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: abs('/'), inLanguage: 'fr-FR' },
     itemListJsonLd('Prix les plus élevés', featured, '/'),
@@ -23,9 +32,9 @@ export default function Home() {
         <div className="wrap hero-grid">
           <div>
             <p className="eyebrow" data-enter="1">Cote et valeur des monnaies et billets</p>
-            <h1 data-enter="2">Ce que valent vraiment <em>vos pièces et billets</em>, prouvé par les ventes aux enchères</h1>
+            <h1 data-enter="2">Ce que valent vraiment <em>vos pièces et billets</em></h1>
             <p className="lead" data-enter="3">
-              Chaque fiche affiche la photo de l’exemplaire, le prix réellement atteint en vente, l’archive qui l’atteste et le détail technique qui explique ce prix.
+              Chaque fiche affiche la photo, le prix de vente constaté ou l’estimation, la source et le détail technique qui explique ce prix.
             </p>
             <div className="hero-actions" data-enter="3">
               <Link href="/catalogue" className="btn">Consulter le catalogue</Link>
@@ -35,10 +44,7 @@ export default function Home() {
           {lead && (
             <Link href={`/catalogue/${lead.slug}`} className="hero-card card" aria-label={`Voir la fiche : ${lead.titre}`}>
               <div className="figure">
-                {lead.imageUrl && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={lead.imageUrl} alt={lead.imageAlt ?? lead.titre} title={lead.titre} width={640} height={480} loading="eager" />
-                )}
+                {lead.imageUrl && <Thumb src={lead.imageUrl} alt={lead.imageAlt ?? lead.titre} title={lead.titre} label={lead.titre.split(/\s+/)[0].slice(0, 6)} priority />}
               </div>
               <div className="meta">
                 <div><span className="tag">À la une</span><h3 style={{ marginTop: 6 }}>{lead.titre}</h3></div>
@@ -48,6 +54,8 @@ export default function Home() {
           )}
         </div>
       </section>
+
+      <EstimationTicker items={ticker} />
 
       <section className="section">
         <div className="wrap">
