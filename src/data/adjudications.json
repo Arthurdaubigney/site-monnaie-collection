@@ -2486,6 +2486,74 @@
     "imageAlt": "1 souverain Victoria (\"young head\", armoiries) — 1842 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-11287-90593",
+    "slug": "1-piastre-de-commerce-type-2-1899-n11287",
+    "titre": "1 piastre de commerce (type 2) — 1899",
+    "categorie": "Or & Argent",
+    "pays": "Indochine",
+    "annee": 1899,
+    "type": "estimation",
+    "estimations": {
+      "vf": 35,
+      "xf": 57,
+      "au": 90,
+      "unc": 135
+    },
+    "gradeReference": "xf",
+    "prixEstime": 57,
+    "sourceAdjudication": "Numista — catalogue (type n°11287, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/11287",
+    "numistaId": 11287,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1899, atelier United States Mint of San Francisco. Tirage : 4 681 000 exemplaires. Le prix dépend de l'état de conservation : de 35 € à 135 € selon le grade (TB 35 €, TTB 57 €, SUP 90 €, SPL/NEUF 135 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/1_piastre_Indochine_1899Ms.png/960px-1_piastre_Indochine_1899Ms.png",
+    "caracteristiques": {
+      "metal": "Argent 900‰ (Copper .100)",
+      "poids": 27,
+      "diametre": 39,
+      "dimensions": null,
+      "atelier": "United States Mint of San Francisco",
+      "reference": "KM 5a.1 ; Lec 281 ; Schön 8"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_piastre_Indochine_1899Ms.png",
+    "imageCredit": "VuBrain — CC0 (Wikimedia Commons)",
+    "imageAlt": "1 piastre de commerce (type 2) — 1899 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-11287-63181",
+    "slug": "1-piastre-de-commerce-type-2-1925-n11287",
+    "titre": "1 piastre de commerce (type 2) — 1925",
+    "categorie": "Or & Argent",
+    "pays": "Indochine",
+    "annee": 1925,
+    "type": "estimation",
+    "estimations": {
+      "vf": 60,
+      "xf": 63,
+      "au": 159,
+      "unc": 384
+    },
+    "gradeReference": "xf",
+    "prixEstime": 63,
+    "sourceAdjudication": "Numista — catalogue (type n°11287, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/11287",
+    "numistaId": 11287,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1925, atelier United States Mint of San Francisco. Tirage : 2 882 000 exemplaires. Le prix dépend de l'état de conservation : de 60 € à 384 € selon le grade (TB 60 €, TTB 63 €, SUP 159 €, SPL/NEUF 384 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/1_Piastre_of_Indochine_1925.png/960px-1_Piastre_of_Indochine_1925.png",
+    "caracteristiques": {
+      "metal": "Argent 900‰ (Copper .100)",
+      "poids": 27,
+      "diametre": 39,
+      "dimensions": null,
+      "atelier": "United States Mint of San Francisco",
+      "reference": "KM 5a.1 ; Lec 301 ; Schön 8"
+    },
+    "verification": "verifie",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_Piastre_of_Indochine_1925.png",
+    "imageCredit": "Windrain — CC0 (Wikimedia Commons)",
+    "imageAlt": "1 piastre de commerce (type 2) — 1925 : photographie du type de pièce décrit"
+  },
+  {
     "id": "numista-206018-510513",
     "slug": "100-francs-sully-type-1939-1941-n206018",
     "titre": "100 francs Sully (type 1939) — 1941",
