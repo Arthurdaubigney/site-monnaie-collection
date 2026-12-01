@@ -113,7 +113,7 @@ function validate(a, line) {
   } else if (!(a.prixAdjudication > 0)) e.push('« prixAdjudication » absent ou non numérique — aucune estimation inventée n’est acceptée');
   if (a.urlSource && !/^https?:\/\//.test(a.urlSource)) e.push('« urlSource » doit être une URL http(s)');
   if (!a.imageUrl) e.push('« imageUrl » manquante : une fiche n’est publiée qu’avec prix vérifié ET photographie');
-  if (a.imageUrl && !/^https:\/\/(upload|thumb|commons)\.wikimedia\.org\//.test(a.imageUrl))
+  if (a.imageUrl && !/^https:\/\/((upload|thumb|commons)\.wikimedia\.org|images\.metmuseum\.org)\//.test(a.imageUrl))
     e.push('« imageUrl » : seules les images Wikimedia Commons / libres sont acceptées');
   if (a.dateVente && !/^\d{4}-\d{2}-\d{2}$/.test(a.dateVente)) e.push('« dateVente » doit être au format AAAA-MM-JJ');
   return e.map((m) => `ligne ${line} : ${m}`);
