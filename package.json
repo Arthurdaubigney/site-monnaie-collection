@@ -13,7 +13,9 @@
     "prebuild": "node scripts/build-index.js",
     "index": "node scripts/build-index.js",
     "commons": "node scripts/commons-lookup.js",
-    "images": "node scripts/fetch-images.js"
+    "images": "node scripts/fetch-images.js",
+    "video": "bash scripts/prepare-video.sh",
+    "poster": "node scripts/make-poster.js"
   },
   "engines": {
     "node": ">=20"

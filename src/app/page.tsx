@@ -6,6 +6,7 @@ import { ArchiveCard } from '@/components/ArchiveCard';
 import { CoinImage } from '@/components/CoinImage';
 import { TallyForm } from '@/components/TallyForm';
 import { EstimationCta } from '@/components/EstimationCta';
+import { HeroMedia } from '@/components/HeroMedia';
 import { EstimationTicker, type TickerItem } from '@/components/EstimationTicker';
 import { itemListJsonLd, abs, SITE_NAME } from '@/lib/seo';
 
@@ -34,8 +35,9 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <section className="hero">
+        <HeroMedia />
         <div className="wrap hero-grid">
-          <div>
+          <div className="hero-copy">
             <p className="eyebrow" data-enter="1">Cote et valeur des monnaies et billets</p>
             <h1 data-enter="2">Ce que valent vraiment <em>vos pièces et billets</em></h1>
             <p className="lead" data-enter="3">

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { TallyForm } from './TallyForm';
 
 const LINKS = [
@@ -15,8 +15,15 @@ const LINKS = [
 export function Header() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 24);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, []);
   return (
-    <header className="site-head">
+    <header className="site-head" data-scrolled={scrolled}>
       <div className="wrap">
         <Link href="/" className="brand" aria-label="Cabinet Numismatique — accueil">
           <span className="brand-mark" aria-hidden="true">AN</span>
