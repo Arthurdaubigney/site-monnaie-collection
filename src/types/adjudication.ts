@@ -78,5 +78,6 @@ export interface IndexEntry {
   m: string; // métal
   g?: string | null; // grade
   y?: 'e'; // présent si le prix est une estimation
+  eg?: string[]; // états disponibles (tb, ttb, sup, neuf, usé)
   k: string; // texte de recherche normalisé (titre, pays, année, métal, référence…)
 }

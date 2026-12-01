@@ -1,12 +1,18 @@
 import type { MetadataRoute } from 'next';
 import { activeCategories, categorieSlug, getAll } from '@/lib/data';
+import { pageParams, pageUrl, scopeFor, scopeForCategory } from '@/lib/scopes';
 import { SITE_URL } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
+  const lists = [scopeFor('catalogue'), scopeFor('pieces'), scopeFor('billets'), ...activeCategories().flatMap((c) => scopeForCategory(categorieSlug(c)) ?? [])];
   return [
-    ...['', '/catalogue', '/pieces', '/billets', '/estimation'].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now, priority: p ? 0.7 : 1 })),
-    ...activeCategories().map((c) => ({ url: `${SITE_URL}/categorie/${categorieSlug(c)}`, lastModified: now, priority: 0.8 })),
-    ...getAll().map((a) => ({ url: `${SITE_URL}/catalogue/${a.slug}`, lastModified: a.dateVente ? new Date(a.dateVente) : now, priority: 0.6 })),
+    { url: SITE_URL, lastModified: now, priority: 1 },
+    { url: `${SITE_URL}/estimation`, lastModified: now, priority: 0.8 },
+    ...lists.flatMap((s) => [
+      { url: `${SITE_URL}${s.path}`, lastModified: now, priority: 0.8 },
+      ...pageParams(s).map((p) => ({ url: `${SITE_URL}${pageUrl(s, Number(p.n))}`, lastModified: now, priority: 0.5 })),
+    ]),
+    ...getAll().map((a) => ({ url: `${SITE_URL}/catalogue/${a.slug}`, lastModified: a.dateVente ? new Date(a.dateVente) : now, priority: 0.7 })),
   ];
 }

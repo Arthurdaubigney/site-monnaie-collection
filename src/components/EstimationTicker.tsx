@@ -1,8 +1,10 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { TallyForm } from './TallyForm';
+import { eur } from '@/lib/format';
 
 export interface TickerItem {
   slug: string;
@@ -12,36 +14,58 @@ export interface TickerItem {
   image: string | null;
 }
 
-const eur = (n: number) => new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
-
-/** Bandeau défilant d'estimations : pause au survol, au focus et via le bouton (WCAG 2.2.2). */
+/**
+ * Bandeau d'estimations. La liste n'existe qu'UNE fois, dans le HTML serveur comme dans le DOM final (aucun contenu dupliqué).
+ * Pause au survol, au focus et via le bouton (WCAG 2.2.2) ; sans JavaScript ou avec « réduire les animations », la liste reste défilable à la main.
+ */
 export function EstimationTicker({ items }: { items: TickerItem[] }) {
   const [paused, setPaused] = useState(false);
-  const row = (hidden: boolean) => (
-    <ul className="ticker-row" aria-hidden={hidden || undefined}>
-      {items.map((it) => (
-        <li key={it.slug}>
-          <Link href={`/catalogue/${it.slug}`} tabIndex={hidden ? -1 : undefined} className="ticker-item">
-            {it.image && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={it.image.replace(/\/960px-/, '/250px-')} alt="" width={112} height={112} loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
-            )}
-            <span className="ticker-text">
-              <span className="ticker-title">{it.titre}</span>
-              <span className="ticker-price">{it.min === it.max ? eur(it.max) : `${eur(it.min)} – ${eur(it.max)}`}</span>
-            </span>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
+  const [loop, setLoop] = useState(false);
+  const track = useRef<HTMLDivElement>(null);
+  const pausedRef = useRef(false);
+  const hoverRef = useRef(false);
+  pausedRef.current = paused;
+
+  // Défilement continu avec UNE seule liste : le premier élément sorti de l'écran est replacé en fin de liste (aucune copie du contenu).
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const el = track.current;
+    const list = el?.querySelector('ul');
+    if (!el || !list) return;
+    let offset = 0, last = performance.now(), raf = 0;
+    setLoop(true);
+    const step = (now: number) => {
+      const dt = Math.min(now - last, 64);
+      last = now;
+      if (!pausedRef.current && !hoverRef.current && !document.hidden) {
+        offset -= (dt / 1000) * 42;
+        const first = list.firstElementChild as HTMLElement | null;
+        if (first) {
+          const w = first.getBoundingClientRect().width + 16;
+          if (-offset >= w) { list.appendChild(first); offset += w; }
+        }
+        el.style.transform = `translate3d(${offset}px,0,0)`;
+      }
+      raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    const on = () => { hoverRef.current = true; };
+    const off = () => { hoverRef.current = false; };
+    const vp = el.parentElement!;
+    vp.addEventListener('mouseenter', on); vp.addEventListener('mouseleave', off); vp.addEventListener('focusin', on); vp.addEventListener('focusout', off);
+    return () => {
+      cancelAnimationFrame(raf); el.style.transform = ''; setLoop(false);
+      vp.removeEventListener('mouseenter', on); vp.removeEventListener('mouseleave', off); vp.removeEventListener('focusin', on); vp.removeEventListener('focusout', off);
+    };
+  }, []);
+
   return (
-    <section className="ticker" aria-label="Estimations de pièces et billets courants" data-paused={paused}>
+    <section className="ticker" aria-labelledby="ticker-title" data-paused={paused} data-loop={loop}>
       <div className="wrap ticker-head">
-        <p className="ticker-lead">
-          <strong>Estimations de référence</strong>
-          Fourchettes de valeur, selon l’état de conservation, pour des pièces et billets courants en France.
-        </p>
+        <div className="ticker-lead">
+          <h2 id="ticker-title">Estimations de référence</h2>
+          <p>Fourchettes de valeur, selon l’état de conservation, pour des pièces et billets courants en France.</p>
+        </div>
         <div className="ticker-actions">
           <TallyForm label="Faire estimer les miens" />
           <button type="button" className="ticker-pause" aria-pressed={paused} onClick={() => setPaused((p) => !p)}>
@@ -49,10 +73,21 @@ export function EstimationTicker({ items }: { items: TickerItem[] }) {
           </button>
         </div>
       </div>
-      <div className="ticker-viewport" tabIndex={0} role="region" aria-label="Défilement des estimations (faire défiler à la main possible)">
-        <div className="ticker-track">
-          {row(false)}
-          {row(true)}
+      <div className="ticker-viewport" tabIndex={0} role="region" aria-label="Estimations de référence, défilement horizontal">
+        <div className="ticker-track" ref={track}>
+          <ul className="ticker-row">
+            {items.map((it) => (
+              <li key={it.slug}>
+                <Link href={`/catalogue/${it.slug}`} className="ticker-item">
+                  {it.image && <Image src={it.image} alt="" width={112} height={112} sizes="112px" />}
+                  <span className="ticker-text">
+                    <span className="ticker-title">{it.titre}</span>
+                    <span className="ticker-price">{it.min === it.max ? eur(it.max) : `${eur(it.min)} – ${eur(it.max)}`}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
       <p className="wrap ticker-note">Estimations indicatives selon l’état, issues du catalogue Numista. Elles ne garantissent pas un prix de vente.</p>

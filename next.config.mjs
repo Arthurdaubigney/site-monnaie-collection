@@ -2,7 +2,14 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  images: { unoptimized: true },
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 31536000,
+    remotePatterns: [
+      { protocol: 'https', hostname: 'upload.wikimedia.org' },
+      { protocol: 'https', hostname: 'thumb.wikimedia.org' },
+    ],
+  },
   async redirects() {
     return [
       { source: '/archives', destination: '/catalogue', permanent: true },

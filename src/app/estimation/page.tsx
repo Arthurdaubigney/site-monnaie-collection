@@ -1,26 +1,43 @@
 import type { Metadata } from 'next';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { EstimationCta } from '@/components/EstimationCta';
+import { abs, breadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Estimer ma monnaie : estimation gratuite',
-  description: 'Soumettez les photos de vos pièces ou billets : estimation numismatique gratuite et confidentielle, sans engagement.',
+  title: 'Estimer ma monnaie : estimation gratuite de pièces et billets',
+  description: 'Estimation gratuite et confidentielle de vos pièces et billets : envoyez des photos de l’avers et du revers, recevez une réponse personnalisée sans engagement.',
   alternates: { canonical: '/estimation' },
 };
 
+const STEPS = [
+  { t: 'Photographiez', d: 'L’avers et le revers (recto et verso d’un billet), à la lumière du jour, sans nettoyer l’objet.' },
+  { t: 'Envoyez', d: 'Remplissez le formulaire en une minute : photos, année si vous la connaissez, quelques mots sur l’origine.' },
+  { t: 'Recevez', d: 'Une réponse personnalisée, comparée aux prix de vente constatés et aux cotes du catalogue. Sans engagement.' },
+];
+
 export default function Estimation() {
+  const trail = [{ name: 'Accueil', href: '/' }, { name: 'Estimer ma monnaie', href: '/estimation' }];
   return (
-    <section className="section"><div className="wrap" style={{ maxWidth: 820 }}>
-      <p className="eyebrow">Estimation</p>
-      <h1>Estimer ma monnaie</h1>
-      <p className="lead">Photographiez l’avers et le revers à la lumière du jour, sans nettoyer l’objet. Nous comparons votre exemplaire aux prix constatés en vente et aux cotes du catalogue.</p>
-      <h2 style={{ fontSize: '1.3rem', margin: '28px 0 10px' }}>Les détails qui font varier la valeur</h2>
+    <section className="section"><div className="wrap" style={{ maxWidth: 860 }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(trail.map((t) => ({ name: t.name, path: t.href })))) }} />
+      <Breadcrumbs trail={trail} />
+      <header className="page-head" style={{ paddingBottom: 24 }}>
+        <p className="eyebrow">Estimation gratuite</p>
+        <h1>Estimer ma monnaie</h1>
+        <p className="lead">Pièces, billets, héritage ou trouvaille : faites estimer vos monnaies gratuitement et en toute confidentialité.</p>
+      </header>
+      <EstimationCta />
+      <h2 style={{ margin: '56px 0 20px' }}>Comment ça marche</h2>
+      <ol className="steps">
+        {STEPS.map((s, i) => (<li key={s.t}><span className="step-n" aria-hidden="true">{i + 1}</span><div><h3>{s.t}</h3><p>{s.d}</p></div></li>))}
+      </ol>
+      <h2 style={{ margin: '56px 0 12px' }}>Les détails qui font varier la valeur</h2>
       <ul className="muted" style={{ paddingLeft: '1.1em' }}>
         <li>La lettre d’atelier ou la marque d’atelier, et la date exacte</li>
         <li>La signature, l’alphabet et le numéro de série (billets)</li>
         <li>L’état de conservation : un nettoyage ou un pli peuvent diviser le prix</li>
         <li>Les variétés de coin et les erreurs de frappe</li>
       </ul>
-      <EstimationCta />
     </div></section>
   );
 }

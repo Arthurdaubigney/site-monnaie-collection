@@ -1,4 +1,5 @@
 import raw from '@/data/adjudications.json';
+import images from '@/data/images.json';
 import { CATEGORIES, type Adjudication, type Categorie } from '@/types/adjudication';
 
 const all = raw as unknown as Adjudication[];
@@ -44,16 +45,7 @@ export const isEstimation = (a: Adjudication): boolean => a.type === 'estimation
 export const prixAffiche = (a: Adjudication): number => (isEstimation(a) ? a.prixEstime ?? 0 : a.prixAdjudication ?? 0);
 export const GRADES: Record<string, string> = { g: 'Usé (G)', vg: 'Très abîmé (VG)', f: 'Abîmé (F)', vf: 'TB (VF)', xf: 'TTB (XF)', au: 'SUP (AU)', unc: 'SPL/Neuf (UNC)' };
 
-export const eur = (n: number): string =>
-  new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: n % 1 ? 2 : 0 }).format(n);
-
-export const dateFr = (iso?: string | null): string | null => {
-  if (!iso) return null;
-  const d = new Date(`${iso}T12:00:00Z`);
-  return Number.isNaN(d.getTime())
-    ? null
-    : new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d);
-};
+export { eur, dateFr } from './format';
 
 export function stats() {
   const prices = all.filter((a) => !isEstimation(a)).map((a) => prixAffiche(a));
@@ -63,4 +55,36 @@ export function stats() {
     max: prices.length ? Math.max(...prices) : 0,
     categories: CATEGORIES.map((c) => ({ nom: c, slug: categorieSlug(c), n: byCategorie(c).length })),
   };
+}
+
+const manifest = images as Record<string, string>;
+/** Image servie depuis notre domaine (rapatriée par scripts/fetch-images.js), sinon l'URL Commons d'origine. */
+export const imgSrc = (url: string | null | undefined): string | null => (url ? manifest[url] ?? url : null);
+
+/** États normalisés pour le filtre « état » (grades de vente et grades d'estimation confondus). */
+export const GRADE_BUCKETS = [
+  { id: 'use', label: 'Usé / abîmé' },
+  { id: 'tb', label: 'TB (très beau)' },
+  { id: 'ttb', label: 'TTB (très très beau)' },
+  { id: 'sup', label: 'SUP (superbe)' },
+  { id: 'neuf', label: 'SPL / Neuf' },
+] as const;
+
+export function gradeBucket(g: string): string | null {
+  const x = g.toLowerCase().replace(/[^a-z]/g, '');
+  if (['g', 'vg', 'f', 'b', 'tbm'].includes(x)) return 'use';
+  if (['vf'].includes(x)) return 'tb';
+  if (['xf'].includes(x)) return 'ttb';
+  if (['au'].includes(x)) return  'sup';
+  if (['unc'].includes(x)) return 'neuf';
+  if (/neuf|spl|fdc|unc|bu|prneuf/.test(x)) return 'neuf';
+  if (/^sup/.test(x)) return 'sup';
+  if (/^ttb/.test(x)) return 'ttb';
+  if (/^tb/.test(x)) return 'tb';
+  return null;
+}
+
+export function gradesOf(a: Adjudication): string[] {
+  const src = isEstimation(a) && a.estimations ? Object.keys(a.estimations) : a.grade ? [a.grade] : [];
+  return [...new Set(src.map(gradeBucket).filter((x): x is string => !!x))];
 }

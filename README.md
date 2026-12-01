@@ -44,3 +44,8 @@ Créez un formulaire Tally avec un champ caché `reference`, puis renseignez `NE
 ## Alimenter le catalogue
 
 Remplir `data/import-template.csv` (une ligne par lot : prix, lien de l'archive et photographie obligatoires), puis `npm run import -- data/mon-export.csv --dry-run`.
+
+## Images et SEO
+
+`npm run images` (scripts/fetch-images.js) rapatrie les photos Commons dans `public/img/` ; elles sont servies en AVIF/WebP par `next/image`.
+Définir `NEXT_PUBLIC_SITE_URL` (domaine final) pour les canonical, le sitemap et les données structurées.

@@ -1,15 +1,15 @@
+import Image from 'next/image';
 import Link from 'next/link';
-import { eur } from '@/lib/data';
+import { eur } from '@/lib/format';
 import type { IndexEntry } from '@/types/adjudication';
-import { Thumb } from './Thumb';
 
-export function ArchiveCard({ e, priority = false }: { e: IndexEntry; priority?: boolean }) {
+export function ArchiveCard({ e }: { e: IndexEntry }) {
   const label = e.t.split(/\s+/)[0].slice(0, 6);
   return (
     <Link href={`/catalogue/${e.s}`} className="card">
       <div className="card-fig">
         {e.i ? (
-          <Thumb src={e.i} alt={`${e.t} — photographie`} title={e.t} label={label} priority={priority} />
+          <Image src={e.i} alt={`${e.t} — photographie`} title={e.t} fill sizes="(max-width: 600px) 90vw, (max-width: 1000px) 45vw, 280px" className="cover" />
         ) : (
           <span className="noimg"><span className="ring" aria-hidden="true">{label}</span>Photographie à venir</span>
         )}

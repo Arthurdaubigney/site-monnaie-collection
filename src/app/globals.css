@@ -65,7 +65,7 @@ p { margin: 0 0 1em; }
 .btn--ghost:hover { background: var(--ink); color: #fff; }
 
 /* En-tête */
-.site-head { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.site-head { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 1px solid var(--line); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font: 600 1.15rem/1 var(--serif); color: var(--ink); }
 .brand-mark { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--bronze); display: grid; place-items: center; color: var(--bronze-ink); font-size: .8rem; letter-spacing: .02em; }
@@ -218,7 +218,8 @@ p { margin: 0 0 1em; }
 .ticker { background: var(--ink); color: #fff; padding: 28px 0 18px; border-bottom: 1px solid #2c3d5a; }
 .ticker-head { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 20px; }
 .ticker-lead { margin: 0; max-width: 62ch; color: #d6dcea; font-size: 1rem; }
-.ticker-lead strong { color: #f1dfb4; font-family: var(--serif); font-size: 1.35rem; display: block; margin-bottom: 4px; }
+.ticker-lead h2 { color: #f1dfb4; font-size: 1.5rem; margin-bottom: 6px; }
+.ticker-lead p { margin: 0; }
 .ticker-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .ticker-pause { min-height: 44px; padding: 0 16px; background: transparent; color: #fff; border: 1px solid #5b6b87; font: 600 .85rem var(--sans); cursor: pointer; border-radius: var(--radius); transition: background var(--duration-quick), border-color var(--duration-quick); }
 .ticker-pause:hover { background: #1b3157; border-color: #f1dfb4; }
@@ -240,3 +241,77 @@ p { margin: 0 0 1em; }
   .ticker-track { animation: none; }
   .ticker-pause { display: none; }
 }
+
+
+/* ===== Refonte premium : espace, typographie, mise en valeur des photos ===== */
+:root { --wrap: 1240px; }
+body { font-size: 17px; line-height: 1.65; font-feature-settings: 'kern', 'liga'; text-rendering: optimizeLegibility; }
+h1 { font-size: clamp(2.2rem, 5.2vw, 4rem); letter-spacing: -0.02em; line-height: 1.05; }
+h2 { letter-spacing: -0.015em; }
+.section { padding: clamp(72px, 10vw, 128px) 0; }
+.lead { color: var(--ink-2); }
+.cover { object-fit: contain; padding: 14px; }
+.card-fig, .hero-card .figure, .fiche-fig .frame { position: relative; }
+.card-fig { background: radial-gradient(circle at 50% 40%, #fff, var(--paper-2)); }
+.card { border-radius: 4px; }
+.card-title { font-size: 1.15rem; margin-top: 6px; }
+.family { padding: 30px; gap: 10px; }
+.family h3 { font-size: 1.5rem; }
+.h-sm { font-size: 1.15rem; margin: 30px 0 8px; }
+
+/* Hero */
+.hero { padding: clamp(56px, 9vw, 120px) 0 clamp(56px, 8vw, 104px); }
+.hero-grid { grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 7vw, 96px); }
+.hero-card { padding: 16px; box-shadow: 0 40px 80px -48px rgba(15, 30, 54, .5); }
+.hero-card .figure { aspect-ratio: 1 / 1; background: radial-gradient(circle at 50% 40%, #fff, var(--paper-2)); }
+.hero-card .cover { padding: 22px; }
+.hero-proof { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 28px 0 0; padding: 0; color: var(--ink-2); font-size: .92rem; }
+.hero-proof li::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 9px; background: var(--bronze); border-radius: 50%; vertical-align: middle; }
+.page-head { padding: 12px 0 40px; max-width: 760px; }
+.page-head h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); }
+.page-head .lead { margin: 16px 0 0; }
+
+/* Fiche */
+.fiche { gap: clamp(32px, 6vw, 88px); padding: 36px 0 80px; }
+.fiche-fig { padding: 20px; box-shadow: 0 40px 80px -56px rgba(15, 30, 54, .55); }
+.fiche-fig .frame { background: radial-gradient(circle at 50% 40%, #fff, var(--paper-2)); }
+.fiche-fig .cover { padding: 28px; }
+.verdict { border-radius: 4px; }
+
+/* Pagination serveur (liens) */
+.pager-link { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: #fff; font: 600 .95rem var(--sans); color: var(--ink); text-decoration: none; border-radius: var(--radius); transition: background var(--duration-quick), transform var(--duration-quick); }
+.pager-link:hover { background: var(--paper-3); }
+.pager-link[aria-current='page'] { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* Bandeau : liste unique, copie décorative ajoutée par le navigateur */
+.ticker-viewport { overflow-x: auto; scrollbar-width: thin; }
+.ticker[data-loop='true'] .ticker-viewport { overflow: hidden; }
+.ticker-track { animation: none; }
+.ticker[data-loop='true'] .ticker-track { will-change: transform; }
+.ticker-item img { width: 112px; height: 112px; }
+.ticker-pause { display: inline-flex; align-items: center; }
+.ticker:not([data-loop='true']) .ticker-pause { display: none; }
+
+/* Barre d'action mobile : l'estimation reste visible */
+.cta-bar { display: none; }
+@media (max-width: 860px) {
+  .cta-bar { display: block; position: fixed; inset: auto 0 0 0; z-index: 30; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--paper) 96%, transparent); border-top: 1px solid var(--line); }
+  .cta-bar .btn { width: 100%; }
+  body { padding-bottom: 76px; }
+  .hero-actions .btn { flex: 1 1 100%; }
+}
+
+/* Apparition au scroll : CSS seul (aucun JavaScript, aucun décalage), sous le premier écran uniquement */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .section .grid > .card, .section .stat, .section .section-head, .section .cta-box {
+      animation: reveal linear both; animation-timeline: view(); animation-range: entry 4% entry 32%;
+    }
+    @keyframes reveal { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  }
+}
+
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.steps li { display: grid; grid-template-columns: 48px 1fr; gap: 18px; align-items: start; }
+.step-n { display: grid; place-items: center; width: 48px; height: 48px; border: 1.5px solid var(--bronze); border-radius: 50%; font: 600 1.2rem var(--serif); color: var(--bronze-ink); }
+.steps h3 { margin-bottom: 4px; } .steps p { margin: 0; color: var(--ink-2); }

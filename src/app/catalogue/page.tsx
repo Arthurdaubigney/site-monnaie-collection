@@ -1,26 +1,9 @@
 import type { Metadata } from 'next';
-import { getAll } from '@/lib/data';
-import { toIndexEntry } from '@/lib/index-entry';
-import { ArchiveCatalogue } from '@/components/ArchiveCatalogue';
-import { itemListJsonLd } from '@/lib/seo';
+import { CataloguePage } from '@/components/CataloguePage';
+import { scopeFor, scopeMetadata } from '@/lib/scopes';
 
-export const metadata: Metadata = {
-  title: 'Catalogue des pièces et billets',
-  description: 'Recherchez parmi les pièces et billets : par année, valeur faciale, pays ou mot-clé. Prix de vente réels et estimations sourcées.',
-  alternates: { canonical: '/catalogue' },
-};
+export const metadata: Metadata = scopeMetadata(scopeFor('catalogue'), 1);
 
-export default function ArchivesPage() {
-  const all = getAll();
-  const initial = all.slice(0, 24).map(toIndexEntry);
-  return (
-    <section className="section">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd('Catalogue', all.slice(0, 24), '/catalogue')) }} />
-      <div className="wrap">
-        <div className="section-head"><div><p className="eyebrow">Catalogue</p><h1 style={{ fontSize: 'clamp(1.8rem,3.4vw,2.6rem)' }}>Catalogue</h1>
-          <p>Recherche instantanée, filtres multi-critères et tri par prix.</p></div></div>
-        <ArchiveCatalogue initial={initial} total={all.length} />
-      </div>
-    </section>
-  );
+export default function Page() {
+  return <CataloguePage scope={scopeFor('catalogue')} />;
 }

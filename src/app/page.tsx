@@ -1,9 +1,10 @@
 import Link from 'next/link';
-import { activeCategories, byCategorie, categorieSlug, eur, getAll, isEstimation, prixAffiche, stats } from '@/lib/data';
+import { activeCategories, byCategorie, categorieSlug, getAll, imgSrc, isEstimation, prixAffiche, stats } from '@/lib/data';
+import { eur } from '@/lib/format';
 import { toIndexEntry } from '@/lib/index-entry';
 import { ArchiveCard } from '@/components/ArchiveCard';
+import { CoinImage } from '@/components/CoinImage';
 import { TallyForm } from '@/components/TallyForm';
-import { Thumb } from '@/components/Thumb';
 import { EstimationCta } from '@/components/EstimationCta';
 import { EstimationTicker, type TickerItem } from '@/components/EstimationTicker';
 import { itemListJsonLd, abs, SITE_NAME } from '@/lib/seo';
@@ -12,22 +13,26 @@ export default function Home() {
   const all = getAll();
   const s = stats();
   const top = [...all].sort((a, b) => prixAffiche(b) - prixAffiche(a));
-  const lead = top.find((a) => a.imageUrl && !isEstimation(a)) ?? top[0]; // plus haute adjudication illustrée par une photographie
-  const featured = top.slice(0, 8);
-  // Bandeau : estimations de pièces et billets que l'on retrouve couramment à la maison (cotes Numista, avec photo)
+  const lead = top.find((a) => a.imageUrl && !isEstimation(a)) ?? top.find((a) => a.imageUrl) ?? top[0];
+  const featured = top.filter((a) => a.slug !== lead.slug).slice(0, 8);
+
+  // Bandeau : estimations de pièces et billets courants (cotes Numista, avec photo). Une seule liste dans la page.
   const ticker: TickerItem[] = all
     .filter((a) => isEstimation(a) && a.estimations && a.imageUrl)
     .map((a) => {
       const v = Object.values(a.estimations as Record<string, number>);
-      return { slug: a.slug, titre: a.titre.replace(/\s+—\s+\d{4}$/, ''), min: Math.min(...v), max: Math.max(...v), image: a.imageUrl };
+      return { slug: a.slug, titre: a.titre.replace(/\s+—\s+\d{4}$/, ''), min: Math.min(...v), max: Math.max(...v), image: imgSrc(a.imageUrl) };
     });
+
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: abs('/'), inLanguage: 'fr-FR' },
-    itemListJsonLd('Prix les plus élevés', featured, '/'),
+    itemListJsonLd('Pièces et billets les mieux valorisés', featured, '/'),
   ];
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
@@ -37,17 +42,22 @@ export default function Home() {
               Chaque fiche affiche la photo, le prix de vente constaté ou l’estimation, la source et le détail technique qui explique ce prix.
             </p>
             <div className="hero-actions" data-enter="3">
-              <Link href="/catalogue" className="btn">Consulter le catalogue</Link>
               <TallyForm label="Estimation gratuite" />
+              <Link href="/catalogue" className="btn btn--ghost">Consulter le catalogue</Link>
             </div>
+            <ul className="hero-proof" data-enter="3">
+              <li>Gratuite et confidentielle</li>
+              <li>Prix reliés à leur source</li>
+              <li>Réponse personnalisée</li>
+            </ul>
           </div>
           {lead && (
             <Link href={`/catalogue/${lead.slug}`} className="hero-card card" aria-label={`Voir la fiche : ${lead.titre}`}>
               <div className="figure">
-                {lead.imageUrl && <Thumb src={lead.imageUrl} alt={lead.imageAlt ?? lead.titre} title={lead.titre} label={lead.titre.split(/\s+/)[0].slice(0, 6)} priority />}
+                <CoinImage url={lead.imageUrl} alt={lead.imageAlt ?? lead.titre} title={lead.titre} sizes="(max-width: 860px) 90vw, 480px" priority />
               </div>
               <div className="meta">
-                <div><span className="tag">À la une</span><h3 style={{ marginTop: 6 }}>{lead.titre}</h3></div>
+                <div><span className="tag">À la une</span><h2 className="card-title">{lead.titre}</h2></div>
                 <span className="price">{eur(prixAffiche(lead))}</span>
               </div>
             </Link>
@@ -57,9 +67,9 @@ export default function Home() {
 
       <EstimationTicker items={ticker} />
 
-      <section className="section">
+      <section className="section" aria-label="Chiffres du catalogue">
         <div className="wrap">
-          <div className="stats" aria-label="Chiffres du registre">
+          <div className="stats">
             <div className="stat"><b>{s.total.toLocaleString('fr-FR')}</b><span>fiches de valeur, toutes sourcées</span></div>
             <div className="stat"><b>{eur(s.max)}</b><span>plus haut prix de vente constaté</span></div>
             <div className="stat"><b>{activeCategories().length}</b><span>familles de collection</span></div>
@@ -68,27 +78,29 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      <section className="section section--tint" aria-labelledby="une-title">
         <div className="wrap">
           <div className="section-head">
-            <div><p className="eyebrow">À la une</p><h2>Les plus belles pièces et billets</h2></div>
+            <div><p className="eyebrow">À la une</p><h2 id="une-title">Les plus belles pièces et billets</h2></div>
             <Link href="/catalogue?tri=prix-desc" className="btn btn--ghost">Tout voir</Link>
           </div>
-          <div className="grid">{featured.map((a, i) => <ArchiveCard key={a.slug} e={toIndexEntry(a)} priority={i < 4} />)}</div>
+          <div className="grid">{featured.map((a) => <ArchiveCard key={a.slug} e={toIndexEntry(a)} />)}</div>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section" aria-labelledby="familles-title">
         <div className="wrap">
-          <div className="section-head"><div><p className="eyebrow">Parcourir</p><h2>Les familles de collection</h2></div></div>
+          <div className="section-head"><div><p className="eyebrow">Parcourir</p><h2 id="familles-title">Les familles de collection</h2></div></div>
           <div className="grid">
+            <Link href="/pieces" className="card">
+              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal !== 'Papier').length} fiches</span><h3>Pièces</h3><p className="muted">Or, argent et monnaies courantes →</p></div>
+            </Link>
+            <Link href="/billets" className="card">
+              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal === 'Papier').length} fiches</span><h3>Billets</h3><p className="muted">Billets français et étrangers →</p></div>
+            </Link>
             {activeCategories().map((c) => (
               <Link key={c} href={`/categorie/${categorieSlug(c)}`} className="card">
-                <div className="card-body" style={{ padding: 26 }}>
-                  <span className="tag">{byCategorie(c).length} fiche{byCategorie(c).length > 1 ? 's' : ''}</span>
-                  <h3 style={{ fontSize: '1.3rem' }}>{c}</h3>
-                  <p className="muted" style={{ margin: 0 }}>Voir les fiches →</p>
-                </div>
+                <div className="card-body family"><span className="tag">{byCategorie(c).length} fiche{byCategorie(c).length > 1 ? 's' : ''}</span><h3>{c}</h3><p className="muted">Voir les fiches →</p></div>
               </Link>
             ))}
           </div>

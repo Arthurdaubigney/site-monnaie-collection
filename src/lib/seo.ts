@@ -1,5 +1,6 @@
 import type { Adjudication } from '@/types/adjudication';
-import { eur, isEstimation, prixAffiche } from './data';
+import { imgSrc, isEstimation, prixAffiche } from './data';
+import { eur } from './format';
 
 export const SITE_NAME = 'Cabinet Numismatique';
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.exemple-cabinet-numismatique.fr').replace(/\/$/, '');
@@ -35,7 +36,7 @@ export function productJsonLd(a: Adjudication) {
     description: a.raisonTechnique,
     sku: a.id,
     category: a.categorie,
-    ...(a.imageUrl ? { image: a.imageUrl } : {}),
+    ...(imgSrc(a.imageUrl) ? { image: ((u) => (u.startsWith('http') ? u : abs(u)))(imgSrc(a.imageUrl) as string) } : {}),
     countryOfOrigin: a.pays,
     material: c.metal,
     ...(c.poids ? { weight: { '@type': 'QuantitativeValue', value: c.poids, unitCode: 'GRM' } } : {}),
@@ -99,3 +100,13 @@ export const breadcrumbJsonLd = (trail: { name: string; path: string }[]) => ({
   '@type': 'BreadcrumbList',
   itemListElement: trail.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: abs(t.path) })),
 });
+
+export const organizationJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE_NAME,
+  url: SITE_URL,
+  description: 'Cote et valeur des pièces de monnaie et billets : prix de vente constatés, estimations par état, estimation gratuite.',
+  areaServed: 'FR',
+  knowsAbout: ['Numismatique', 'Pièces de monnaie françaises', 'Billets de banque', 'Estimation de monnaies'],
+};
