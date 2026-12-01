@@ -944,6 +944,7 @@
       "reference": "Le Franc 535/2 ; KM 857 ; Wikidata Q3560164"
     },
     "verification": "verifie",
+    "_req": 1908,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_Francs_1908_MarianneL_RoosterR.jpg",
     "imageCredit": "Aquinassixthway — CC0 (Wikimedia Commons)",
     "imageAlt": "20 francs Coq (Liberté, égalité, fraternité) — 1908 : photographie du type de pièce décrit"
@@ -979,6 +980,7 @@
       "reference": "KM 781.1 ; Le Franc 531/15"
     },
     "verification": "verifie",
+    "_req": 1859,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1859,_NM225.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "20 francs Napoléon III (Tête nue) — 1859 : photographie du type de pièce décrit"
@@ -1013,6 +1015,7 @@
       "reference": "Le Franc 532/13 ; KM 801.1 ; Fr 585"
     },
     "verification": "verifie",
+    "_req": 1866,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1866,_NM232.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "20 francs Napoléon III (Tête laurée) — 1866 : photographie du type de pièce décrit"
@@ -1047,6 +1050,7 @@
       "reference": "Le Franc 528/1 ; KM 757"
     },
     "verification": "verifie",
+    "_req": 1848,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_1848.jpg",
     "imageCredit": "Augustin Dupré — CC BY-SA 4.0 (Wikimedia Commons)",
     "imageAlt": "20 francs Génie (IIe république) — 1848 : photographie du type de pièce décrit"
@@ -1082,6 +1086,7 @@
       "reference": "Le Franc 550/4 ; KM 786.1"
     },
     "verification": "verifie",
+    "_req": 1857,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_III_100_francs_or_1857_A.jpg",
     "imageCredit": "Creator:Désiré-Albert Barre — CC BY-SA 4.0 (Wikimedia Commons)",
     "imageAlt": "100 francs Napoléon III (Tête nue) — 1857 : photographie du type de pièce décrit"
@@ -1119,9 +1124,42 @@
       "reference": "Le Franc 427/6 ; KM 941.1 ; Gadoury 882"
     },
     "verification": "verifie",
+    "_req": 1978,
     "imagePage": "https://commons.wikimedia.org/wiki/File:50_French_francs_Hercule_de_Dupr%C3%A9_1978_F427-6_obverse.png",
     "imageCredit": "CC BY-SA 3.0 (Wikimedia Commons)",
     "imageAlt": "50 francs Hercule — 1978 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-10936-470493",
+    "slug": "louis-d-or-a-la-tete-nue-louis-xvi-1788-n10936",
+    "titre": "Louis d'or à la tête nue - Louis XVI — 1788",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1788,
+    "type": "estimation",
+    "estimations": {
+      "vf": 979
+    },
+    "gradeReference": "vf",
+    "prixEstime": 979,
+    "sourceAdjudication": "Numista — catalogue (type n°10936, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/10936",
+    "numistaId": 10936,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1788, atelier Paris (A). Tirage : 837 000 exemplaires. La cote du catalogue n'est renseignée que pour l'état TB : 979 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/France_1788_Louis_d%E2%80%99or_%28Louis_XVI%29.jpg/960px-France_1788_Louis_d%E2%80%99or_%28Louis_XVI%29.jpg",
+    "caracteristiques": {
+      "metal": "Or 917‰",
+      "poids": 7.65,
+      "diametre": 24,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Dy royales 1707 ; Gad R2 361 ; KM 591"
+    },
+    "verification": "verifie",
+    "_req": 1788,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_1788_Louis_d%E2%80%99or_(Louis_XVI).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "Louis d'or à la tête nue - Louis XVI — 1788 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-3653-44708",
@@ -1153,6 +1191,7 @@
       "reference": "KM 749.13 ; Le Franc 324 ; Gadoury 678"
     },
     "verification": "verifie",
+    "_req": 1841,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Louis-Philippe_Ier_5_francs_1841_at_BB.jpg",
     "imageCredit": "Joseph-François Domard — CC BY-SA 4.0 (Wikimedia Commons)",
     "imageAlt": "5 francs Louis-Philippe I (Type Domard, 2è retouche, tranche en relief) — 1841 : photographie du type de pièce décrit"
@@ -1190,9 +1229,43 @@
       "reference": "Le Franc 217/22 ; KM 844.1 ; Gadoury 467"
     },
     "verification": "verifie",
+    "_req": 1916,
     "imagePage": "https://commons.wikimedia.org/wiki/File:F120_1_franc_Semeuse_1916_(19267889405).jpg",
     "imageCredit": "CC BY 2.0 (Wikimedia Commons)",
     "imageAlt": "1 franc Semeuse (argent) — 1916 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-206544-512373",
+    "slug": "20-francs-bayard-type-1916-1917-n206544",
+    "titre": "20 francs Bayard - type 1916 — 1917",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1917,
+    "type": "estimation",
+    "estimations": {
+      "f": 53,
+      "vf": 299
+    },
+    "gradeReference": "vf",
+    "prixEstime": 299,
+    "sourceAdjudication": "Numista — catalogue (type n°206544, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/206544",
+    "numistaId": 206544,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1917. Le prix dépend de l'état de conservation : de 53 € à 299 € selon le grade (F 53 €, TB 299 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/France_20_francs_Bayard_01.jpg/960px-France_20_francs_Bayard_01.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "160 x 95 mm",
+      "atelier": "Banque de France",
+      "reference": "Fayette 11/02 ; Pick 74a"
+    },
+    "verification": "verifie",
+    "_req": 1917,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_20_francs_Bayard_01.jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "20 francs Bayard - type 1916 — 1917 : photographie du type de billet décrit"
   },
   {
     "id": "numista-206061-510831",
@@ -1223,9 +1296,42 @@
       "reference": "Fayette 20/16 ; Pick 127c"
     },
     "verification": "verifie",
+    "_req": 1950,
     "imagePage": "https://commons.wikimedia.org/wiki/File:France_50_francs_Le_Verrier_01.jpg",
     "imageCredit": "French Banknote Designers (No copyright) — Public domain (Wikimedia Commons)",
     "imageAlt": "50 francs Le Verrier (type 1946) — 1950 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-205323-507338",
+    "slug": "50-nouveaux-francs-henri-iv-type-1959-1959-n205323",
+    "titre": "50 nouveaux francs Henri IV (type 1959) — 1959",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1959,
+    "type": "estimation",
+    "estimations": {
+      "vf": 150
+    },
+    "gradeReference": "vf",
+    "prixEstime": 150,
+    "sourceAdjudication": "Numista — catalogue (type n°205323, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/205323",
+    "numistaId": 205323,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1959. La cote du catalogue n'est renseignée que pour l'état TB : 150 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/France_50_francs_1959-a.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "160 x 85 mm",
+      "atelier": "Banque de France",
+      "reference": "Pick 143a ; Fayette 58/02"
+    },
+    "verification": "verifie",
+    "_req": 1959,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_50_francs_1959-a.jpg",
+    "imageCredit": "Banque de France — Public domain (Wikimedia Commons)",
+    "imageAlt": "50 nouveaux francs Henri IV (type 1959) — 1959 : photographie du type de billet décrit"
   },
   {
     "id": "numista-329910-727819",
@@ -1257,6 +1363,7 @@
       "reference": "Pick 151a ; Fayette 66/01"
     },
     "verification": "verifie",
+    "_req": 1980,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20francs-debussy.jpg",
     "imageCredit": "Banque de France — Copyrighted free use (Wikimedia Commons)",
     "imageAlt": "20 francs Debussy — 1980 : photographie du type de billet décrit"
@@ -1292,6 +1399,7 @@
       "reference": "KM 712.1 ; Le Franc 519"
     },
     "verification": "verifie",
+    "_req": 1819,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Louis_XVIII.jpg",
     "imageCredit": "Cgb — CC BY-SA 3.0 (Wikimedia Commons)",
     "imageAlt": "20 francs Louis XVIII (buste nu) — 1819 : photographie du type de pièce décrit"
@@ -1325,6 +1433,7 @@
       "reference": "KM 726.1 ; Le Franc 520"
     },
     "verification": "verifie",
+    "_req": 1828,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Charles_X.jpg",
     "imageCredit": "cgb.fr — CC BY-SA 3.0 (Wikimedia Commons)",
     "imageAlt": "20 francs Charles X — 1828 : photographie du type de pièce décrit"
@@ -1359,9 +1468,42 @@
       "reference": "KM 750.1 ; Le Franc 527"
     },
     "verification": "verifie",
+    "_req": 1847,
     "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_or_Louis-Philippe,1847.jpg",
     "imageCredit": "cgb — CC BY-SA 3.0 (Wikimedia Commons)",
     "imageAlt": "20 francs Louis-Philippe I (Type Domard, tête laurée) — 1847 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-8249-431428",
+    "slug": "20-francs-napoleon-tete-lauree-empire-francais-1810-n8249",
+    "titre": "20 francs Napoléon (Tête laurée, empire français) — 1810",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1810,
+    "type": "estimation",
+    "estimations": {
+      "vf": 737
+    },
+    "gradeReference": "vf",
+    "prixEstime": 737,
+    "sourceAdjudication": "Numista — catalogue (type n°8249, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/8249",
+    "numistaId": 8249,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1810, atelier Paris (A). Tirage : 1 934 466 exemplaires. La cote du catalogue n'est renseignée que pour l'état TB : 737 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/20_francs_%C3%A0_t%C3%AAte_laur%C3%A9e_de_Napol%C3%A9on_Ier%2C_1810%2C_NM2%281%29.jpg/960px-20_francs_%C3%A0_t%C3%AAte_laur%C3%A9e_de_Napol%C3%A9on_Ier%2C_1810%2C_NM2%281%29.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 6.45,
+      "diametre": 21,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 516/8 ; KM 695.1 ; Delmonte G 1182"
+    },
+    "verification": "verifie",
+    "_req": 1810,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_%C3%A0_t%C3%AAte_laur%C3%A9e_de_Napol%C3%A9on_Ier,_1810,_NM2(1).jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "20 francs Napoléon (Tête laurée, empire français) — 1810 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-356585-772433",
@@ -1394,6 +1536,7 @@
       "reference": "Le Franc 506/3 ; KM 784.3"
     },
     "verification": "verifie",
+    "_req": 1856,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Avers_10_francs_Napol%C3%A9on_III_Or_(T%C3%AAte_nue).png",
     "imageCredit": "Jacques-Jean Barre — CC BY-SA 3.0 (Wikimedia Commons)",
     "imageAlt": "10 francs - Napoléon III (Tête nue, grand module) — 1856 : photographie du type de pièce décrit"
@@ -1428,6 +1571,7 @@
       "reference": "Le Franc 509/7 ; KM 846 ; Gadoury 1017"
     },
     "verification": "verifie",
+    "_req": 1906,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Marianne-Coq-1906-10_F-2.jpg",
     "imageCredit": "Петров Эдуард — CC BY-SA 4.0 (Wikimedia Commons)",
     "imageAlt": "10 francs Coq (Marianne) — 1906 : photographie du type de pièce décrit"
@@ -1462,45 +1606,10 @@
       "reference": "KM 782.1 ; Le Franc 330 ; Gadoury 734"
     },
     "verification": "verifie",
+    "_req": 1856,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_5_francs_en_argent_de_Napol%C3%A9on_III,_1856,_NM2442.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "5 francs Napoléon III (tête nue) — 1856 : photographie du type de pièce décrit"
-  },
-  {
-    "id": "numista-684-5540",
-    "slug": "20-francs-turin-1929-n684",
-    "titre": "20 francs Turin — 1929",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1929,
-    "type": "estimation",
-    "estimations": {
-      "g": 16,
-      "vg": 16,
-      "f": 16,
-      "vf": 18,
-      "xf": 20,
-      "au": 21
-    },
-    "gradeReference": "xf",
-    "prixEstime": 20,
-    "sourceAdjudication": "Numista — catalogue (type n°684, estimation), consulté le 30 novembre 2026",
-    "urlSource": "https://fr.numista.com/684",
-    "numistaId": 684,
-    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1929. Tirage : 3 234 436 exemplaires. Le prix dépend de l'état de conservation : de 16 € à 21 € selon le grade (B 16 €, TB- 16 €, F 16 €, TB 18 €, TTB 20 €, SUP 21 €). Cote indicative, non constatée en vente.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20_francs_Turin_Avers.png",
-    "caracteristiques": {
-      "metal": "Argent 680‰",
-      "poids": 20,
-      "diametre": 35,
-      "dimensions": null,
-      "atelier": null,
-      "reference": "Le Franc 400/2 ; Gadoury 852 ; KM 879"
-    },
-    "verification": "verifie",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:20_francs_Turin_Avers.png",
-    "imageCredit": "Kos — Public domain (Wikimedia Commons)",
-    "imageAlt": "20 francs Turin — 1929 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-1178-5374",
@@ -1533,6 +1642,7 @@
       "reference": "Le Franc 265/13 ; KM 817.1 ; Gadoury 530"
     },
     "verification": "verifie",
+    "_req": 1887,
     "imagePage": "https://commons.wikimedia.org/wiki/File:F178_IIIe_R%C3%A9publique_1887_A_2_francs_(17900414798).jpg",
     "imageCredit": "CC BY 2.0 (Wikimedia Commons)",
     "imageAlt": "2 francs Cérès (IIIe République, avec légende) — 1887 : photographie du type de pièce décrit"
@@ -1569,6 +1679,7 @@
       "reference": "KM 822.1 ; Le Franc 216 ; Gadoury 465"
     },
     "verification": "verifie",
+    "_req": 1895,
     "imagePage": "https://commons.wikimedia.org/wiki/File:F163_IIIR%C3%A9publiqueCeres_1895A_1franc_1_(16769872969).jpg",
     "imageCredit": "CC BY 2.0 (Wikimedia Commons)",
     "imageAlt": "1 franc Cérès (IIIe République) — 1895 : photographie du type de pièce décrit"
@@ -1603,42 +1714,10 @@
       "reference": "KM 807.1 ; Le Franc 263 ; Gadoury 527"
     },
     "verification": "verifie",
+    "_req": 1866,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_2_francs_en_argent_de_Napol%C3%A9on_III,_1866,_NM2446.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "2 francs Napoléon III (Tête laurée) — 1866 : photographie du type de pièce décrit"
-  },
-  {
-    "id": "numista-1171-5281",
-    "slug": "1-franc-napoleon-iii-tete-nue-1858-n1171",
-    "titre": "1 franc Napoléon III (Tête nue) — 1858",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1858,
-    "type": "estimation",
-    "estimations": {
-      "f": 19,
-      "vf": 48,
-      "xf": 48
-    },
-    "gradeReference": "xf",
-    "prixEstime": 48,
-    "sourceAdjudication": "Numista — catalogue (type n°1171, estimation), consulté le 30 novembre 2026",
-    "urlSource": "https://fr.numista.com/1171",
-    "numistaId": 1171,
-    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1858, atelier Paris (A). Tirage : 5 604 142 exemplaires. Le prix dépend de l'état de conservation : de 19 € à 48 € selon le grade (F 19 €, TB 48 €, TTB 48 €). Cote indicative, non constatée en vente.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pi%C3%A8ce_de_1_franc_en_argent_de_Napol%C3%A9on_III%2C_1857%2C_NM2448.jpg/960px-Pi%C3%A8ce_de_1_franc_en_argent_de_Napol%C3%A9on_III%2C_1857%2C_NM2448.jpg",
-    "caracteristiques": {
-      "metal": "Argent 900‰",
-      "poids": 5,
-      "diametre": 23,
-      "dimensions": null,
-      "atelier": "Paris (A)",
-      "reference": "KM 779.1 ; Le Franc 214 ; Gadoury 460"
-    },
-    "verification": "verifie",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_franc_en_argent_de_Napol%C3%A9on_III,_1857,_NM2448.jpg",
-    "imageCredit": "CC0 (Wikimedia Commons)",
-    "imageAlt": "1 franc Napoléon III (Tête nue) — 1858 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-1172-5288",
@@ -1672,6 +1751,7 @@
       "reference": "KM 806.1 ; Le Franc 215 ; Gadoury 463"
     },
     "verification": "verifie",
+    "_req": 1866,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_franc_en_argent_de_Napol%C3%A9on_III,_1866,_NM2451.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "1 franc Napoléon III (Tête laurée) — 1866 : photographie du type de pièce décrit"
@@ -1705,6 +1785,7 @@
       "reference": "Le Franc 188/20 ; KM 814.1 ; Gadoury 417"
     },
     "verification": "verifie",
+    "_req": 1868,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_50_centimes_en_argent_de_Napol%C3%A9on_III,_1868,_NM2457.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "50 centimes Napoléon III (Tête laurée) — 1868 : photographie du type de pièce décrit"
@@ -1739,6 +1820,7 @@
       "reference": "Le Franc 542/8 ; KM 713."
     },
     "verification": "verifie",
+    "_req": 1818,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_40_francs_de_Louis_XVIII,_1818,_NM185.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "40 francs Louis XVIII — 1818 : photographie du type de pièce décrit"
@@ -1773,6 +1855,7 @@
       "reference": "KM 721.1 ; Le Franc 544/5"
     },
     "verification": "verifie",
+    "_req": 1830,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_40_francs_de_Charles_X,_1830,_NM188.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "40 francs Charles X — 1830 : photographie du type de pièce décrit"
@@ -1808,6 +1891,7 @@
       "reference": "Le Franc 546/5 ; KM 747.1"
     },
     "verification": "verifie",
+    "_req": 1833,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_40_francs_de_Louis-Philippe,_1833,_NM191.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "40 francs Louis-Philippe (Type Domard) — 1833 : photographie du type de pièce décrit"
@@ -1841,6 +1925,7 @@
       "reference": "KM 711.1 ; Le Franc 309 ; Gadoury 614"
     },
     "verification": "verifie",
+    "_req": 1821,
     "imagePage": "https://commons.wikimedia.org/wiki/File:France,_5_franc,_1821_-_Louis_XVIII_L-R.jpg",
     "imageCredit": "Петров Эдуард — CC0 (Wikimedia Commons)",
     "imageAlt": "5 francs Louis XVIII (Tête nue) — 1821 : photographie du type de pièce décrit"
@@ -1877,6 +1962,7 @@
       "reference": "Le Franc 331/16 ; KM 799.1 ; Gadoury 739"
     },
     "verification": "verifie",
+    "_req": 1870,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_5_francs_en_argent_de_Napol%C3%A9on_III,_1870,_NM2443.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "5 francs Napoléon III (tête laurée) — 1870 : photographie du type de pièce décrit"
@@ -1912,6 +1998,7 @@
       "reference": "KM 706.1 ; Le Franc 517/10"
     },
     "verification": "verifie",
+    "_req": 1815,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_de_Louis_XVIII,_1815,_NM184.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "20 francs Louis XVIII (Buste habillé) — 1815 : photographie du type de pièce décrit"
@@ -1948,6 +2035,7 @@
       "reference": "Le Franc 210/105 ; KM 748.1 ; Gadoury 453"
     },
     "verification": "verifie",
+    "_req": 1846,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_francs_de_Louis-Philippe,_1846,_NM2030.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "1 franc - Louis-Philippe (tête laurée) — 1846 : photographie du type de pièce décrit"
@@ -1983,6 +2071,7 @@
       "reference": "KM 728.13 ; Le Franc 311 ; Gadoury 644"
     },
     "verification": "verifie",
+    "_req": 1828,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_5_francs_de_Charles_X,_1828,_NM1938.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "5 francs Charles X (2e type, tranche en creux) — 1828 : photographie du type de pièce décrit"
@@ -2016,6 +2105,7 @@
       "reference": "KM 723.1 ; Le Franc 180 ; Gadoury 402"
     },
     "verification": "verifie",
+    "_req": 1829,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_12_franc_de_Charles_X,_1829,_NM1965.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "½ franc Charles X — 1829 : photographie du type de pièce décrit"
@@ -2050,44 +2140,75 @@
       "reference": "Le Franc 164/18 ; KM 722.1 ; Gadoury 353"
     },
     "verification": "verifie",
+    "_req": 1828,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_14_de_franc_de_Charles_X,_1828,_NM1968.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "¼ franc Charles X — 1828 : photographie du type de pièce décrit"
   },
   {
-    "id": "numista-1164-5102",
-    "slug": "50-centimes-ceres-iie-republique-1850-n1164",
-    "titre": "50 centimes Cérès (IIe République) — 1850",
+    "id": "numista-2092-41756",
+    "slug": "1-franc-louis-xviii-1817-n2092",
+    "titre": "1 franc Louis XVIII — 1817",
     "categorie": "Or & Argent",
     "pays": "France",
-    "annee": 1850,
+    "annee": 1817,
     "type": "estimation",
     "estimations": {
-      "g": 4,
-      "vg": 7,
-      "f": 14,
-      "vf": 14,
-      "xf": 18
+      "au": 167,
+      "unc": 1048
     },
-    "gradeReference": "xf",
-    "prixEstime": 18,
-    "sourceAdjudication": "Numista — catalogue (type n°1164, estimation), consulté le 30 novembre 2026",
-    "urlSource": "https://fr.numista.com/1164",
-    "numistaId": 1164,
-    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1850, atelier Paris (A). Tirage : 2 164 778 exemplaires. Le prix dépend de l'état de conservation : de 4 € à 18 € selon le grade (B 4 €, TB- 7 €, F 14 €, TB 14 €, TTB 18 €). Cote indicative, non constatée en vente.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pi%C3%A8ce_de_50_centimes_de_franc_de_la_Deuxi%C3%A8me_R%C3%A9publique%2C_1849%2C_NM2231.jpg/960px-Pi%C3%A8ce_de_50_centimes_de_franc_de_la_Deuxi%C3%A8me_R%C3%A9publique%2C_1849%2C_NM2231.jpg",
+    "gradeReference": "au",
+    "prixEstime": 167,
+    "sourceAdjudication": "Numista — catalogue (type n°2092, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/2092",
+    "numistaId": 2092,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1817, atelier Paris (A). Tirage : 178 258 exemplaires. Le prix dépend de l'état de conservation : de 167 € à 1 048 € selon le grade (SUP 167 €, SPL/NEUF 1 048 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pi%C3%A8ce_de_1_francs_de_Louis_XVIII%2C_1817%2C_NM1903.jpg/960px-Pi%C3%A8ce_de_1_francs_de_Louis_XVIII%2C_1817%2C_NM1903.jpg",
     "caracteristiques": {
       "metal": "Argent 900‰",
-      "poids": 2.5,
-      "diametre": 18,
+      "poids": 5,
+      "diametre": 23,
       "dimensions": null,
       "atelier": "Paris (A)",
-      "reference": "Le Franc 184/2 ; KM 769.1 ; Gadoury 411"
+      "reference": "Le Franc 206/9 ; KM 709.1 ; Gadoury 449"
     },
     "verification": "verifie",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_50_centimes_de_franc_de_la_Deuxi%C3%A8me_R%C3%A9publique,_1849,_NM2231.jpg",
+    "_req": 1817,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_francs_de_Louis_XVIII,_1817,_NM1903.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
-    "imageAlt": "50 centimes Cérès (IIe République) — 1850 : photographie du type de pièce décrit"
+    "imageAlt": "1 franc Louis XVIII — 1817 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-8203-43067",
+    "slug": "franc-napoleon-empereur-tete-lauree-emp-fra-1809-n8203",
+    "titre": "¼ franc Napoléon Empereur (tête laurée, \"EMP FRA\") — 1809",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1809,
+    "type": "estimation",
+    "estimations": {
+      "vf": 260
+    },
+    "gradeReference": "vf",
+    "prixEstime": 260,
+    "sourceAdjudication": "Numista — catalogue (type n°8203, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/8203",
+    "numistaId": 8203,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1809, atelier Paris (A). Tirage : 34 124 exemplaires. La cote du catalogue n'est renseignée que pour l'état TB : 260 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Pi%C3%A8ce_de_Quart_de_franc_de_Napol%C3%A9on_Ier%2C_1809%2C_NM1807.jpg/960px-Pi%C3%A8ce_de_Quart_de_franc_de_Napol%C3%A9on_Ier%2C_1809%2C_NM1807.jpg",
+    "caracteristiques": {
+      "metal": "Argent 900‰",
+      "poids": 1.25,
+      "diametre": 15,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 162/1 ; Gadoury 350 ; KM 690"
+    },
+    "verification": "verifie",
+    "_req": 1809,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_Quart_de_franc_de_Napol%C3%A9on_Ier,_1809,_NM1807.jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "¼ franc Napoléon Empereur (tête laurée, \"EMP FRA\") — 1809 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-1169-5266",
@@ -2121,6 +2242,7 @@
       "reference": "Le Franc 211/1 ; KM 759.1 ; Gadoury 457"
     },
     "verification": "verifie",
+    "_req": 1849,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_franc_de_la_Deuxi%C3%A8me_R%C3%A9publique,_1849,_NM2226.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "1 franc Cérès (IIe République) — 1849 : photographie du type de pièce décrit"
@@ -2155,6 +2277,7 @@
       "reference": "Le Franc 149/4 ; KM 805.1 ; Gadoury 308"
     },
     "verification": "verifie",
+    "_req": 1866,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_centimes_en_argent_de_Napol%C3%A9on_III,_1866,_NM2462.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "20 centimes Napoléon III (Tête laurée, petit module (15mm) — 1866 : photographie du type de pièce décrit"
@@ -2192,6 +2315,7 @@
       "reference": "Le Franc 150/1 ; KM 808.1 ; Gadoury 309"
     },
     "verification": "verifie",
+    "_req": 1867,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_centimes_en_argent_de_Napol%C3%A9on_III,_1867,_NM2466.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "20 centimes - Napoléon III (tête laurée, grand module (16mm)) — 1867 : photographie du type de pièce décrit"
@@ -2227,9 +2351,76 @@
       "reference": "Le Franc 547/4 ; KM 785.1"
     },
     "verification": "verifie",
+    "_req": 1857,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_50_francs_en_or_de_Napol%C3%A9on_III,_1857,_NM224.jpg",
     "imageCredit": "CC0 (Wikimedia Commons)",
     "imageAlt": "50 francs Napoléon III (Tête nue) — 1857 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-11338-63630",
+    "slug": "50-francs-napoleon-iii-tete-lauree-1865-n11338",
+    "titre": "50 francs Napoléon III (Tête Laurée) — 1865",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1865,
+    "type": "estimation",
+    "estimations": {
+      "au": 1874,
+      "unc": 1982
+    },
+    "gradeReference": "au",
+    "prixEstime": 1874,
+    "sourceAdjudication": "Numista — catalogue (type n°11338, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/11338",
+    "numistaId": 11338,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1865, atelier Paris (A). Tirage : 3 740 exemplaires. Le prix dépend de l'état de conservation : de 1 874 € à 1 982 € selon le grade (SUP 1 874 €, SPL/NEUF 1 982 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pi%C3%A8ce_de_50_francs_en_or_de_Napol%C3%A9on_III%2C_1865%2C_NM231.jpg/960px-Pi%C3%A8ce_de_50_francs_en_or_de_Napol%C3%A9on_III%2C_1865%2C_NM231.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 16.13,
+      "diametre": 28,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 548/5 ; KM 804.1"
+    },
+    "verification": "verifie",
+    "_req": 1865,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_50_francs_en_or_de_Napol%C3%A9on_III,_1865,_NM231.jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "50 francs Napoléon III (Tête Laurée) — 1865 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-8005-42157",
+    "slug": "5-francs-or-napoleon-iii-tete-nue-petit-module-1854-n8005",
+    "titre": "5 francs or Napoléon III (Tête nue, petit module) — 1854",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1854,
+    "type": "estimation",
+    "estimations": {
+      "vf": 200,
+      "xf": 300
+    },
+    "gradeReference": "xf",
+    "prixEstime": 300,
+    "sourceAdjudication": "Numista — catalogue (type n°8005, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/8005",
+    "numistaId": 8005,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1854, atelier Paris (A). Tirage : 2 870 170 exemplaires. Le prix dépend de l'état de conservation : de 200 € à 300 € selon le grade (TB 200 €, TTB 300 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pi%C3%A8ce_de_5_francs_en_or_de_Napol%C3%A9on_III%2C_1854%2C_NM229.jpg/960px-Pi%C3%A8ce_de_5_francs_en_or_de_Napol%C3%A9on_III%2C_1854%2C_NM229.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 1.61,
+      "diametre": 14.4,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "Le Franc 500A/1 ; KM 783 ; Gadoury 1000"
+    },
+    "verification": "verifie",
+    "_req": 1854,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_5_francs_en_or_de_Napol%C3%A9on_III,_1854,_NM229.jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "5 francs or Napoléon III (Tête nue, petit module) — 1854 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-1492-7335",
@@ -2264,6 +2455,7 @@
       "reference": "KM 110 ; Wikidata Q1785103"
     },
     "verification": "verifie",
+    "_req": 1921,
     "imagePage": "https://commons.wikimedia.org/wiki/File:USA-1921-one-dollar-d.jpg",
     "imageCredit": "Albertomos — Public domain (Wikimedia Commons)",
     "imageAlt": "1 dollar \"Morgan Dollar\" — 1921 : photographie du type de pièce décrit"
@@ -2301,6 +2493,7 @@
       "reference": "KM 142 ; Schön 136"
     },
     "verification": "verifie",
+    "_req": 1945,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Walking_Liberty_Half_Dollar_1945D_Obverse.png",
     "imageCredit": "Public domain (Wikimedia Commons)",
     "imageAlt": "½ dollar \"Liberty Walking\" — 1945 : photographie du type de pièce décrit"
@@ -2337,6 +2530,7 @@
       "reference": "GSID 1380 ; KM 90a ; Schön 117a"
     },
     "verification": "verifie",
+    "_req": 1888,
     "imagePage": "https://commons.wikimedia.org/wiki/File:1888_Indian_Head_cent-obverse.jpg",
     "imageCredit": "about.com — Public domain (Wikimedia Commons)",
     "imageAlt": "1 cent \"Indian Head\" — 1888 : photographie du type de pièce décrit"
@@ -2374,6 +2568,7 @@
       "reference": "GSID 3077 ; KM 133"
     },
     "verification": "verifie",
+    "_req": 1913,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Buffalo_Nickel_1913_Type_1_Obverse.png",
     "imageCredit": "Brandon Grossardt — Public domain (Wikimedia Commons)",
     "imageAlt": "5 cents \"Buffalo Nickel\" (sol surélevé) — 1913 : photographie du type de pièce décrit"
@@ -2410,6 +2605,7 @@
       "reference": "GSID 5410 ; KM 114 ; Schön 121"
     },
     "verification": "verifie",
+    "_req": 1914,
     "imagePage": "https://commons.wikimedia.org/wiki/File:1914_Barber_Quarter_NGC_AU58_Obverse.png",
     "imageCredit": "Public domain (Wikimedia Commons)",
     "imageAlt": "25 cents \"Barber Quarter\" — 1914 : photographie du type de pièce décrit"
@@ -2447,6 +2643,7 @@
       "reference": "KM 202 ; Schön 203"
     },
     "verification": "verifie",
+    "_req": 1964,
     "imagePage": "https://commons.wikimedia.org/wiki/File:1964-USA-half-dollar-Kennedy-d.jpg",
     "imageCredit": "Albertomos — CC BY 4.0 (Wikimedia Commons)",
     "imageAlt": "½ dollar \"Kennedy Half Dollar\" (argent 900‰) — 1964 : photographie du type de pièce décrit"
@@ -2481,6 +2678,7 @@
       "reference": "KM 736.1 ; Sp 3852/3 ; Fr 387"
     },
     "verification": "verifie",
+    "_req": 1842,
     "imagePage": "https://commons.wikimedia.org/wiki/File:Sovereign_Victoria_1842_662015.jpg",
     "imageCredit": "Public domain (Wikimedia Commons)",
     "imageAlt": "1 souverain Victoria (\"young head\", armoiries) — 1842 : photographie du type de pièce décrit"
@@ -2515,6 +2713,7 @@
       "reference": "KM 5a.1 ; Lec 281 ; Schön 8"
     },
     "verification": "verifie",
+    "_req": 1899,
     "imagePage": "https://commons.wikimedia.org/wiki/File:1_piastre_Indochine_1899Ms.png",
     "imageCredit": "VuBrain — CC0 (Wikimedia Commons)",
     "imageAlt": "1 piastre de commerce (type 2) — 1899 : photographie du type de pièce décrit"
@@ -2549,6 +2748,7 @@
       "reference": "KM 5a.1 ; Lec 301 ; Schön 8"
     },
     "verification": "verifie",
+    "_req": 1925,
     "imagePage": "https://commons.wikimedia.org/wiki/File:1_Piastre_of_Indochine_1925.png",
     "imageCredit": "Windrain — CC0 (Wikimedia Commons)",
     "imageAlt": "1 piastre de commerce (type 2) — 1925 : photographie du type de pièce décrit"
@@ -2583,6 +2783,7 @@
       "reference": "KM 767 ; Sp 3866"
     },
     "verification": "verifie",
+    "_req": 1887,
     "imagePage": "https://www.metmuseum.org/art/collection/search/210808",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 souverain Victoria (effigie du jubilé) — 1887 : photographie du type de pièce décrit"
@@ -2617,6 +2818,7 @@
       "reference": "KM 674 ; Sp 3785 ; Fr 371"
     },
     "verification": "verifie",
+    "_req": 1817,
     "imagePage": "https://www.metmuseum.org/art/collection/search/210803",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 souverain George III — 1817 : photographie du type de pièce décrit"
@@ -2651,6 +2853,7 @@
       "reference": "KM 682 ; Sp 3800 ; Fr 376"
     },
     "verification": "verifie",
+    "_req": 1821,
     "imagePage": "https://www.metmuseum.org/art/collection/search/210804",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 souverain George IV (Saint-George) — 1821 : photographie du type de pièce décrit"
@@ -2685,6 +2888,7 @@
       "reference": "KM 696 ; Sp 3801"
     },
     "verification": "verifie",
+    "_req": 1826,
     "imagePage": "https://www.metmuseum.org/art/collection/search/210805",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 souverain George IV (armoiries) — 1826 : photographie du type de pièce décrit"
@@ -2719,9 +2923,43 @@
       "reference": "KM 717 ; Sp 3829"
     },
     "verification": "verifie",
+    "_req": 1832,
     "imagePage": "https://www.metmuseum.org/art/collection/search/210806",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 souverain Guillaume IV — 1832 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-12814-118873",
+    "slug": "1-livre-george-iii-guinee-4e-effigie-1777-n12814",
+    "titre": "1 livre George III (guinée, 4e effigie) — 1777",
+    "categorie": "Or & Argent",
+    "pays": "Royaume-Uni",
+    "annee": 1777,
+    "type": "estimation",
+    "estimations": {
+      "xf": 1076,
+      "au": 1221
+    },
+    "gradeReference": "xf",
+    "prixEstime": 1076,
+    "sourceAdjudication": "Numista — catalogue (type n°12814, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/12814",
+    "numistaId": 12814,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1777. Le prix dépend de l'état de conservation : de 1 076 € à 1 221 € selon le grade (TTB 1 076 €, SUP 1 221 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1424-017.jpg",
+    "caracteristiques": {
+      "metal": "Or 916,7‰",
+      "poids": 8.4,
+      "diametre": 24,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM 604 ; Sp 3728"
+    },
+    "verification": "verifie",
+    "_req": 1777,
+    "imagePage": "https://www.metmuseum.org/art/collection/search/230948",
+    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
+    "imageAlt": "1 livre George III (guinée, 4e effigie) — 1777 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-13158-118868",
@@ -2753,9 +2991,306 @@
       "reference": "KM 609 ; Sp 3729"
     },
     "verification": "verifie",
+    "_req": 1798,
     "imagePage": "https://www.metmuseum.org/art/collection/search/230949",
     "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
     "imageAlt": "1 livre George III (guinée, 5e effigie) — 1798 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-13166-68628",
+    "slug": "1-livre-george-iii-guinee-6e-effigie-1813-n13166",
+    "titre": "1 livre George III (guinée, 6e effigie) — 1813",
+    "categorie": "Or & Argent",
+    "pays": "Royaume-Uni",
+    "annee": 1813,
+    "type": "estimation",
+    "estimations": {
+      "au": 4385
+    },
+    "gradeReference": "au",
+    "prixEstime": 4385,
+    "sourceAdjudication": "Numista — catalogue (type n°13166, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/13166",
+    "numistaId": 13166,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1813, atelier Royal Mint (Tower Hill). La cote du catalogue n'est renseignée que pour l'état SUP : 4 385 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1424-021.jpg",
+    "caracteristiques": {
+      "metal": "Or 916,7‰",
+      "poids": 8.4,
+      "diametre": 24,
+      "dimensions": null,
+      "atelier": "Royal Mint (Tower Hill)",
+      "reference": "KM 664 ; Sp 3730"
+    },
+    "verification": "verifie",
+    "_req": 1813,
+    "imagePage": "https://www.metmuseum.org/art/collection/search/230950",
+    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
+    "imageAlt": "1 livre George III (guinée, 6e effigie) — 1813 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-13072-68348",
+    "slug": "1-livre-anne-guinee-3e-effigie-2e-type-1710-n13072",
+    "titre": "1 livre Anne (guinée, 3e effigie, 2e type) — 1710",
+    "categorie": "Or & Argent",
+    "pays": "Royaume-Uni",
+    "annee": 1710,
+    "type": "estimation",
+    "estimations": {
+      "au": 7732,
+      "unc": 21507
+    },
+    "gradeReference": "au",
+    "prixEstime": 7732,
+    "sourceAdjudication": "Numista — catalogue (type n°13072, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/13072",
+    "numistaId": 13072,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1710. Le prix dépend de l'état de conservation : de 7 732 € à 21 507 € selon le grade (SUP 7 732 €, SPL/NEUF 21 507 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-232-001.jpg",
+    "caracteristiques": {
+      "metal": "Or 916,7‰",
+      "poids": 8.4,
+      "diametre": 25,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM 534 ; Sp 3574 ; Fr 320"
+    },
+    "verification": "verifie",
+    "_req": 1710,
+    "imagePage": "https://www.metmuseum.org/art/collection/search/187219",
+    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
+    "imageAlt": "1 livre Anne (guinée, 3e effigie, 2e type) — 1710 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-13153-118212",
+    "slug": "livre-george-iii-guinee-3e-effigie-1er-type-1778-n13153",
+    "titre": "½ livre George III (guinée, 3e effigie, 1er type) — 1778",
+    "categorie": "Or & Argent",
+    "pays": "Royaume-Uni",
+    "annee": 1778,
+    "type": "estimation",
+    "estimations": {
+      "unc": 2912
+    },
+    "gradeReference": "unc",
+    "prixEstime": 2912,
+    "sourceAdjudication": "Numista — catalogue (type n°13153, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/13153",
+    "numistaId": 13153,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1778. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 2 912 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1424-023.jpg",
+    "caracteristiques": {
+      "metal": "Or 916,7‰",
+      "poids": 4.2,
+      "diametre": 20,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM 605 ; Sp 3734"
+    },
+    "verification": "verifie",
+    "_req": 1778,
+    "imagePage": "https://www.metmuseum.org/art/collection/search/230951",
+    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
+    "imageAlt": "½ livre George III (guinée, 3e effigie, 1er type) — 1778 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-9064-48077",
+    "slug": "1-dinero-lima-1903-n9064",
+    "titre": "1 dinero Lima — 1903",
+    "categorie": "Or & Argent",
+    "pays": "Pérou",
+    "annee": 1903,
+    "type": "estimation",
+    "estimations": {
+      "f": 5,
+      "vf": 7,
+      "xf": 7,
+      "au": 9,
+      "unc": 14
+    },
+    "gradeReference": "xf",
+    "prixEstime": 7,
+    "sourceAdjudication": "Numista — catalogue (type n°9064, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/9064",
+    "numistaId": 9064,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1903. Tirage : 887 000 exemplaires. Le prix dépend de l'état de conservation : de 5 € à 14 € selon le grade (F 5 €, TB 7 €, TTB 7 €, SUP 9 €, SPL/NEUF 14 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Monnaie_-_P%C3%A9rou%2C_R%C3%A9publique%2C_1_dinero%2C_1903_-_btv1b113468828_%281_of_2%29.jpg/960px-Monnaie_-_P%C3%A9rou%2C_R%C3%A9publique%2C_1_dinero%2C_1903_-_btv1b113468828_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 900‰",
+      "poids": 2.5,
+      "diametre": 17.8,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM 204.2 ; Schön 10"
+    },
+    "verification": "verifie",
+    "_req": 1903,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_P%C3%A9rou,_R%C3%A9publique,_1_dinero,_1903_-_btv1b113468828_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "1 dinero Lima — 1903 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-32562-155881",
+    "slug": "8-soles-1844-n32562",
+    "titre": "8 soles — 1844",
+    "categorie": "Or & Argent",
+    "pays": "Bolivie",
+    "annee": 1844,
+    "type": "estimation",
+    "estimations": {
+      "unc": 2318
+    },
+    "gradeReference": "unc",
+    "prixEstime": 2318,
+    "sourceAdjudication": "Numista — catalogue (type n°32562, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/32562",
+    "numistaId": 32562,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1844, atelier Potosí. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 2 318 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Monnaie_-_Bolivie%2C_R%C3%A9publique%2C_8_soles%2C_1844_-_btv1b11346959j_%281_of_2%29.jpg/960px-Monnaie_-_Bolivie%2C_R%C3%A9publique%2C_8_soles%2C_1844_-_btv1b11346959j_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 903‰",
+      "poids": 27,
+      "diametre": 37.5,
+      "dimensions": null,
+      "atelier": "Potosí",
+      "reference": "KM 103"
+    },
+    "verification": "verifie",
+    "_req": 1844,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Bolivie,_R%C3%A9publique,_8_soles,_1844_-_btv1b11346959j_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "8 soles — 1844 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-35256-163896",
+    "slug": "8-escudos-1836-n35256",
+    "titre": "8 Escudos — 1836",
+    "categorie": "Or & Argent",
+    "pays": "Chili",
+    "annee": 1836,
+    "type": "estimation",
+    "estimations": {
+      "vf": 2892,
+      "xf": 3756,
+      "au": 4207,
+      "unc": 4207
+    },
+    "gradeReference": "xf",
+    "prixEstime": 3756,
+    "sourceAdjudication": "Numista — catalogue (type n°35256, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/35256",
+    "numistaId": 35256,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1836, atelier Casa de Moneda de Chile. Tirage : 27 000 exemplaires. Le prix dépend de l'état de conservation : de 2 892 € à 4 207 € selon le grade (TB 2 892 €, TTB 3 756 €, SUP 4 207 €, SPL/NEUF 4 207 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Monnaie_-_Chili%2C_R%C3%A9publique%2C_8_escudos%2C_Santiago%2C_1836_-_btv1b11346982n_%281_of_2%29.jpg/960px-Monnaie_-_Chili%2C_R%C3%A9publique%2C_8_escudos%2C_Santiago%2C_1836_-_btv1b11346982n_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Or 875‰",
+      "poids": 27,
+      "diametre": 37.5,
+      "dimensions": null,
+      "atelier": "Casa de Moneda de Chile",
+      "reference": "KM 93 ; Fr 37"
+    },
+    "verification": "verifie",
+    "_req": 1836,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Chili,_R%C3%A9publique,_8_escudos,_Santiago,_1836_-_btv1b11346982n_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "8 Escudos — 1836 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-55960-222452",
+    "slug": "1-peso-1873-n55960",
+    "titre": "1 Peso — 1873",
+    "categorie": "Or & Argent",
+    "pays": "Chili",
+    "annee": 1873,
+    "type": "estimation",
+    "estimations": {
+      "au": 344
+    },
+    "gradeReference": "au",
+    "prixEstime": 344,
+    "sourceAdjudication": "Numista — catalogue (type n°55960, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/55960",
+    "numistaId": 55960,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1873, atelier Casa de Moneda de Chile. Tirage : 16 000 exemplaires. La cote du catalogue n'est renseignée que pour l'état SUP : 344 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Monnaie_-_Chili%2C_R%C3%A9publique%2C_1_peso%2C_Santiago%2C_1873_-_btv1b113469744_%281_of_2%29.jpg/960px-Monnaie_-_Chili%2C_R%C3%A9publique%2C_1_peso%2C_Santiago%2C_1873_-_btv1b113469744_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 1.52,
+      "diametre": 14,
+      "dimensions": null,
+      "atelier": "Casa de Moneda de Chile",
+      "reference": "KM 140"
+    },
+    "verification": "verifie",
+    "_req": 1873,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Chili,_R%C3%A9publique,_1_peso,_Santiago,_1873_-_btv1b113469744_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "1 Peso — 1873 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-7394-54488",
+    "slug": "8-reales-1831-n7394",
+    "titre": "8 reales — 1831",
+    "categorie": "Or & Argent",
+    "pays": "Mexique",
+    "annee": 1831,
+    "type": "estimation",
+    "estimations": {
+      "au": 235
+    },
+    "gradeReference": "au",
+    "prixEstime": 235,
+    "sourceAdjudication": "Numista — catalogue (type n°7394, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/7394",
+    "numistaId": 7394,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1831, atelier Alamos. La cote du catalogue n'est renseignée que pour l'état SUP : 235 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Monnaie_-_Mexique%2C_R%C3%A9publique%2C_8_r%C3%A9aux%2C_Durango%2C_1831_-_btv1b11346711j_%281_of_2%29.jpg/960px-Monnaie_-_Mexique%2C_R%C3%A9publique%2C_8_r%C3%A9aux%2C_Durango%2C_1831_-_btv1b11346711j_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 903‰",
+      "poids": 27.07,
+      "diametre": 38.9,
+      "dimensions": null,
+      "atelier": "Alamos",
+      "reference": "KM 377.4"
+    },
+    "verification": "verifie",
+    "_req": 1831,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Mexique,_R%C3%A9publique,_8_r%C3%A9aux,_Durango,_1831_-_btv1b11346711j_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "8 reales — 1831 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-28154-144858",
+    "slug": "10-sucres-1899-n28154",
+    "titre": "10 sucres — 1899",
+    "categorie": "Or & Argent",
+    "pays": "Équateur",
+    "annee": 1899,
+    "type": "estimation",
+    "estimations": {
+      "au": 1293
+    },
+    "gradeReference": "au",
+    "prixEstime": 1293,
+    "sourceAdjudication": "Numista — catalogue (type n°28154, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/28154",
+    "numistaId": 28154,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1899, atelier Heaton and Sons / The Mint Birmingham. Tirage : 50 000 exemplaires. La cote du catalogue n'est renseignée que pour l'état SUP : 1 293 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Monnaie_-_Equateur%2C_R%C3%A9publique%2C_10_sucres%2C_1899_-_btv1b113468093_%281_of_2%29.jpg/960px-Monnaie_-_Equateur%2C_R%C3%A9publique%2C_10_sucres%2C_1899_-_btv1b113468093_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 8.14,
+      "diametre": 22,
+      "dimensions": null,
+      "atelier": "Heaton and Sons / The Mint Birmingham",
+      "reference": "KM 56 ; Fr 10"
+    },
+    "verification": "verifie",
+    "_req": 1899,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Equateur,_R%C3%A9publique,_10_sucres,_1899_-_btv1b113468093_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "10 sucres — 1899 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-206018-510513",
@@ -2787,6 +3322,7 @@
       "reference": "Pick 94a ; Fayette 26/44 ; BDF 193903"
     },
     "verification": "verifie",
+    "_req": 1941,
     "imagePage": "https://commons.wikimedia.org/wiki/File:France_100_Francs-1941.jpg",
     "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
     "imageAlt": "100 francs Sully (type 1939) — 1941 : photographie du type de billet décrit"
