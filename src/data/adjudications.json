@@ -3758,6 +3758,38 @@
     "imageAlt": "1 Peso — 1873 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-7394-54535",
+    "slug": "8-reales-1861-n7394",
+    "titre": "8 reales — 1861",
+    "categorie": "Or & Argent",
+    "pays": "Mexique",
+    "annee": 1861,
+    "type": "estimation",
+    "estimations": {
+      "unc": 672
+    },
+    "gradeReference": "unc",
+    "prixEstime": 672,
+    "sourceAdjudication": "Numista — catalogue (type n°7394, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/7394",
+    "numistaId": 7394,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1861, atelier Alamos. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 672 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monnaie_-_Mexique%2C_R%C3%A9publique%2C_8_r%C3%A9aux%2C_Oaxaca%2C_1861_-_btv1b11346714w_%281_of_2%29.jpg/960px-Monnaie_-_Mexique%2C_R%C3%A9publique%2C_8_r%C3%A9aux%2C_Oaxaca%2C_1861_-_btv1b11346714w_%281_of_2%29.jpg",
+    "caracteristiques": {
+      "metal": "Argent 903‰",
+      "poids": 27.07,
+      "diametre": 38.9,
+      "dimensions": null,
+      "atelier": "Alamos",
+      "reference": "KM 377.4"
+    },
+    "verification": "verifie",
+    "_req": 1861,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Mexique,_R%C3%A9publique,_8_r%C3%A9aux,_Oaxaca,_1861_-_btv1b11346714w_(1_of_2).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "8 reales — 1861 : photographie du type de pièce décrit"
+  },
+  {
     "id": "numista-7394-54488",
     "slug": "8-reales-1831-n7394",
     "titre": "8 reales — 1831",
@@ -4805,6 +4837,166 @@
     "imagePage": "https://commons.wikimedia.org/wiki/File:Zimbabwe_$20_trillion_2009_Reverse.jpg",
     "imageCredit": "User:Marianian - Reserve Bank of Zimbabwe — Public domain (Wikimedia Commons)",
     "imageAlt": "20 000 000 000 000 Dollars — 2008 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-206542-512358",
+    "slug": "20-francs-travail-et-science-type-1940-1941-n206542",
+    "titre": "20 francs Travail et Science (type 1940) — 1941",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1941,
+    "type": "estimation",
+    "estimations": {
+      "vf": 21
+    },
+    "gradeReference": "vf",
+    "prixEstime": 21,
+    "sourceAdjudication": "Numista — catalogue (type n°206542, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/206542",
+    "numistaId": 206542,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1941. La cote du catalogue n'est renseignée que pour l'état TB : 21 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/France_20_Francs-1940.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "160 x 97 mm",
+      "atelier": "Banque de France",
+      "reference": "Fayette 12/15 ; Pick 92b ; BDF 194001"
+    },
+    "verification": "verifie",
+    "_req": 1941,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_20_Francs-1940.jpg",
+    "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
+    "imageAlt": "20 francs Travail et Science (type 1940) — 1941 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-206551-512415",
+    "slug": "10-francs-minerve-type-1915-modifie-1939-n206551",
+    "titre": "10 francs Minerve (type 1915 modifié) — 1939",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1939,
+    "type": "estimation",
+    "estimations": {
+      "vf": 3
+    },
+    "gradeReference": "vf",
+    "prixEstime": 3,
+    "sourceAdjudication": "Numista — catalogue (type n°206551, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/206551",
+    "numistaId": 206551,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1939. La cote du catalogue n'est renseignée que pour l'état TB : 3 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/France_10_Francs-1939.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "138 x 88 mm",
+      "atelier": "Banque de France",
+      "reference": "Fayette 07/03 ; Pick 84"
+    },
+    "verification": "verifie",
+    "_req": 1939,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_10_Francs-1939.jpg",
+    "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
+    "imageAlt": "10 francs Minerve (type 1915 modifié) — 1939 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-206516-512130",
+    "slug": "50-francs-ceres-type-1933-1936-n206516",
+    "titre": "50 francs Cérès (type 1933) — 1936",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1936,
+    "type": "estimation",
+    "estimations": {
+      "vf": 20
+    },
+    "gradeReference": "vf",
+    "prixEstime": 20,
+    "sourceAdjudication": "Numista — catalogue (type n°206516, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/206516",
+    "numistaId": 206516,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1936. La cote du catalogue n'est renseignée que pour l'état TB : 20 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/France_50_Francs-1936.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "155 x 90 mm",
+      "atelier": "Banque de France",
+      "reference": "Fayette 17/25 ; Pick 81"
+    },
+    "verification": "verifie",
+    "_req": 1936,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_50_Francs-1936.jpg",
+    "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
+    "imageAlt": "50 francs Cérès - type 1933 — 1936 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-206630-512923",
+    "slug": "5-francs-violet-type-1917-1922-n206630",
+    "titre": "5 francs Violet (type 1917) — 1922",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1922,
+    "type": "estimation",
+    "estimations": {
+      "vf": 5
+    },
+    "gradeReference": "vf",
+    "prixEstime": 5,
+    "sourceAdjudication": "Numista — catalogue (type n°206630, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/206630",
+    "numistaId": 206630,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1922. La cote du catalogue n'est renseignée que pour l'état TB : 5 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/France_5_Francs-1922.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "125 x 80 mm",
+      "atelier": "Banque de France",
+      "reference": "Fayette 03/06 ; Pick 72c ; BDF 191701"
+    },
+    "verification": "verifie",
+    "_req": 1922,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_5_Francs-1922.jpg",
+    "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
+    "imageAlt": "5 francs Violet (type 1917) — 1922 : photographie du type de billet décrit"
+  },
+  {
+    "id": "numista-205532-507920",
+    "slug": "10-000-francs-bonaparte-type-1955-1956-n205532",
+    "titre": "10 000 francs Bonaparte (type 1955) — 1956",
+    "categorie": "Billets Français",
+    "pays": "France",
+    "annee": 1956,
+    "type": "estimation",
+    "estimations": {
+      "vf": 113
+    },
+    "gradeReference": "vf",
+    "prixEstime": 113,
+    "sourceAdjudication": "Numista — catalogue (type n°205532, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/205532",
+    "numistaId": 205532,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1956. La cote du catalogue n'est renseignée que pour l'état TB : 113 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/France_10000_francs_Bonaparte_01.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "172 x 92 mm",
+      "atelier": "Banque de France",
+      "reference": "Pick 136a ; Fayette 51/06"
+    },
+    "verification": "verifie",
+    "_req": 1956,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_10000_francs_Bonaparte_01.jpg",
+    "imageCredit": "French Banknote Designers (No Copyright) — Public domain (Wikimedia Commons)",
+    "imageAlt": "10000 francs Bonaparte (type 1955) — 1956 : photographie du type de billet décrit"
   },
   {
     "id": "numista-206397-511831",
