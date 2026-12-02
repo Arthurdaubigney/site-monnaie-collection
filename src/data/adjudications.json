@@ -4463,6 +4463,76 @@
     "imageAlt": "100 yen - Showa — 1958 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-22984-122003",
+    "slug": "1-birr-menelik-ii-patte-avant-gauche-levee-1897-n22984",
+    "titre": "1 birr argent Menelik II — 1897",
+    "categorie": "Or & Argent",
+    "pays": "Éthiopie",
+    "annee": 1897,
+    "type": "estimation",
+    "estimations": {
+      "vg": 55,
+      "f": 55,
+      "vf": 65,
+      "xf": 112,
+      "au": 229,
+      "unc": 535
+    },
+    "gradeReference": "xf",
+    "prixEstime": 112,
+    "sourceAdjudication": "Numista — catalogue (type n°22984, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/22984",
+    "numistaId": 22984,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1897, atelier Monnaie de Paris. Tirage : 418 000 exemplaires. Le prix dépend de l'état de conservation : de 55 € à 535 € selon le grade (TB- 55 €, F 55 €, TB 65 €, TTB 112 €, SUP 229 €, SPL/NEUF 535 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/1_birr_Ethiopia_1897XF.png/960px-1_birr_Ethiopia_1897XF.png",
+    "caracteristiques": {
+      "metal": "Argent 835‰",
+      "poids": 28.07,
+      "diametre": 40,
+      "dimensions": null,
+      "atelier": "Monnaie de Paris",
+      "reference": "KM 5 ; Schön 6"
+    },
+    "verification": "verifie",
+    "_req": 1897,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_birr_Ethiopia_1897XF.png",
+    "imageCredit": "Windrain — CC0 (Wikimedia Commons)",
+    "imageAlt": "1 birr - Menelik II (patte avant gauche levée) — 1897 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-1037-83329",
+    "slug": "100-won-1970-n1037",
+    "titre": "100 won — 1970",
+    "categorie": "Monnaies & Billets de Voyage",
+    "pays": "Corée du Sud",
+    "annee": 1970,
+    "type": "estimation",
+    "estimations": {
+      "vf": 0,
+      "xf": 2
+    },
+    "gradeReference": "xf",
+    "prixEstime": 2,
+    "sourceAdjudication": "Numista — catalogue (type n°1037, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/1037",
+    "numistaId": 1037,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1970, atelier Korea Minting and Security Printing Corporation. Tirage : 1 500 000 exemplaires. Le prix dépend de l'état de conservation : de 0 € à 2 € selon le grade (TB 0 €, TTB 2 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/100_won_1970_obverse.jpeg",
+    "caracteristiques": {
+      "metal": "Cupronickel (75% Copper, 25% Nickel)",
+      "poids": 5.42,
+      "diametre": 24,
+      "dimensions": null,
+      "atelier": "Korea Minting and Security Printing Corporation",
+      "reference": "KM 9 ; Schön 58"
+    },
+    "verification": "verifie",
+    "_req": 1970,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:100_won_1970_obverse.jpeg",
+    "imageCredit": "The Bank of Korea — South Korean currency (Wikimedia Commons)",
+    "imageAlt": "100 won — 1970 : photographie du type de pièce décrit"
+  },
+  {
     "id": "numista-206397-511831",
     "slug": "50-francs-jacques-coeur-type-1941-1941-n206397",
     "titre": "50 francs Jacques Coeur (type 1941) — 1941",
