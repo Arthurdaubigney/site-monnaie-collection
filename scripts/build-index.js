@@ -32,7 +32,7 @@ function build() {
     const grades = est && a.estimations ? Object.keys(a.estimations) : a.grade ? [a.grade] : [];
     return {
       s: a.slug, t: a.titre, c: a.categorie, p: a.pays, a: a.annee, e: est ? a.prixEstime : a.prixAdjudication, ...(est ? { y: 'e' } : {}),
-      i: a.imageUrl ? manifest[a.imageUrl] || a.imageUrl : null, m: a.caracteristiques.metal, g: a.grade || null,
+      ...(a.drouot ? { d: 1 } : {}), i: a.imageUrl ? manifest[a.imageUrl] || a.imageUrl : null, m: a.caracteristiques.metal, g: a.grade || null,
       eg: [...new Set(grades.map(bucket).filter(Boolean))],
       k: norm([a.titre, a.pays, a.annee, a.caracteristiques.metal, a.caracteristiques.reference, a.categorie, a.grade || ''].join(' ')),
     };

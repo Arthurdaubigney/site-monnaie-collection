@@ -9,8 +9,10 @@ export const abs = (path: string) => `${SITE_URL}${path}`;
 export function faqFor(a: Adjudication) {
   const qa = [
     {
-      q: isEstimation(a) ? `Quelle est la valeur de « ${a.titre} » ?` : `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
-      r: isEstimation(a)
+      q: a.drouot ? `Où est vendu « ${a.titre} » ?` : isEstimation(a) ? `Quelle est la valeur de « ${a.titre} » ?` : `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
+      r: a.drouot
+        ? `Ce lot a été repéré en vente chez ${a.drouot.maison} via Drouot, estimé de ${eur(a.drouot.estimationBasse)} à ${eur(a.drouot.estimationHaute)}. Il n’est pas vendu par Cabinet Numismatique.`
+        : isEstimation(a)
         ? `Le catalogue Numista estime ce type à ${eur(prixAffiche(a))} en état ${a.gradeReference?.toUpperCase()}. Il s’agit d’une cote indicative, pas d’un prix constaté en vente.`
         : `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été vendu ${eur(prixAffiche(a))}. Source : ${a.sourceAdjudication}.`,
     },

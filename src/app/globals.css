@@ -336,3 +336,9 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 /* Pages intérieures : le premier bloc démarre juste sous l'en-tête de verre */
 .page-enter > .section:first-child { padding-top: clamp(28px, 4vw, 56px); }
 .page-enter > article.wrap { padding-top: 8px; }
+
+/* ---- Lots vus chez Drouot ---- */
+.badge-drouot { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font: 600 .68rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); background: rgba(230, 194, 122, .12); border: 1px solid rgba(230, 194, 122, .45); }
+.badge-drouot::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+.drouot-note { margin: 22px 0 8px; padding: 22px 24px; border-radius: var(--radius); background: var(--glass); border: 1px solid rgba(230, 194, 122, .4); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); display: grid; gap: 14px; justify-items: start; }
+.drouot-note p { margin: 0; color: var(--ink-2); }

@@ -18,10 +18,12 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const a = getBySlug((await params).slug);
   if (!a) return {};
   const est = isEstimation(a);
-  const title = est ? `${a.titre} : valeur et estimation par état` : `${a.titre} : valeur et prix de vente`;
+  const title = a.drouot ? `${a.titre} : estimation et lot vu chez Drouot` : est ? `${a.titre} : valeur et estimation par état` : `${a.titre} : valeur et prix de vente`;
   const description = (
     est
-      ? `${a.titre} : estimation ${eur(prixAffiche(a))} (état ${a.gradeReference?.toUpperCase()}), cote par état de conservation. ${a.raisonTechnique}`
+      ? a.drouot
+        ? `${a.titre} : lot vu chez ${a.drouot.maison} via Drouot, estimé de ${eur(a.drouot.estimationBasse)} à ${eur(a.drouot.estimationHaute)}. ${a.raisonTechnique}`
+        : `${a.titre} : estimation ${eur(prixAffiche(a))} (état ${a.gradeReference?.toUpperCase()}), cote par état de conservation. ${a.raisonTechnique}`
       : `${a.titre} vendu ${eur(prixAffiche(a))}${a.grade ? ` (état ${a.grade})` : ''}. ${a.raisonTechnique}`
   ).slice(0, 158);
   const img = imgSrc(a.imageUrl);
@@ -64,12 +66,19 @@ export default async function Fiche({ params }: P) {
         </div>
         <div>
           <p className="eyebrow">{a.categorie}</p>
+          {a.drouot && <p><span className="badge-drouot">Vu chez Drouot</span></p>}
           <h1>{a.titre}<span className="h1-sub">{est ? 'Valeur & Estimation' : 'Valeur & Prix de vente'}</span></h1>
           <div className="verdict">
             <span className="big">{eur(prixAffiche(a))}</span>
-            <span>{est ? `Estimation catalogue, état ${GRADES[a.gradeReference ?? '']?.split(' ')[0] ?? a.gradeReference}` : `Prix de vente constaté${vente ? ` le ${vente}` : ''}`}</span>
+            <span>{a.drouot ? `Estimation de la maison de ventes : ${eur(a.drouot.estimationBasse)} à ${eur(a.drouot.estimationHaute)}` : est ? `Estimation catalogue, état ${GRADES[a.gradeReference ?? '']?.split(' ')[0] ?? a.gradeReference}` : `Prix de vente constaté${vente ? ` le ${vente}` : ''}`}</span>
             <small>Source : <a href={a.urlSource} rel="noopener nofollow">{a.sourceAdjudication}</a>{a.lot ? ` — lot ${a.lot}` : ''}</small>
           </div>
+          {a.drouot && (
+            <aside className="drouot-note" aria-label="Lot vu chez Drouot">
+              <p>Lot vu en vente chez {a.drouot.maison} via Drouot, le {dateFr(a.drouot.dateVente)}. Ce lot n’est pas vendu par Cabinet Numismatique.</p>
+              <a className="btn btn--bronze" href={a.drouot.lienLot} target="_blank" rel="nofollow noopener noreferrer">Voir sur Drouot</a>
+            </aside>
+          )}
           {est && a.estimations && (
             <section aria-labelledby="etat-title">
               <h2 id="etat-title" className="h-sm">Cote selon l’état de conservation</h2>

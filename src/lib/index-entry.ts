@@ -6,7 +6,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
 export function toIndexEntry(a: Adjudication): IndexEntry {
   return {
     s: a.slug, t: a.titre, c: a.categorie, p: a.pays, a: a.annee, e: prixAffiche(a), ...(isEstimation(a) ? { y: 'e' as const } : {}),
-    i: imgSrc(a.imageUrl), m: a.caracteristiques.metal, g: a.grade ?? null, eg: gradesOf(a),
+    ...(a.drouot ? { d: 1 as const } : {}), i: imgSrc(a.imageUrl), m: a.caracteristiques.metal, g: a.grade ?? null, eg: gradesOf(a),
     k: norm([a.titre, a.pays, a.annee, a.caracteristiques.metal, a.caracteristiques.reference, a.categorie, a.grade ?? ''].join(' ')),
   };
 }

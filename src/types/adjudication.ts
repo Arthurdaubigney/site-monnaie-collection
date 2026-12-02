@@ -43,6 +43,8 @@ export interface Adjudication {
   gradeReference?: string;
   prixEstime?: number;
   numistaId?: number;
+  /** Lot repéré en vente chez Drouot (fiche d'information : la vente n'est pas faite par le Cabinet). */
+  drouot?: { maison: string; dateVente: string; lienLot: string; numeroLot?: string | null; estimationBasse: number; estimationHaute: number };
   /** Estimation basse publiée avant la vente, en euros (optionnelle). */
   estimation?: number | null;
   sourceAdjudication: string;
@@ -79,5 +81,6 @@ export interface IndexEntry {
   g?: string | null; // grade
   y?: 'e'; // présent si le prix est une estimation
   eg?: string[]; // états disponibles (tb, ttb, sup, neuf, usé)
+  d?: 1; // lot vu chez Drouot
   k: string; // texte de recherche normalisé (titre, pays, année, métal, référence…)
 }

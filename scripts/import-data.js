@@ -97,6 +97,7 @@ function normalise(r) {
       reference: str(c.reference ?? r.reference),
     },
     verification: 'verifie',
+    ...(r.drouot ? { drouot: r.drouot } : {}),
     ...(r.type === 'estimation' ? { type: 'estimation', prixEstime: num(r.prixEstime), gradeReference: str(r.gradeReference), numistaId: num(r.numistaId), estimations: typeof r.estimations === 'string' ? JSON.parse(r.estimations) : r.estimations ?? null } : {}),
   };
 }
@@ -109,7 +110,8 @@ function validate(a, line) {
   if (a.categorie && !CATEGORIES.includes(a.categorie)) e.push(`catégorie inconnue « ${a.categorie} » (attendu : ${CATEGORIES.join(' | ')})`);
   if (!Number.isInteger(a.annee)) e.push('« annee » invalide');
   if (a.type === 'estimation') {
-    if (!(a.prixEstime > 0) || !a.estimations) e.push('estimation : « prixEstime » et « estimations » (par grade) obligatoires');
+    if (!(a.prixEstime > 0) || (!a.estimations && !a.drouot)) e.push('estimation : « prixEstime » et « estimations » (par grade) obligatoires');
+    if (a.drouot && !/^https:\/\/(www\.)?drouot\.com\//.test(a.drouot.lienLot || '')) e.push('drouot.lienLot doit pointer vers drouot.com');
   } else if (!(a.prixAdjudication > 0)) e.push('« prixAdjudication » absent ou non numérique — aucune estimation inventée n’est acceptée');
   if (a.urlSource && !/^https?:\/\//.test(a.urlSource)) e.push('« urlSource » doit être une URL http(s)');
   if (!a.imageUrl) e.push('« imageUrl » manquante : une fiche n’est publiée qu’avec prix vérifié ET photographie');
