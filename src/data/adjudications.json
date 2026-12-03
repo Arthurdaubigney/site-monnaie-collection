@@ -6721,5 +6721,113 @@
       "estimationBasse": 500,
       "estimationHaute": 600
     }
+  },
+  {
+    "id": "drouot-36126428",
+    "slug": "40-francs-or-napoleon-ier-tete-lauree-1811-atelier-a-drouot-36126428",
+    "titre": "40 francs or Napoléon Ier tête laurée, 1811 (atelier A)",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1811,
+    "type": "estimation",
+    "prixEstime": 800,
+    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 281",
+    "urlSource": "https://drouot.com/fr/l/36126428-40-franc-napoleon-i-gold-coin-1811-a-weight-13-g-as-is",
+    "dateVente": "2026-12-03",
+    "lot": "281",
+    "raisonTechnique": "Pièce de 40 francs en or de Napoléon Ier à la tête laurée, millésime 1811, atelier A (Paris), d'environ 13 g. Elle est vendue en l'état, sans indication de grade. Estimation de la maison de ventes : 800 € à 1 200 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Quarante_francs_Napol%C3%A9on_%C3%A0_t%C3%AAte_laur%C3%A9e%2C_1811%2C_NM165.jpg/960px-Quarante_francs_Napol%C3%A9on_%C3%A0_t%C3%AAte_laur%C3%A9e%2C_1811%2C_NM165.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Quarante_francs_Napol%C3%A9on_%C3%A0_t%C3%AAte_laur%C3%A9e,_1811,_NM165.jpg",
+    "imageCredit": "CC0 (Wikimedia Commons)",
+    "imageAlt": "40 francs or Napoléon Ier tête laurée, 1811 (atelier A) : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 13.0,
+      "diametre": 26,
+      "dimensions": null,
+      "atelier": "Paris (A)",
+      "reference": "40 francs Napoléon Ier, tête laurée"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36126428-40-franc-napoleon-i-gold-coin-1811-a-weight-13-g-as-is",
+      "numeroLot": "281",
+      "estimationBasse": 800,
+      "estimationHaute": 1200
+    }
+  },
+  {
+    "id": "drouot-36126421",
+    "slug": "20-francs-or-marianne-coq-1910-drouot-36126421",
+    "titre": "20 francs or Marianne (Coq), 1910",
+    "categorie": "Or & Argent",
+    "pays": "France",
+    "annee": 1910,
+    "type": "estimation",
+    "prixEstime": 500,
+    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 274",
+    "urlSource": "https://drouot.com/fr/l/36126421-1910-twenty-franc-gold-rooster-coin-weight-6-45-g-as-is",
+    "dateVente": "2026-12-03",
+    "lot": "274",
+    "raisonTechnique": "Pièce de 20 francs en or au type Marianne dit « au Coq », millésime 1910, de 6,45 g. Elle est vendue en l'état, sans indication de grade. Estimation de la maison de ventes : 500 € à 600 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marianne-Coq-1910-20_F.jpg/960px-Marianne-Coq-1910-20_F.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Marianne-Coq-1910-20_F.jpg",
+    "imageCredit": "Le grand Albert — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "20 francs or Marianne (Coq), 1910 : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 6.45,
+      "diametre": 21,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "20 francs Marianne dite « au Coq »"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36126421-1910-twenty-franc-gold-rooster-coin-weight-6-45-g-as-is",
+      "numeroLot": "274",
+      "estimationBasse": 500,
+      "estimationHaute": 600
+    }
+  },
+  {
+    "id": "drouot-36001197",
+    "slug": "solidus-d-or-de-justin-ii-constantinople-drouot-36001197",
+    "titre": "Solidus d'or de Justin II, Constantinople",
+    "categorie": "Or & Argent",
+    "pays": "Empire byzantin",
+    "annee": 578,
+    "type": "estimation",
+    "prixEstime": 910,
+    "sourceAdjudication": "Drouot — Artemis Fine Arts (Louisville, États-Unis), vente du 3 décembre 2026, lot 47",
+    "urlSource": "https://drouot.com/fr/l/36001197-byzantine-gold-solidus-of-justin-ii-light-weight-22-siliquae",
+    "dateVente": "2026-12-03",
+    "lot": "47",
+    "raisonTechnique": "Solidus d'or léger de 22 siliques de l'empereur byzantin Justin II (565-578), frappé à Constantinople : buste casqué de l'empereur au droit, Constantinopolis assise au revers. Il pèse 4,2 g pour 19 mm et est décrit en TTB à superbe, bien centré. L'estimation est donnée à l'origine en dollars (1 000 à 1 500 USD) ; la maison annonce 30 % de frais. La photographie montre un solidus de Justin II du même règne. Estimation de la maison de ventes : 910 € à 1 400 €.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gold_solidus%2C_Byzantine%2C_Justin_II%2C_565-578.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Gold_solidus,_Byzantine,_Justin_II,_565-578.jpg",
+    "imageCredit": "UnknownUnknown  / Photography: CNG coins — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "Solidus d'or de Justin II, Constantinople : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or",
+      "poids": 4.2,
+      "diametre": 19,
+      "dimensions": null,
+      "atelier": "Constantinople",
+      "reference": "Solidus léger de 22 siliques, Justin II"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Artemis Fine Arts (Louisville, États-Unis)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36001197-byzantine-gold-solidus-of-justin-ii-light-weight-22-siliquae",
+      "numeroLot": "47",
+      "estimationBasse": 910,
+      "estimationHaute": 1400
+    }
   }
 ]
