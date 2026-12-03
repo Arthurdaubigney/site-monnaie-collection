@@ -6880,6 +6880,108 @@
     "imageAlt": "5 Kronor — 1946 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-2220-12266",
+    "slug": "2-centavos-bronze-republique-argentine-1890-n2220",
+    "titre": "2 centavos bronze, République argentine — 1890",
+    "categorie": "Monnaies & Billets de Voyage",
+    "pays": "Argentine",
+    "annee": 1890,
+    "type": "estimation",
+    "estimations": {
+      "g": 1,
+      "vg": 1,
+      "f": 2,
+      "vf": 2,
+      "xf": 2,
+      "au": 11,
+      "unc": 21
+    },
+    "gradeReference": "xf",
+    "prixEstime": 2,
+    "sourceAdjudication": "Numista — catalogue (type n°2220, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/2220",
+    "numistaId": 2220,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1890. Tirage : 3 609 000 exemplaires. Le prix dépend de l'état de conservation : de 1 € à 21 € selon le grade (B 1 €, TB- 1 €, F 2 €, TB 2 €, TTB 2 €, SUP 11 €, SPL/NEUF 21 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Obverse_of_2_centavos_1890%2C_Argentina.jpg/960px-Obverse_of_2_centavos_1890%2C_Argentina.jpg",
+    "caracteristiques": {
+      "metal": "Bronze",
+      "poids": 10,
+      "diametre": 30,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "CJ 31 ; KM 33"
+    },
+    "verification": "verifie",
+    "_req": 1890,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Obverse_of_2_centavos_1890,_Argentina.jpg",
+    "imageCredit": "Dengne — CC0 (Wikimedia Commons)",
+    "imageAlt": "2 centavos — 1890 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-49742-207117",
+    "slug": "1-peso-coupe-du-monde-de-football-italie-1990-cuba-1989-n49742",
+    "titre": "1 peso Coupe du monde de football Italie 1990, Cuba — 1989",
+    "categorie": "Monnaies & Billets de Voyage",
+    "pays": "Cuba",
+    "annee": 1989,
+    "type": "estimation",
+    "estimations": {
+      "unc": 5
+    },
+    "gradeReference": "unc",
+    "prixEstime": 5,
+    "sourceAdjudication": "Numista — catalogue (type n°49742, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/49742",
+    "numistaId": 49742,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1989, atelier Empresa Cubana de Acuñaciones. Tirage : 2 000 exemplaires. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 5 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/1_%D0%BF%D0%B5%D1%81%D0%BE._%D0%9A%D1%83%D0%B1%D0%B0._1989._%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%BC%D0%B8%D1%80%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83_1990%2C_%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F_-_%D0%9A%D0%BE%D0%BB%D0%B8%D0%B7%D0%B5%D0%B9.jpg",
+    "caracteristiques": {
+      "metal": "Cupronickel",
+      "poids": 11.3,
+      "diametre": 29.9,
+      "dimensions": null,
+      "atelier": "Empresa Cubana de Acuñaciones",
+      "reference": "KM 248 ; JMA AAEE241"
+    },
+    "verification": "verifie",
+    "_req": 1989,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_%D0%BF%D0%B5%D1%81%D0%BE._%D0%9A%D1%83%D0%B1%D0%B0._1989._%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%BC%D0%B8%D1%80%D0%B0_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83_1990,_%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F_-_%D0%9A%D0%BE%D0%BB%D0%B8%D0%B7%D0%B5%D0%B9.jpg",
+    "imageCredit": "Crowley90789 — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageAlt": "1 Peso (Coupe du monde de football Italie 1990) — 1989 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-62480-572316",
+    "slug": "1-peso-jose-marti-centenaire-de-sa-mort-cuba-1995-n62480",
+    "titre": "1 peso José Martí (centenaire de sa mort), Cuba — 1995",
+    "categorie": "Monnaies & Billets de Voyage",
+    "pays": "Cuba",
+    "annee": 1995,
+    "type": "estimation",
+    "estimations": {
+      "unc": 16
+    },
+    "gradeReference": "unc",
+    "prixEstime": 16,
+    "sourceAdjudication": "Numista — catalogue (type n°62480, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/62480",
+    "numistaId": 62480,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1995, atelier Empresa Cubana de Acuñaciones. Tirage : 3 000 exemplaires. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 16 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/1_%D0%BF%D0%B5%D1%81%D0%BE._%D0%9A%D1%83%D0%B1%D0%B0._1995._100_%D0%BB%D0%B5%D1%82_%D1%81%D0%BE_%D0%B4%D0%BD%D1%8F_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B8_%D0%A5%D0%BE%D1%81%D0%B5_%D0%9C%D0%B0%D1%80%D1%82%D0%B8%2C.jpg",
+    "caracteristiques": {
+      "metal": "Cuivre",
+      "poids": 31.1,
+      "diametre": 38,
+      "dimensions": null,
+      "atelier": "Empresa Cubana de Acuñaciones",
+      "reference": "KM 519 ; JMA AAEE611"
+    },
+    "verification": "verifie",
+    "_req": 1995,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_%D0%BF%D0%B5%D1%81%D0%BE._%D0%9A%D1%83%D0%B1%D0%B0._1995._100_%D0%BB%D0%B5%D1%82_%D1%81%D0%BE_%D0%B4%D0%BD%D1%8F_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B8_%D0%A5%D0%BE%D1%81%D0%B5_%D0%9C%D0%B0%D1%80%D1%82%D0%B8,.jpg",
+    "imageCredit": "Crowley90789 — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageAlt": "1 Peso (José Marti) — 1995 : photographie du type de pièce décrit"
+  },
+  {
     "id": "drouot-35975094",
     "slug": "lot-de-trois-billets-bleu-et-rose-1-000-francs-1922-et-1926-500-francs-1932-drouot-35975",
     "titre": "Lot de trois billets Bleu et Rose (1 000 francs 1922 et 1926, 500 francs 1932)",
