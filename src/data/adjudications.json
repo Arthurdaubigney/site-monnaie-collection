@@ -1875,44 +1875,6 @@
     "imageAlt": "5 francs Hercule de Dupré — 1996 : photographie du type de pièce décrit"
   },
   {
-    "id": "numista-712-3807",
-    "slug": "50-francs-guiraud-1951-n712",
-    "titre": "50 francs Guiraud — 1951",
-    "categorie": "Pièces Françaises",
-    "pays": "France",
-    "annee": 1951,
-    "type": "estimation",
-    "estimations": {
-      "g": 0,
-      "vg": 0,
-      "f": 0,
-      "vf": 1,
-      "xf": 2,
-      "au": 2,
-      "unc": 4
-    },
-    "gradeReference": "xf",
-    "prixEstime": 2,
-    "sourceAdjudication": "Numista — catalogue (type n°712, estimation), consulté le 30 novembre 2026",
-    "urlSource": "https://fr.numista.com/712",
-    "numistaId": 712,
-    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1951. Tirage : 68 629 600 exemplaires. Le prix dépend de l'état de conservation : de 0 € à 4 € selon le grade (B 0 €, TB- 0 €, F 0 €, TB 1 €, TTB 2 €, SUP 2 €, SPL/NEUF 4 €). Cote indicative, non constatée en vente.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/50_francs_Guiraud_avers.png",
-    "caracteristiques": {
-      "metal": "Bronze-aluminium (Cuivre 910‰ et Aluminium 90‰)",
-      "poids": 8,
-      "diametre": 27,
-      "dimensions": null,
-      "atelier": null,
-      "reference": "KM 918.1 ; Le Franc 425/5 ; Gadoury 880"
-    },
-    "verification": "verifie",
-    "_req": 1951,
-    "imagePage": "https://commons.wikimedia.org/wiki/File:50_francs_Guiraud_avers.png",
-    "imageCredit": "Prométhée33 — CC BY-SA 3.0 (Wikimedia Commons)",
-    "imageAlt": "50 francs Guiraud — 1951 : photographie du type de pièce décrit"
-  },
-  {
     "id": "numista-1178-5374",
     "slug": "2-francs-ceres-iiie-republique-avec-legende-1887-n1178",
     "titre": "2 francs Cérès (IIIe République, avec légende) — 1887",
@@ -5000,10 +4962,10 @@
   },
   {
     "id": "numista-217704-538640",
-    "slug": "1-dollar-straits-settlements-george-v-1935-n217704",
-    "titre": "1 dollar Straits Settlements (George V) — 1935",
+    "slug": "1-dollar-1935-n217704",
+    "titre": "1 Dollar — 1935",
     "categorie": "Monnaies & Billets de Voyage",
-    "pays": "Straits Settlements",
+    "pays": "Établissements des détroits",
     "annee": 1935,
     "type": "estimation",
     "estimations": {
@@ -5034,10 +4996,10 @@
   },
   {
     "id": "numista-208258-518596",
-    "slug": "5-kyats-de-birmanie-1965-n208258",
-    "titre": "5 kyats de Birmanie — 1965",
+    "slug": "5-kyats-1965-n208258",
+    "titre": "5 Kyats — 1965",
     "categorie": "Monnaies & Billets de Voyage",
-    "pays": "Birmanie",
+    "pays": "Myanmar",
     "annee": 1965,
     "type": "estimation",
     "estimations": {
@@ -5069,10 +5031,10 @@
   },
   {
     "id": "numista-15533-75958",
-    "slug": "1-dollar-straits-settlements-edouard-vii-1904-n15533",
-    "titre": "1 dollar Straits Settlements, Édouard VII — 1904",
+    "slug": "1-dollar-edward-vii-1904-n15533",
+    "titre": "1 dollar - Edward VII — 1904",
     "categorie": "Or & Argent",
-    "pays": "Straits Settlements",
+    "pays": "Établissements des détroits",
     "annee": 1904,
     "type": "estimation",
     "estimations": {
@@ -6759,42 +6721,6 @@
     }
   },
   {
-    "id": "drouot-36126421",
-    "slug": "20-francs-or-marianne-coq-1910-lot-de-saint-pair-sur-mer-drouot-36126421",
-    "titre": "20 francs or Marianne (Coq), 1910, lot de Saint-Pair-sur-Mer",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1910,
-    "type": "estimation",
-    "prixEstime": 500,
-    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 274",
-    "urlSource": "https://drouot.com/fr/l/36126421-1910-twenty-franc-gold-rooster-coin-weight-6-45-g-as-is",
-    "dateVente": "2026-12-03",
-    "lot": "274",
-    "raisonTechnique": "Pièce de 20 francs en or au type Marianne dit « au Coq », millésime 1910, de 6,45 g. Elle est vendue en l'état, sans indication de grade. Estimation de la maison de ventes : 500 € à 600 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marianne-Coq-1910-20_F.jpg/960px-Marianne-Coq-1910-20_F.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Marianne-Coq-1910-20_F.jpg",
-    "imageCredit": "Le grand Albert — CC BY-SA 3.0 (Wikimedia Commons)",
-    "imageAlt": "20 francs or Marianne (Coq), 1910, lot de Saint-Pair-sur-Mer : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 6.45,
-      "diametre": 21,
-      "dimensions": null,
-      "atelier": null,
-      "reference": "20 francs Marianne dite « au Coq »"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
-      "dateVente": "2026-12-03",
-      "lienLot": "https://drouot.com/fr/l/36126421-1910-twenty-franc-gold-rooster-coin-weight-6-45-g-as-is",
-      "numeroLot": "274",
-      "estimationBasse": 500,
-      "estimationHaute": 600
-    }
-  },
-  {
     "id": "drouot-36001197",
     "slug": "solidus-d-or-de-justin-ii-constantinople-drouot-36001197",
     "titre": "Solidus d'or de Justin II, Constantinople",
@@ -6828,6 +6754,150 @@
       "numeroLot": "47",
       "estimationBasse": 910,
       "estimationHaute": 1400
+    }
+  },
+  {
+    "id": "drouot-36126401",
+    "slug": "20-dollars-or-saint-gaudens-1922-drouot-36126401",
+    "titre": "20 dollars or Saint-Gaudens, 1922",
+    "categorie": "Or & Argent",
+    "pays": "États-Unis",
+    "annee": 1922,
+    "type": "estimation",
+    "prixEstime": 3000,
+    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 254",
+    "urlSource": "https://drouot.com/fr/l/36126401-20-dollar-gold-coin-dated-1922-weight-34-g-as-is-lot-sold-by",
+    "dateVente": "2026-12-03",
+    "lot": "254",
+    "raisonTechnique": "Double aigle américain de 20 dollars en or, millésime 1922, de 34 g. Le lot ne nomme pas le type, mais le Saint-Gaudens est le seul 20 dollars or frappé cette année-là. Il est vendu en l'état, désigné sans présentation physique et conservé en chambre forte. La photographie montre un millésime 1908 du même type. Estimation de la maison de ventes : 3 000 € à 3 500 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/NNC-US-1908-D-G%2420-Saint_Gaudens_%28Arabic_%26_motto%29.jpg/960px-NNC-US-1908-D-G%2420-Saint_Gaudens_%28Arabic_%26_motto%29.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:NNC-US-1908-D-G$20-Saint_Gaudens_(Arabic_%26_motto).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "20 dollars or Saint-Gaudens, 1922 : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 34.0,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Double aigle Saint-Gaudens"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36126401-20-dollar-gold-coin-dated-1922-weight-34-g-as-is-lot-sold-by",
+      "numeroLot": "254",
+      "estimationBasse": 3000,
+      "estimationHaute": 3500
+    }
+  },
+  {
+    "id": "drouot-36126403",
+    "slug": "20-dollars-or-saint-gaudens-1927-drouot-36126403",
+    "titre": "20 dollars or Saint-Gaudens, 1927",
+    "categorie": "Or & Argent",
+    "pays": "États-Unis",
+    "annee": 1927,
+    "type": "estimation",
+    "prixEstime": 3000,
+    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 256",
+    "urlSource": "https://drouot.com/fr/l/36126403-20-dollar-gold-coin-dated-1927-weight-34-g-as-is-lot-sold-by",
+    "dateVente": "2026-12-03",
+    "lot": "256",
+    "raisonTechnique": "Double aigle américain de 20 dollars en or, millésime 1927, de 34 g. Le lot ne nomme pas le type, mais le Saint-Gaudens est le seul 20 dollars or frappé cette année-là. Il est vendu en l'état, désigné sans présentation physique et conservé en chambre forte. La photographie montre un millésime 1908 du même type. Estimation de la maison de ventes : 3 000 € à 3 500 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/NNC-US-1908-D-G%2420-Saint_Gaudens_%28Arabic_%26_motto%29.jpg/960px-NNC-US-1908-D-G%2420-Saint_Gaudens_%28Arabic_%26_motto%29.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:NNC-US-1908-D-G$20-Saint_Gaudens_(Arabic_%26_motto).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "20 dollars or Saint-Gaudens, 1927 : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 34.0,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Double aigle Saint-Gaudens"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36126403-20-dollar-gold-coin-dated-1927-weight-34-g-as-is-lot-sold-by",
+      "numeroLot": "256",
+      "estimationBasse": 3000,
+      "estimationHaute": 3500
+    }
+  },
+  {
+    "id": "drouot-36126409",
+    "slug": "20-dollars-or-liberty-head-1900-drouot-36126409",
+    "titre": "20 dollars or Liberty Head, 1900",
+    "categorie": "Or & Argent",
+    "pays": "États-Unis",
+    "annee": 1900,
+    "type": "estimation",
+    "prixEstime": 3000,
+    "sourceAdjudication": "Drouot — Rois & Vaupres Enchères (Saint-Pair-sur-Mer), vente du 3 décembre 2026, lot 262",
+    "urlSource": "https://drouot.com/fr/l/36126409-20-dollar-gold-coin-dated-1900-weight-33-g-as-is-lot-sold-by",
+    "dateVente": "2026-12-03",
+    "lot": "262",
+    "raisonTechnique": "Double aigle américain de 20 dollars en or, millésime 1900, d'environ 33 g. Le lot ne nomme pas le type, mais le Liberty Head est le seul 20 dollars or frappé cette année-là. Il est vendu en l'état, désigné sans présentation physique et conservé en chambre forte. La photographie montre un millésime 1877 du même type. Estimation de la maison de ventes : 3 000 € à 3 500 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg/960px-NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:NNC-US-1877-G$20-Liberty_Head_(Twenty_Dollars_%26_motto).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "20 dollars or Liberty Head, 1900 : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 33.0,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Double aigle Liberty Head"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Rois & Vaupres Enchères (Saint-Pair-sur-Mer)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36126409-20-dollar-gold-coin-dated-1900-weight-33-g-as-is-lot-sold-by",
+      "numeroLot": "262",
+      "estimationBasse": 3000,
+      "estimationHaute": 3500
+    }
+  },
+  {
+    "id": "drouot-36262045",
+    "slug": "20-dollars-or-liberty-head-1853-drouot-36262045",
+    "titre": "20 dollars or Liberty Head, 1853",
+    "categorie": "Or & Argent",
+    "pays": "États-Unis",
+    "annee": 1853,
+    "type": "estimation",
+    "prixEstime": 1800,
+    "sourceAdjudication": "Drouot — Jonquet (Boulogne-Billancourt), vente du 3 décembre 2026, lot 3",
+    "urlSource": "https://drouot.com/fr/l/36262045-one-1853-us-20-gold-coin-33-4-grams",
+    "dateVente": "2026-12-03",
+    "lot": "3",
+    "raisonTechnique": "Double aigle américain de 20 dollars en or, millésime 1853, de 33,4 g, au type Liberty Head de la première période. L'état n'est pas précisé. La photographie montre un millésime 1877 du même dessin, avec une devise au revers que la pièce de 1853 n'a pas encore. Estimation de la maison de ventes : 1 800 € à 2 500 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg/960px-NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:NNC-US-1877-G$20-Liberty_Head_(Twenty_Dollars_%26_motto).jpg",
+    "imageCredit": "Public domain (Wikimedia Commons)",
+    "imageAlt": "20 dollars or Liberty Head, 1853 : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or 900‰",
+      "poids": 33.4,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Double aigle Liberty Head (type 1)"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Jonquet (Boulogne-Billancourt)",
+      "dateVente": "2026-12-03",
+      "lienLot": "https://drouot.com/fr/l/36262045-one-1853-us-20-gold-coin-33-4-grams",
+      "numeroLot": "3",
+      "estimationBasse": 1800,
+      "estimationHaute": 2500
     }
   }
 ]
