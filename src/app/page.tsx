@@ -17,9 +17,18 @@ export default function Home() {
   const lead = top.find((a) => a.imageUrl && !isEstimation(a)) ?? top.find((a) => a.imageUrl) ?? top[0];
   const featured = top.filter((a) => a.slug !== lead.slug).slice(0, 8);
 
-  // Bandeau : estimations de pièces et billets courants (cotes Numista, avec photo). Une seule liste dans la page.
-  const ticker: TickerItem[] = all
-    .filter((a) => isEstimation(a) && a.estimations && a.imageUrl)
+  // Bandeau : pièces et billets courants ou faciles à reconnaître qui valent pourtant un peu d'argent (cotes Numista, avec photo).
+  // Sélection éditoriale (ordre voulu, billets mêlés aux pièces), une seule liste dans la page.
+  const TICKER_PICKS = [
+    '50-francs-le-verrier', '50-francs-hercule-1978', '10-francs-berlioz', '1-franc-semeuse-argent-1916', '100-francs-corneille', '5-francs-hercule-de-dupre',
+    '20-francs-bayard', '5-francs-napoleon-iii-tete-nue-1856', '50-francs-racine', '10-deutsche-mark-argent-750-ans-de-berlin', '20-francs-debussy', '1-dollar-morgan',
+    '500-francs-chateaubriand', '2-francs-ceres-iiie', '50-francs-quentin', '5-cents-buffalo', '10-francs-coq-marianne-1906', 'billet-20-deutsche-mark-allemagne-1948',
+    '50-francs-ceres-type-1933', '1-cent-indian-head', '20-francs-travail-et-science', '5-francs-louis-philippe', '100-francs-sully', '2-euros-commemorative-finlande',
+    '50-nouveaux-francs-henri-iv', '1-yen-argent-meiji-japon-1904', '20-francs-napoleon-iii-tete-nue-1859', 'billet-de-100-000-milliards-de-dollars-zimbabwe', 'billet-de-10-000-francs-bonaparte', '20-francs-coq',
+  ];
+  const find = (k: string) => all.find((a) => a.slug.startsWith(k) && isEstimation(a) && a.estimations && a.imageUrl);
+  const ticker: TickerItem[] = TICKER_PICKS.map(find)
+    .filter((a): a is NonNullable<typeof a> => !!a)
     .map((a) => {
       const v = Object.values(a.estimations as Record<string, number>);
       return { slug: a.slug, titre: a.titre.replace(/\s+—\s+\d{4}$/, ''), min: Math.min(...v), max: Math.max(...v), image: imgSrc(a.imageUrl) };

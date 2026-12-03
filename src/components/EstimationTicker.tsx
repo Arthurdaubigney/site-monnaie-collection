@@ -64,7 +64,7 @@ export function EstimationTicker({ items }: { items: TickerItem[] }) {
       <div className="wrap ticker-head">
         <div className="ticker-lead">
           <h2 id="ticker-title">Estimations de référence</h2>
-          <p>Fourchettes de valeur, selon l’état de conservation, pour des pièces et billets courants en France.</p>
+          <p>Pièces et billets que l’on retrouve dans les tiroirs, qui peuvent valoir quelques euros… ou bien plus selon l’état et l’année.</p>
         </div>
         <div className="ticker-actions">
           <TallyForm label="Faire estimer les miens" />
@@ -90,7 +90,7 @@ export function EstimationTicker({ items }: { items: TickerItem[] }) {
           </ul>
         </div>
       </div>
-      <p className="wrap ticker-note">Estimations indicatives selon l’état, issues du catalogue Numista. Elles ne garantissent pas un prix de vente.</p>
+      <p className="wrap ticker-note">Estimations indicatives selon l’état, issues du catalogue Numista. Une année, une variante ou un état différents changent tout : le plus sûr reste de faire expertiser votre exemplaire. Elles ne garantissent pas un prix de vente.</p>
     </section>
   );
 }
