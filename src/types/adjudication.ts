@@ -1,9 +1,9 @@
 export const CATEGORIES = [
-  'Pièces Françaises',
-  'Billets Français',
-  'Monnaies & Billets de Voyage',
-  'Euros Rares',
-  'Or & Argent',
+  'Pièces de France',
+  'Billets de France',
+  'Pièces du monde',
+  'Billets du monde',
+  'Pièces en euros',
 ] as const;
 
 export type Categorie = (typeof CATEGORIES)[number];

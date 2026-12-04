@@ -104,10 +104,10 @@ export default function Home() {
           <div className="section-head"><div><p className="eyebrow">Parcourir</p><h2 id="familles-title">Les familles de collection</h2></div></div>
           <div className="grid">
             <Link href="/pieces" className="card">
-              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal !== 'Papier').length} fiches</span><h3>Pièces</h3><p className="muted">Or, argent et monnaies courantes →</p></div>
+              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal !== 'Papier').length} fiches</span><h3>Pièces</h3><p className="muted">Pièces de France et du monde, anciennes et récentes →</p></div>
             </Link>
             <Link href="/billets" className="card">
-              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal === 'Papier').length} fiches</span><h3>Billets</h3><p className="muted">Billets français et étrangers →</p></div>
+              <div className="card-body family"><span className="tag">{all.filter((a) => a.caracteristiques.metal === 'Papier').length} fiches</span><h3>Billets</h3><p className="muted">Billets de France et du monde →</p></div>
             </Link>
             {activeCategories().map((c) => (
               <Link key={c} href={`/categorie/${categorieSlug(c)}`} className="card">

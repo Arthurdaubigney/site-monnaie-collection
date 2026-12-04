@@ -22,13 +22,13 @@ export function scopeFor(key: 'catalogue' | 'pieces' | 'billets'): Scope {
   const all = getAll();
   if (key === 'pieces') {
     const items = all.filter((a) => !isBillet(a));
-    return { path: '/pieces', name: 'Pièces', h1: 'Pièces de monnaie : cote et valeur', intro: 'Pièces en or, en argent et monnaies courantes : prix de vente constatés et estimations par état de conservation.', title: 'Pièces de monnaie : cote, valeur et prix', description: 'Toutes les pièces de monnaie du catalogue : or, argent, monnaies courantes. Prix de vente réels, estimations par état et sources vérifiables.', items, lockedObject: 'pieces' };
+    return { path: '/pieces', name: 'Pièces', h1: 'Pièces de monnaie : cote et valeur', intro: 'Pièces de France et du monde, anciennes et récentes : prix de vente constatés et estimations par état de conservation.', title: 'Pièces de monnaie : cote, valeur et prix', description: 'Toutes les pièces de monnaie du catalogue, de France et du monde. Prix de vente réels, estimations par état et sources vérifiables.', items, lockedObject: 'pieces' };
   }
   if (key === 'billets') {
     const items = all.filter(isBillet);
-    return { path: '/billets', name: 'Billets', h1: 'Billets de banque : cote et valeur', intro: 'Billets français et étrangers : prix de vente constatés et estimations par état de conservation.', title: 'Billets de banque : cote, valeur et prix', description: 'Tous les billets du catalogue : billets français et étrangers. Prix de vente réels, estimations par état et sources vérifiables.', items, lockedObject: 'billets' };
+    return { path: '/billets', name: 'Billets', h1: 'Billets de banque : cote et valeur', intro: 'Billets de France et du monde : prix de vente constatés et estimations par état de conservation.', title: 'Billets de banque : cote, valeur et prix', description: 'Tous les billets du catalogue, de France et du monde. Prix de vente réels, estimations par état et sources vérifiables.', items, lockedObject: 'billets' };
   }
-  return { path: '/catalogue', name: 'Catalogue', h1: 'Catalogue des pièces et billets', intro: 'Recherche instantanée, filtres par catégorie, période, métal, état et prix.', title: 'Catalogue des pièces et billets : cote et valeur', description: 'Recherchez parmi les pièces et billets : par année, valeur faciale, pays, métal, état ou prix. Prix de vente réels et estimations sourcées.', items: all };
+  return { path: '/catalogue', name: 'Catalogue', h1: 'Catalogue des pièces et billets', intro: 'Recherche instantanée, filtres par catégorie, période, état et prix.', title: 'Catalogue des pièces et billets : cote et valeur', description: 'Recherchez parmi les pièces et billets : par année, valeur faciale, pays, métal, état ou prix. Prix de vente réels et estimations sourcées.', items: all };
 }
 
 export function scopeForCategory(slug: string): Scope | null {

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} — Cote et valeur des monnaies et billets`, template: `%s | ${SITE_NAME}` },
   description:
-    'Catalogue des pièces et billets : pièces et billets français, euros rares, monnaies de voyage, or et argent. Prix réels constatés en vente, sources vérifiables, estimation gratuite.',
+    'Catalogue des pièces et billets : pièces et billets de France et du monde, pièces en euros. Prix réels constatés en vente, sources vérifiables, estimation gratuite.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },
   openGraph: { type: 'website', locale: 'fr_FR', siteName: SITE_NAME },

@@ -22,7 +22,7 @@ const { build } = require('./build-index');
 
 const root = path.resolve(__dirname, '..');
 const DATA = path.join(root, 'src/data/adjudications.json');
-const CATEGORIES = ['Pièces Françaises', 'Billets Français', 'Monnaies & Billets de Voyage', 'Euros Rares', 'Or & Argent'];
+const CATEGORIES = ['Pièces de France', 'Billets de France', 'Pièces du monde', 'Billets du monde', 'Pièces en euros'];
 
 const args = process.argv.slice(2);
 const flags = new Set(args.filter((a) => a.startsWith('--')));
