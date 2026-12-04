@@ -16878,78 +16878,6 @@
     }
   },
   {
-    "id": "drouot-36225594",
-    "slug": "20-francs-or-napoleon-iii-tete-lauree-1861-atelier-a-vente-descharmes-drouot-36225594",
-    "titre": "20 francs or Napoléon III tête laurée, 1861 (atelier A) — vente Descharmes",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1861,
-    "type": "estimation",
-    "prixEstime": 530,
-    "sourceAdjudication": "Drouot — SARL SVV Descharmes Didier, vente du 5 décembre 2026, lot 364",
-    "urlSource": "https://drouot.com/fr/l/36225594",
-    "dateVente": "2026-12-05",
-    "lot": "364",
-    "raisonTechnique": "Pièce de 20 francs en or de Napoléon III, tête laurée, millésime 1861, atelier A (Paris). Le catalogue ne précise ni l'état de conservation ni d'autres détails. La photographie montre un millésime 1866 du même type. Estimation de la maison de ventes : 530 € à 560 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1866%2C_NM232.jpg/960px-Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1866%2C_NM232.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1866,_NM232.jpg",
-    "imageCredit": "CC0 (Wikimedia Commons)",
-    "imageAlt": "20 francs or Napoléon III tête laurée, 1861 (atelier A) — vente Descharmes : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 6.45,
-      "diametre": 21,
-      "dimensions": null,
-      "atelier": "Paris (A)",
-      "reference": "20 francs Napoléon III, tête laurée"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "SARL SVV Descharmes Didier",
-      "dateVente": "2026-12-05",
-      "lienLot": "https://drouot.com/fr/l/36225594",
-      "numeroLot": "364",
-      "estimationBasse": 530,
-      "estimationHaute": 560
-    }
-  },
-  {
-    "id": "drouot-36225595",
-    "slug": "20-francs-or-napoleon-iii-tete-nue-1854-atelier-a-vente-descharmes-drouot-36225595",
-    "titre": "20 francs or Napoléon III tête nue, 1854 (atelier A) — vente Descharmes",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1854,
-    "type": "estimation",
-    "prixEstime": 530,
-    "sourceAdjudication": "Drouot — SARL SVV Descharmes Didier, vente du 5 décembre 2026, lot 365",
-    "urlSource": "https://drouot.com/fr/l/36225595",
-    "dateVente": "2026-12-05",
-    "lot": "365",
-    "raisonTechnique": "Pièce de 20 francs en or de Napoléon III, tête nue, millésime 1854, atelier A (Paris). Le catalogue ne précise ni l'état de conservation ni d'autres détails. Estimation de la maison de ventes : 530 € à 560 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1854%2C_NM226.jpg/960px-Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1854%2C_NM226.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1854,_NM226.jpg",
-    "imageCredit": "CC0 (Wikimedia Commons)",
-    "imageAlt": "20 francs or Napoléon III tête nue, 1854 (atelier A) — vente Descharmes : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 6.45,
-      "diametre": 21,
-      "dimensions": null,
-      "atelier": "Paris (A)",
-      "reference": "20 francs Napoléon III, tête nue"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "SARL SVV Descharmes Didier",
-      "dateVente": "2026-12-05",
-      "lienLot": "https://drouot.com/fr/l/36225595",
-      "numeroLot": "365",
-      "estimationBasse": 530,
-      "estimationHaute": 560
-    }
-  },
-  {
     "id": "drouot-36225596",
     "slug": "20-francs-or-napoleon-iii-tete-nue-1856-atelier-a-vente-descharmes-drouot-36225596",
     "titre": "20 francs or Napoléon III tête nue, 1856 (atelier A) — vente Descharmes",
@@ -16981,78 +16909,6 @@
       "dateVente": "2026-12-05",
       "lienLot": "https://drouot.com/fr/l/36225596",
       "numeroLot": "366",
-      "estimationBasse": 530,
-      "estimationHaute": 560
-    }
-  },
-  {
-    "id": "drouot-36225597",
-    "slug": "20-francs-or-napoleon-iii-tete-nue-1859-atelier-a-vente-descharmes-drouot-36225597",
-    "titre": "20 francs or Napoléon III tête nue, 1859 (atelier A) — vente Descharmes",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1859,
-    "type": "estimation",
-    "prixEstime": 530,
-    "sourceAdjudication": "Drouot — SARL SVV Descharmes Didier, vente du 5 décembre 2026, lot 367",
-    "urlSource": "https://drouot.com/fr/l/36225597",
-    "dateVente": "2026-12-05",
-    "lot": "367",
-    "raisonTechnique": "Pièce de 20 francs en or de Napoléon III, tête nue, millésime 1859, atelier A (Paris). Le catalogue ne précise ni l'état de conservation ni d'autres détails. Estimation de la maison de ventes : 530 € à 560 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1859%2C_NM225.jpg/960px-Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III%2C_1859%2C_NM225.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_francs_en_or_de_Napol%C3%A9on_III,_1859,_NM225.jpg",
-    "imageCredit": "CC0 (Wikimedia Commons)",
-    "imageAlt": "20 francs or Napoléon III tête nue, 1859 (atelier A) — vente Descharmes : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 6.45,
-      "diametre": 21,
-      "dimensions": null,
-      "atelier": "Paris (A)",
-      "reference": "20 francs Napoléon III, tête nue"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "SARL SVV Descharmes Didier",
-      "dateVente": "2026-12-05",
-      "lienLot": "https://drouot.com/fr/l/36225597",
-      "numeroLot": "367",
-      "estimationBasse": 530,
-      "estimationHaute": 560
-    }
-  },
-  {
-    "id": "drouot-36225599",
-    "slug": "20-francs-or-marianne-coq-1912-vente-descharmes-drouot-36225599",
-    "titre": "20 francs or Marianne (Coq), 1912 — vente Descharmes",
-    "categorie": "Or & Argent",
-    "pays": "France",
-    "annee": 1912,
-    "type": "estimation",
-    "prixEstime": 530,
-    "sourceAdjudication": "Drouot — SARL SVV Descharmes Didier, vente du 5 décembre 2026, lot 369",
-    "urlSource": "https://drouot.com/fr/l/36225599",
-    "dateVente": "2026-12-05",
-    "lot": "369",
-    "raisonTechnique": "Pièce de 20 francs en or au type Marianne, dit « au Coq », millésime 1912. Le catalogue ne précise ni l'état de conservation ni d'autres détails. La photographie montre un millésime 1910 du même type. Estimation de la maison de ventes : 530 € à 560 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marianne-Coq-1910-20_F.jpg/960px-Marianne-Coq-1910-20_F.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:Marianne-Coq-1910-20_F.jpg",
-    "imageCredit": "Le grand Albert — CC BY-SA 3.0 (Wikimedia Commons)",
-    "imageAlt": "20 francs or Marianne (Coq), 1912 — vente Descharmes : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 6.45,
-      "diametre": 21,
-      "dimensions": null,
-      "atelier": null,
-      "reference": "20 francs Marianne dite « au Coq »"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "SARL SVV Descharmes Didier",
-      "dateVente": "2026-12-05",
-      "lienLot": "https://drouot.com/fr/l/36225599",
-      "numeroLot": "369",
       "estimationBasse": 530,
       "estimationHaute": 560
     }
@@ -17163,42 +17019,6 @@
       "numeroLot": "22",
       "estimationBasse": 400,
       "estimationHaute": 500
-    }
-  },
-  {
-    "id": "drouot-36225601",
-    "slug": "20-dollars-or-liberty-head-1879-san-francisco-vente-descharmes-drouot-36225601",
-    "titre": "20 dollars or Liberty Head, 1879 (San Francisco) — vente Descharmes",
-    "categorie": "Or & Argent",
-    "pays": "États-Unis",
-    "annee": 1879,
-    "type": "estimation",
-    "prixEstime": 2500,
-    "sourceAdjudication": "Drouot — SARL SVV Descharmes Didier, vente du 5 décembre 2026, lot 371",
-    "urlSource": "https://drouot.com/fr/l/36225601",
-    "dateVente": "2026-12-05",
-    "lot": "371",
-    "raisonTechnique": "Double aigle américain de 20 dollars en or, type Liberty Head, millésime 1879, frappé à San Francisco. Le catalogue ne précise ni l'état de conservation ni d'autres détails. La photographie montre un millésime 1877 du même type. Estimation de la maison de ventes : 2 500 € à 2 800 €.",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg/960px-NNC-US-1877-G%2420-Liberty_Head_%28Twenty_Dollars_%26_motto%29.jpg",
-    "imagePage": "https://commons.wikimedia.org/wiki/File:NNC-US-1877-G$20-Liberty_Head_(Twenty_Dollars_%26_motto).jpg",
-    "imageCredit": "Public domain (Wikimedia Commons)",
-    "imageAlt": "20 dollars or Liberty Head, 1879 (San Francisco) — vente Descharmes : photographie du type de pièce décrit",
-    "caracteristiques": {
-      "metal": "Or 900‰",
-      "poids": 33.4,
-      "diametre": 34,
-      "dimensions": null,
-      "atelier": "San Francisco (S)",
-      "reference": "Double aigle Liberty Head"
-    },
-    "verification": "verifie",
-    "drouot": {
-      "maison": "SARL SVV Descharmes Didier",
-      "dateVente": "2026-12-05",
-      "lienLot": "https://drouot.com/fr/l/36225601",
-      "numeroLot": "371",
-      "estimationBasse": 2500,
-      "estimationHaute": 2800
     }
   },
   {
