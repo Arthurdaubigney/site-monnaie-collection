@@ -101,7 +101,7 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 .btn--ghost { background: rgba(255, 255, 255, .06); }
 
 /* ---- En-tête de verre qui se rétracte au scroll (hauteur extérieure constante : aucun décalage) ---- */
-.site-head { position: sticky; top: 0; z-index: 40; height: 88px; pointer-events: none; }
+.site-head { position: sticky; top: 0; z-index: 40; height: 88px; pointer-events: none; display: flow-root; }
 .site-head .wrap {
   pointer-events: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 14px; min-height: 64px; padding: 0 14px 0 22px; border-radius: 999px;
   background: var(--glass); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
