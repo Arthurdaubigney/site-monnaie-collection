@@ -6,7 +6,7 @@ interface NetworkInformation { saveData?: boolean; effectiveType?: string }
 
 /**
  * Vidéo plein écran en fond : lecture automatique, en boucle, sans son, playsinline.
- * Montée seulement après le chargement de la page (pas d'impact sur le LCP), jamais sur mobile étroit,
+ * Montée seulement après le chargement de la page (pas d'impact sur le LCP),
  * connexion lente ou économiseur de données. Avec « réduire les animations », la vidéo n'est pas lue : sa première image reste affichée en fixe.
  */
 export function HeroVideo({ mp4, webm }: { mp4?: string; webm?: string }) {
@@ -18,7 +18,7 @@ export function HeroVideo({ mp4, webm }: { mp4?: string; webm?: string }) {
     const conn = (navigator as Navigator & { connection?: NetworkInformation }).connection;
     const slow = conn?.saveData || /(^|-)2g|3g/.test(conn?.effectiveType ?? '');
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (slow || window.innerWidth < 768) return;
+    if (slow) return;
     setStill(reduce);
     const start = () => setMount(true);
     const idle = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
