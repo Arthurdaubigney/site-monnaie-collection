@@ -24172,5 +24172,115 @@
       "estimationBasse": 25,
       "estimationHaute": 35
     }
+  },
+  {
+    "id": "drouot-36363985",
+    "slug": "1-yen-argent-meiji-1892-ouest-encheres-publiques-drouot-36363985",
+    "titre": "1 yen argent Meiji, 1892 — Ouest Enchères Publiques",
+    "categorie": "Pièces du monde",
+    "pays": "Japon",
+    "annee": 1892,
+    "type": "estimation",
+    "prixEstime": 40,
+    "sourceAdjudication": "Drouot — Ouest Enchères Publiques, vente du 14 décembre 2026, lot 7",
+    "urlSource": "https://drouot.com/fr/l/36363985",
+    "dateVente": "2026-12-14",
+    "lot": "7",
+    "raisonTechnique": "Pièce japonaise de 1 yen en argent de l'ère Meiji, millésime 1892. Le catalogue ne précise pas l'état de conservation. La photographie montre un exemplaire du même type, de millésime différent. Estimation de la maison de ventes : 40 € à 100 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1_yen_Minh_Tr%E1%BB%8B_Meiji_24_-_1891.png/960px-1_yen_Minh_Tr%E1%BB%8B_Meiji_24_-_1891.png",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_yen_Minh_Tr%E1%BB%8B_Meiji_24_-_1891.png",
+    "imageCredit": "Windrain — CC0 (Wikimedia Commons)",
+    "imageAlt": "1 yen argent Meiji, 1892 — Ouest Enchères Publiques : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Argent",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "1 yen Meiji"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Ouest Enchères Publiques",
+      "dateVente": "2026-12-14",
+      "lienLot": "https://drouot.com/fr/l/36363985",
+      "numeroLot": "7",
+      "estimationBasse": 40,
+      "estimationHaute": 100
+    }
+  },
+  {
+    "id": "drouot-36513147",
+    "slug": "10-lires-argent-victor-emmanuel-iii-1927-deux-rosettes-nomisma-aste-drouot-36513147",
+    "titre": "10 lires argent Victor-Emmanuel III, 1927 (deux rosettes) — Nomisma Aste",
+    "categorie": "Pièces du monde",
+    "pays": "Italie",
+    "annee": 1927,
+    "type": "estimation",
+    "prixEstime": 70,
+    "sourceAdjudication": "Drouot — Nomisma Aste, vente du 19 janvier 2027, lot 804",
+    "urlSource": "https://drouot.com/fr/l/36513147",
+    "dateVente": "2027-01-19",
+    "lot": "804",
+    "grade": "FDC/qFDC",
+    "raisonTechnique": "Pièce italienne de 10 lires en argent de Victor-Emmanuel III, millésime 1927, variante à deux rosettes (Nomisma 1111), expertisée par Francesco Cavaliere. La photographie montre le même type de pièce, de même millésime. Estimation de la maison de ventes : 70 €.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Moneta_del_Regno_d%27Italia_da_10_lire_%27Biga%27_del_1927_-_recto.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Moneta_del_Regno_d%27Italia_da_10_lire_%27Biga%27_del_1927_-_recto.jpg",
+    "imageCredit": "Franco aq — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageAlt": "10 lires argent Victor-Emmanuel III, 1927 (deux rosettes) — Nomisma Aste : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Argent",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Nomisma 1111"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Nomisma Aste",
+      "dateVente": "2027-01-19",
+      "lienLot": "https://drouot.com/fr/l/36513147",
+      "numeroLot": "804",
+      "estimationBasse": 70,
+      "estimationHaute": 70
+    }
+  },
+  {
+    "id": "drouot-36512766",
+    "slug": "1-thaler-marie-therese-reedition-datee-1780-nomisma-aste-pf-66-drouot-36512766",
+    "titre": "1 thaler Marie-Thérèse, réédition datée 1780 — Nomisma Aste (PF 66)",
+    "categorie": "Pièces du monde",
+    "pays": "Autriche",
+    "annee": 1780,
+    "type": "estimation",
+    "prixEstime": 80,
+    "sourceAdjudication": "Drouot — Nomisma Aste, vente du 19 janvier 2027, lot 423",
+    "urlSource": "https://drouot.com/fr/l/36512766",
+    "dateVente": "2027-01-19",
+    "lot": "423",
+    "grade": "PF 66 CAMEO",
+    "raisonTechnique": "Thaler de Marie-Thérèse en argent, réédition au millésime 1780 (KM T1), présenté sous capsule NGC PF 66 CAMEO. La photographie montre un thaler de Marie-Thérèse daté 1780, de même type ; il peut s'agir d'une frappe d'époque ou d'une réédition. Estimation de la maison de ventes : 80 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/1_thaler_Maria_Theresia_1780.png/960px-1_thaler_Maria_Theresia_1780.png",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1_thaler_Maria_Theresia_1780.png",
+    "imageCredit": "Windrain — CC BY-SA 4.0 (Wikimedia Commons)",
+    "imageAlt": "1 thaler Marie-Thérèse, réédition datée 1780 — Nomisma Aste (PF 66) : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Argent",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM T1"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Nomisma Aste",
+      "dateVente": "2027-01-19",
+      "lienLot": "https://drouot.com/fr/l/36512766",
+      "numeroLot": "423",
+      "estimationBasse": 80,
+      "estimationHaute": 80
+    }
   }
 ]
