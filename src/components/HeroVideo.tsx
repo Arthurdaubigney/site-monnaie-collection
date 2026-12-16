@@ -22,7 +22,7 @@ export function HeroVideo({ mp4, webm }: { mp4?: string; webm?: string }) {
     setStill(reduce);
     const start = () => setMount(true);
     const idle = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
-    const go = () => (idle ? idle(start, { timeout: 2500 }) : setTimeout(start, 1200));
+    const go = () => (idle ? idle(start, { timeout: 800 }) : setTimeout(start, 400));
     if (document.readyState === 'complete') go();
     else window.addEventListener('load', go, { once: true });
     return () => window.removeEventListener('load', go);
@@ -30,7 +30,7 @@ export function HeroVideo({ mp4, webm }: { mp4?: string; webm?: string }) {
 
   if (!mount) return null;
   return (
-    <video className="hero-video" data-ready={ready} autoPlay={!still} loop muted playsInline preload={still ? 'auto' : 'none'} onCanPlay={() => setReady(true)} onLoadedData={() => setReady(true)} tabIndex={-1}>
+    <video className="hero-video" data-ready={ready} autoPlay={!still} loop muted playsInline preload="auto" disablePictureInPicture onPlaying={() => setReady(true)} onLoadedData={() => still && setReady(true)} tabIndex={-1}>
       {webm && <source src={webm} type="video/webm" />}
       {mp4 && <source src={mp4} type="video/mp4" />}
     </video>

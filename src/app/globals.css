@@ -133,7 +133,7 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 .hero { position: relative; isolation: isolate; margin-top: -88px; padding: clamp(140px, 16vw, 200px) 0 clamp(72px, 9vw, 120px); min-height: min(100svh, 1000px); display: grid; align-items: center; overflow: clip; }
 .hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: var(--night-0); }
 .hero-poster, .hero-video { object-fit: cover; width: 100%; height: 100%; }
-.hero-video { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s var(--ease); }
+.hero-video { position: absolute; inset: 0; opacity: 0; transition: opacity .9s var(--ease); transform: translateZ(0); will-change: opacity; backface-visibility: hidden; }
 .hero-video[data-ready='true'] { opacity: 1; }
 .hero-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 10, 24, .5) 0%, rgba(4, 10, 24, .28) 45%, var(--night-0) 100%), radial-gradient(80% 60% at 20% 40%, rgba(4, 10, 24, .55), transparent 70%); }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 6vw, 88px); align-items: center; }
@@ -346,3 +346,6 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 .badge-drouot::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
 .drouot-note { margin: 22px 0 8px; padding: 22px 24px; border-radius: var(--radius); background: var(--glass); border: 1px solid rgba(230, 194, 122, .4); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); display: grid; gap: 14px; justify-items: start; }
 .drouot-note p { margin: 0; color: var(--ink-2); }
+
+/* Lecture vidéo fluide : flou allégé sur les éléments posés par-dessus la vidéo du hero */
+.hero .hero-copy, .hero .hero-card, .site-head .wrap { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
