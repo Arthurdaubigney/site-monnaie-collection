@@ -132,8 +132,7 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 /* ---- Hero : vidéo / poster plein écran derrière le verre ---- */
 .hero { position: relative; isolation: isolate; margin-top: -88px; padding: clamp(140px, 16vw, 200px) 0 clamp(72px, 9vw, 120px); min-height: min(100svh, 1000px); display: grid; align-items: center; overflow: clip; }
 .hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: var(--night-0); }
-.hero-poster, .hero-video { position: absolute !important; inset: 0 auto auto 0 !important; width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; object-fit: cover; -webkit-mask-image: linear-gradient(180deg, #000 68%, transparent 100%); mask-image: linear-gradient(180deg, #000 68%, transparent 100%); }
-@media (max-width: 900px) { .hero-poster, .hero-video { aspect-ratio: auto; height: 78vw !important; min-height: 280px; } }
+.hero-poster, .hero-video { object-fit: cover; width: 100%; height: 100%; }
 .hero-video { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s var(--ease); }
 .hero-video[data-ready='true'] { opacity: 1; }
 .hero-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 10, 24, .5) 0%, rgba(4, 10, 24, .28) 45%, var(--night-0) 100%), radial-gradient(80% 60% at 20% 40%, rgba(4, 10, 24, .55), transparent 70%); }
