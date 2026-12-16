@@ -7,7 +7,7 @@ export function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div>
-            <h2>Cabinet Numismatique</h2>
+            <h2>Maison Aureus</h2>
             <p style={{ maxWidth: '46ch', fontSize: '.95rem' }}>
               Cote et valeur des pièces et billets : chaque prix publié renvoie à sa source (résultat de vente ou catalogue).
             </p>

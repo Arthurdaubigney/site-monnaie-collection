@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { TallyForm } from './TallyForm';
+import { Logo } from './Logo';
 
 const LINKS = [
   { href: '/catalogue', label: 'Catalogue' },
@@ -25,9 +26,9 @@ export function Header() {
   return (
     <header className="site-head" data-scrolled={scrolled}>
       <div className="wrap">
-        <Link href="/" className="brand" aria-label="Cabinet Numismatique — accueil">
-          <span className="brand-mark" aria-hidden="true">AN</span>
-          Cabinet Numismatique
+        <Link href="/" className="brand" aria-label="Maison Aureus — accueil">
+          <Logo size={40} />
+          <span className="brand-name">Maison <em>Aureus</em></span>
         </Link>
         <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="nav" onClick={() => setOpen((o) => !o)}>
           {open ? 'Fermer' : 'Menu'}

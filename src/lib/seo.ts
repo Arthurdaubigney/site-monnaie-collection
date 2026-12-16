@@ -2,7 +2,7 @@ import type { Adjudication } from '@/types/adjudication';
 import { imgSrc, isEstimation, prixAffiche } from './data';
 import { eur } from './format';
 
-export const SITE_NAME = 'Cabinet Numismatique';
+export const SITE_NAME = 'Maison Aureus';
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.exemple-cabinet-numismatique.fr').replace(/\/$/, '');
 export const abs = (path: string) => `${SITE_URL}${path}`;
 
@@ -11,7 +11,7 @@ export function faqFor(a: Adjudication) {
     {
       q: a.drouot ? `Où est vendu « ${a.titre} » ?` : isEstimation(a) ? `Quelle est la valeur de « ${a.titre} » ?` : `Quelle est la valeur de « ${a.titre} » en vente aux enchères ?`,
       r: a.drouot
-        ? `Ce lot a été repéré en vente chez ${a.drouot.maison} via Drouot, estimé de ${eur(a.drouot.estimationBasse)} à ${eur(a.drouot.estimationHaute)}. Il n’est pas vendu par Cabinet Numismatique.`
+        ? `Ce lot a été repéré en vente chez ${a.drouot.maison} via Drouot, estimé de ${eur(a.drouot.estimationBasse)} à ${eur(a.drouot.estimationHaute)}. Il n’est pas vendu par Maison Aureus.`
         : isEstimation(a)
         ? `Le catalogue Numista estime ce type à ${eur(prixAffiche(a))} en état ${a.gradeReference?.toUpperCase()}. Il s’agit d’une cote indicative, pas d’un prix constaté en vente.`
         : `Un exemplaire de ${a.titre}${a.grade ? ` (état ${a.grade})` : ''} a été vendu ${eur(prixAffiche(a))}. Source : ${a.sourceAdjudication}.`,

@@ -75,7 +75,7 @@ export default async function Fiche({ params }: P) {
           </div>
           {a.drouot && (
             <aside className="drouot-note" aria-label="Lot vu chez Drouot">
-              <p>Lot vu en vente chez {a.drouot.maison} via Drouot, le {dateFr(a.drouot.dateVente)}. Ce lot n’est pas vendu par Cabinet Numismatique.</p>
+              <p>Lot vu en vente chez {a.drouot.maison} via Drouot, le {dateFr(a.drouot.dateVente)}. Ce lot n’est pas vendu par Maison Aureus.</p>
               <a className="btn btn--bronze" href={a.drouot.lienLot} target="_blank" rel="nofollow noopener noreferrer">Voir sur Drouot</a>
             </aside>
           )}
