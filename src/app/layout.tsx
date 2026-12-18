@@ -4,7 +4,6 @@ import { Fraunces, Inter } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { TallyProvider } from '@/components/TallyForm';
 import { MobileCta } from '@/components/MobileCta';
 import { GlassFx } from '@/components/GlassFx';
 import { SITE_NAME, SITE_URL, organizationJsonLd } from '@/lib/seo';
@@ -30,13 +29,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />
         <div className="bg" aria-hidden="true"><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
         <a className="skip" href="#contenu">Aller au contenu</a>
-        <TallyProvider>
           <Header />
           <main id="contenu">{children}</main>
           <Footer />
           <MobileCta />
           <GlassFx />
-        </TallyProvider>
       </body>
     </html>
   );
