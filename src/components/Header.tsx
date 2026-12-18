@@ -10,7 +10,7 @@ const LINKS = [
   { href: '/catalogue', label: 'Catalogue' },
   { href: '/pieces', label: 'Pièces' },
   { href: '/billets', label: 'Billets' },
-  { href: '/estimation', label: 'Estimer ma monnaie' },
+  { href: '/contact', label: 'Contact' },
 ];
 
 export function Header() {

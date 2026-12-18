@@ -24,7 +24,7 @@ export function Footer() {
             <h2>Le site</h2>
             <ul>
               <li><Link href="/catalogue">Tout le catalogue</Link></li>
-              <li><Link href="/estimation">Estimation gratuite</Link></li>
+              <li><Link href="/contact">Contact et estimation gratuite</Link></li>
             </ul>
           </div>
         </div>

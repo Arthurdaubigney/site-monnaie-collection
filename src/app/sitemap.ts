@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lists = [scopeFor('catalogue'), scopeFor('pieces'), scopeFor('billets'), ...activeCategories().flatMap((c) => scopeForCategory(categorieSlug(c)) ?? [])];
   return [
     { url: SITE_URL, lastModified: now, priority: 1 },
-    { url: `${SITE_URL}/estimation`, lastModified: now, priority: 0.8 },
+    { url: `${SITE_URL}/contact`, lastModified: now, priority: 0.8 },
     ...lists.flatMap((s) => [
       { url: `${SITE_URL}${s.path}`, lastModified: now, priority: 0.8 },
       ...pageParams(s).map((p) => ({ url: `${SITE_URL}${pageUrl(s, Number(p.n))}`, lastModified: now, priority: 0.5 })),
