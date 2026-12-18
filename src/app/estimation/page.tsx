@@ -1,13 +1,19 @@
 import type { Metadata } from 'next';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { EstimationCta } from '@/components/EstimationCta';
-import { abs, breadcrumbJsonLd } from '@/lib/seo';
+import { ContactForm } from '@/components/ContactForm';
+import { abs, breadcrumbJsonLd, SITE_NAME } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Estimer ma monnaie : estimation gratuite de pièces et billets',
-  description: 'Estimation gratuite et confidentielle de vos pièces et billets : envoyez des photos de l’avers et du revers, recevez une réponse personnalisée sans engagement.',
+  description: 'Estimation gratuite et confidentielle de vos pièces et billets : envoyez des photos de l’avers et du revers via le formulaire et recevez une réponse personnalisée, sans engagement.',
   alternates: { canonical: '/estimation' },
 };
+
+const POINTS = [
+  { t: 'Gratuit et confidentiel', d: 'Aucun frais, aucune obligation de vente. Vos coordonnées ne servent qu’à vous répondre.' },
+  { t: 'Photos de l’avers et du revers', d: 'Recto et verso pour un billet, à la lumière du jour, sans nettoyer l’objet.' },
+  { t: 'Réponse personnalisée', d: 'Votre pièce ou billet est comparé aux prix de vente constatés et aux cotes du catalogue.' },
+];
 
 const STEPS = [
   { t: 'Photographiez', d: 'L’avers et le revers (recto et verso d’un billet), à la lumière du jour, sans nettoyer l’objet.' },
@@ -17,16 +23,28 @@ const STEPS = [
 
 export default function Estimation() {
   const trail = [{ name: 'Accueil', href: '/' }, { name: 'Estimer ma monnaie', href: '/estimation' }];
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    name: `Estimer ma monnaie — ${SITE_NAME}`,
+    url: abs('/estimation'),
+    description: 'Formulaire d’estimation gratuite et de contact pour pièces et billets.',
+    isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: abs('/') },
+  };
   return (
     <section className="section"><div className="wrap" style={{ maxWidth: 860 }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(trail.map((t) => ({ name: t.name, path: t.href })))) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <Breadcrumbs trail={trail} />
       <header className="page-head" style={{ paddingBottom: 24 }}>
         <p className="eyebrow">Estimation gratuite</p>
         <h1>Estimer ma monnaie</h1>
-        <p className="lead">Pièces, billets, héritage ou trouvaille : faites estimer vos monnaies gratuitement et en toute confidentialité.</p>
+        <p className="lead">Pièces, billets, héritage ou trouvaille : faites estimer vos monnaies gratuitement et en toute confidentialité. Une question ? Utilisez le même formulaire.</p>
       </header>
-      <EstimationCta />
+      <ul className="contact-points">
+        {POINTS.map((p) => (<li key={p.t}><h2>{p.t}</h2><p>{p.d}</p></li>))}
+      </ul>
+      <div className="contact-card"><ContactForm /></div>
       <h2 style={{ margin: '56px 0 20px' }}>Comment ça marche</h2>
       <ol className="steps">
         {STEPS.map((s, i) => (<li key={s.t}><span className="step-n" aria-hidden="true">{i + 1}</span><div><h3>{s.t}</h3><p>{s.d}</p></div></li>))}

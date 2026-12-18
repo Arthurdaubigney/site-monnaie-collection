@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 
-/** Le formulaire d'estimation vit désormais sur la page /contact (plus de fenêtre surgissante). */
+/** Le formulaire d'estimation vit désormais sur la page /estimation (plus de fenêtre surgissante). */
 export function TallyProvider({ children }: { children: ReactNode }) {
   return <>{children}</>;
 }
@@ -19,7 +19,7 @@ export function TallyForm({
   className?: string;
 }) {
   const v = variant === 'bronze' ? 'btn--bronze' : variant === 'ghost' ? 'btn--ghost' : '';
-  const href = reference ? `/contact?reference=${encodeURIComponent(reference)}` : '/contact';
+  const href = reference ? `/estimation?reference=${encodeURIComponent(reference)}` : '/estimation';
   return (
     <Link href={href} className={`btn ${v} ${className}`.trim()} prefetch={false}>
       {label}

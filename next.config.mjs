@@ -12,6 +12,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      { source: '/contact', destination: '/estimation', permanent: true },
       { source: '/archives', destination: '/catalogue', permanent: true },
       { source: '/archives/:slug', destination: '/catalogue/:slug', permanent: true },
       { source: '/catalogue/50-nouveaux-francs-henri-iv-1959-400-312864', destination: '/catalogue/50-nouveaux-francs-henri-iv-type-1959-1959-n205323', permanent: true },
