@@ -355,6 +355,6 @@ code { font-size: .9em; background: var(--paper-3); padding: 2px 6px; border-rad
 .contact-points li { padding: 18px 20px; border-radius: var(--radius-sm); border: 1px solid var(--glass-border); background: var(--glass); }
 .contact-points h2 { font-size: 1.05rem; margin: 0 0 6px; }
 .contact-points p { margin: 0; font-size: .92rem; color: var(--muted); }
-.contact-card { padding: clamp(14px, 3vw, 28px); border-radius: calc(var(--radius) + 6px); border: 1px solid var(--glass-border); background: var(--glass-strong); box-shadow: var(--glass-shadow); }
-.contact-form iframe { display: block; width: 100%; min-height: 720px; border: 0; }
+.contact-card { margin-top: 8px; border-radius: 18px; overflow: hidden; background: #fff; }
+.contact-form iframe { display: block; width: 100%; min-height: 720px; border: 0; background: transparent; color-scheme: dark; }
 @media (max-width: 760px) { .contact-points { grid-template-columns: 1fr; } }

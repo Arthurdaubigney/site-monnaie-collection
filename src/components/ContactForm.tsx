@@ -9,7 +9,7 @@ declare global { interface Window { Tally?: { loadEmbeds: () => void } } }
 
 /** Formulaire Tally affiché directement dans la page (iframe à hauteur dynamique). */
 export function ContactForm() {
-  const [src, setSrc] = useState(`https://tally.so/embed/${FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`);
+  const [src, setSrc] = useState(`https://tally.so/embed/${FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&formEventsForwarding=1`);
   useEffect(() => {
     const ref = new URLSearchParams(window.location.search).get('reference');
     if (ref) setSrc((s) => `${s}&reference=${encodeURIComponent(ref)}`);
