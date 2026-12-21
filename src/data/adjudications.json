@@ -21395,6 +21395,76 @@
     "imageAlt": "10 cents \"Seated Liberty Dime\" (avec étoiles, sans flèche) — 1852 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-7166-37458",
+    "slug": "20-marks-otto-grotewohl-1973-n7166",
+    "titre": "20 marks Otto Grotewohl — 1973",
+    "categorie": "Pièces du monde",
+    "pays": "Allemagne - République démocratique",
+    "annee": 1973,
+    "type": "estimation",
+    "estimations": {
+      "f": 1,
+      "vf": 2,
+      "xf": 2,
+      "au": 2,
+      "unc": 3
+    },
+    "gradeReference": "xf",
+    "prixEstime": 2,
+    "sourceAdjudication": "Numista — catalogue (type n°7166, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/7166",
+    "numistaId": 7166,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1973. Tirage : 2 534 724 exemplaires. Le prix dépend de l'état de conservation : de 1 € à 3 € selon le grade (F 1 €, TB 2 €, TTB 2 €, SUP 2 €, SPL/NEUF 3 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/20_Mark_DDR_1973_-_Otto_Grotewohl_-_Bildseite.JPG/960px-20_Mark_DDR_1973_-_Otto_Grotewohl_-_Bildseite.JPG",
+    "caracteristiques": {
+      "metal": "Laiton de nickel",
+      "poids": 15,
+      "diametre": 33,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "KM 47 ; Schön 45 ; J 1548"
+    },
+    "verification": "verifie",
+    "_req": 1973,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_Mark_DDR_1973_-_Otto_Grotewohl_-_Bildseite.JPG",
+    "imageCredit": "Matd13 — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "20 marks Otto Grotewohl — 1973 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-47110-197842",
+    "slug": "5-mark-500e-anniversaire-de-l-universite-de-leipzig-1909-n47110",
+    "titre": "5 Mark (500e anniversaire de l'Université de Leipzig) — 1909",
+    "categorie": "Pièces du monde",
+    "pays": "Saxe (Branche Albertine), Royaume de",
+    "annee": 1909,
+    "type": "estimation",
+    "estimations": {
+      "xf": 149,
+      "au": 201,
+      "unc": 317
+    },
+    "gradeReference": "xf",
+    "prixEstime": 149,
+    "sourceAdjudication": "Numista — catalogue (type n°47110, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/47110",
+    "numistaId": 47110,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1909, atelier Berlin. Tirage : 50 000 exemplaires. Le prix dépend de l'état de conservation : de 149 € à 317 € selon le grade (TTB 149 €, SUP 201 €, SPL/NEUF 317 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/5_Mark_1909_E%2C_500_Jahre_Universit%C3%A4t_Leipzig%2C_CNG.jpg",
+    "caracteristiques": {
+      "metal": "Argent 900‰",
+      "poids": 27.78,
+      "diametre": 38,
+      "dimensions": null,
+      "atelier": "Berlin",
+      "reference": "KM 1269 ; J 139 ; Dav GT III 906"
+    },
+    "verification": "verifie",
+    "_req": 1909,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:5_Mark_1909_E,_500_Jahre_Universit%C3%A4t_Leipzig,_CNG.jpg",
+    "imageCredit": "see permissions — CC BY-SA 3.0 (Wikimedia Commons)",
+    "imageAlt": "5 Mark (500e anniversaire de l'Université de Leipzig) — 1909 : photographie du type de pièce décrit"
+  },
+  {
     "id": "numista-2220-12266",
     "slug": "2-centavos-bronze-republique-argentine-1890-n2220",
     "titre": "2 centavos bronze, République argentine — 1890",
