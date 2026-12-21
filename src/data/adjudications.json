@@ -30345,5 +30345,42 @@
       "estimationBasse": 120,
       "estimationHaute": 120
     }
+  },
+  {
+    "id": "drouot-36556397",
+    "slug": "billet-de-1-dollar-silver-certificate-black-eagle-1899-case-auctions-pmg-63-drouot-36556",
+    "titre": "Billet de 1 dollar Silver Certificate « Black Eagle », 1899 — Case Auctions (PMG 63)",
+    "categorie": "Billets du monde",
+    "pays": "États-Unis",
+    "annee": 1899,
+    "type": "estimation",
+    "prixEstime": 370,
+    "sourceAdjudication": "Drouot — Case Auctions, vente du 31 janvier 2027, lot 1095",
+    "urlSource": "https://drouot.com/fr/l/36556397",
+    "dateVente": "2027-01-31",
+    "lot": "1095",
+    "grade": "PMG 63 Choice Uncirculated",
+    "raisonTechnique": "Billet américain de 1 dollar de type Silver Certificate, série 1899, dit « Black Eagle » en raison de l'aigle noir au centre, référencé Friedberg 233. L'exemplaire est certifié et encapsulé PMG 63 Choice Uncirculated. L'estimation de la maison de ventes, établie en dollars (400 à 450 USD), correspond à environ 370 à 430 € ; la photographie montre un billet du même type et de même série. Estimation de la maison de ventes : 370 € à 430 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1899_Black_eagle_one_dollar_silver_certificate.jpg/960px-1899_Black_eagle_one_dollar_silver_certificate.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:1899_Black_eagle_one_dollar_silver_certificate.jpg",
+    "imageCredit": "Bruxton — Public domain (Wikimedia Commons)",
+    "imageAlt": "Billet de 1 dollar Silver Certificate « Black Eagle », 1899 — Case Auctions (PMG 63) : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": "Département du Trésor américain",
+      "reference": "Silver Certificate 1 dollar, série 1899, Friedberg 233"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Case Auctions",
+      "dateVente": "2027-01-31",
+      "lienLot": "https://drouot.com/fr/l/36556397",
+      "numeroLot": "1095",
+      "estimationBasse": 370,
+      "estimationHaute": 430
+    }
   }
 ]
