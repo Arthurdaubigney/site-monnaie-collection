@@ -3140,6 +3140,41 @@
     "imageAlt": "1 souverain George IV (Saint-George) — 1821 : photographie du type de pièce décrit"
   },
   {
+    "id": "numista-13189-118769",
+    "slug": "1-souverain-george-iv-armoiries-1826-n13189",
+    "titre": "1 souverain George IV (armoiries) — 1826",
+    "categorie": "Pièces du monde",
+    "pays": "Royaume-Uni",
+    "annee": 1826,
+    "type": "estimation",
+    "estimations": {
+      "vf": 1020,
+      "xf": 1020,
+      "au": 1339,
+      "unc": 5785
+    },
+    "gradeReference": "xf",
+    "prixEstime": 1020,
+    "sourceAdjudication": "Numista — catalogue (type n°13189, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/13189",
+    "numistaId": 13189,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1826, atelier Royal Mint (Tower Hill). Tirage : 5 724 000 exemplaires. Le prix dépend de l'état de conservation : de 1 020 € à 5 785 € selon le grade (TB 1 020 €, TTB 1 020 €, SUP 1 339 €, SPL/NEUF 5 785 €). Cote indicative, non constatée en vente.",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP100395.jpg",
+    "caracteristiques": {
+      "metal": "Or 916,7‰",
+      "poids": 7.99,
+      "diametre": 22,
+      "dimensions": null,
+      "atelier": "Royal Mint (Tower Hill)",
+      "reference": "KM 696 ; Sp 3801"
+    },
+    "verification": "verifie",
+    "_req": 1826,
+    "imagePage": "https://www.metmuseum.org/art/collection/search/210805",
+    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
+    "imageAlt": "1 souverain George IV (armoiries) — 1826 : photographie du type de pièce décrit"
+  },
+  {
     "id": "numista-12807-68716",
     "slug": "1-souverain-guillaume-iv-1832-n12807",
     "titre": "1 souverain Guillaume IV — 1832",
