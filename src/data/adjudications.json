@@ -3140,41 +3140,6 @@
     "imageAlt": "1 souverain George IV (Saint-George) — 1821 : photographie du type de pièce décrit"
   },
   {
-    "id": "numista-13189-118769",
-    "slug": "1-souverain-george-iv-armoiries-1826-n13189",
-    "titre": "1 souverain George IV (armoiries) — 1826",
-    "categorie": "Pièces du monde",
-    "pays": "Royaume-Uni",
-    "annee": 1826,
-    "type": "estimation",
-    "estimations": {
-      "vf": 1020,
-      "xf": 1020,
-      "au": 1339,
-      "unc": 5785
-    },
-    "gradeReference": "xf",
-    "prixEstime": 1020,
-    "sourceAdjudication": "Numista — catalogue (type n°13189, estimation), consulté le 30 novembre 2026",
-    "urlSource": "https://fr.numista.com/13189",
-    "numistaId": 13189,
-    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1826, atelier Royal Mint (Tower Hill). Tirage : 5 724 000 exemplaires. Le prix dépend de l'état de conservation : de 1 020 € à 5 785 € selon le grade (TB 1 020 €, TTB 1 020 €, SUP 1 339 €, SPL/NEUF 5 785 €). Cote indicative, non constatée en vente.",
-    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP100395.jpg",
-    "caracteristiques": {
-      "metal": "Or 916,7‰",
-      "poids": 7.99,
-      "diametre": 22,
-      "dimensions": null,
-      "atelier": "Royal Mint (Tower Hill)",
-      "reference": "KM 696 ; Sp 3801"
-    },
-    "verification": "verifie",
-    "_req": 1826,
-    "imagePage": "https://www.metmuseum.org/art/collection/search/210805",
-    "imageCredit": "The Metropolitan Museum of Art, Open Access — CC0",
-    "imageAlt": "1 souverain George IV (armoiries) — 1826 : photographie du type de pièce décrit"
-  },
-  {
     "id": "numista-12807-68716",
     "slug": "1-souverain-guillaume-iv-1832-n12807",
     "titre": "1 souverain Guillaume IV — 1832",
@@ -23216,6 +23181,134 @@
     "imagePage": "https://commons.wikimedia.org/wiki/File:AHK_10000_1918_obverse.jpg",
     "imageCredit": "Österreichisch-Ungarischen Bank (Osztrák-Magyar Bank) — Public domain (Wikimedia Commons)",
     "imageAlt": "10000 Kronen — 1918 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-278030-638710",
+    "slug": "5-mark-german-south-west-africa-1914-n278030",
+    "titre": "5 Mark (German South West Africa) — 1914",
+    "categorie": "Billets du monde",
+    "pays": "Sud-Ouest africain (1884-1990)",
+    "annee": 1914,
+    "type": "estimation",
+    "estimations": {
+      "unc": 3750
+    },
+    "gradeReference": "unc",
+    "prixEstime": 3750,
+    "sourceAdjudication": "Numista — catalogue (type n°278030, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/278030",
+    "numistaId": 278030,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1914. La cote du catalogue n'est renseignée que pour l'état SPL/NEUF : 3 750 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/5_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_%281914%29_01.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Pick 1a"
+    },
+    "verification": "verifie",
+    "_req": 1914,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:5_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_(1914)_01.jpg",
+    "imageCredit": "The Imperial German Government — Public domain (Wikimedia Commons)",
+    "imageAlt": "5 Mark (German South West Africa) — 1914 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-278031-638712",
+    "slug": "20-mark-german-south-west-africa-1914-n278031",
+    "titre": "20 Mark (German South West Africa) — 1914",
+    "categorie": "Billets du monde",
+    "pays": "Sud-Ouest africain (1884-1990)",
+    "annee": 1914,
+    "type": "estimation",
+    "estimations": {
+      "au": 1468
+    },
+    "gradeReference": "au",
+    "prixEstime": 1468,
+    "sourceAdjudication": "Numista — catalogue (type n°278031, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/278031",
+    "numistaId": 278031,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1914. La cote du catalogue n'est renseignée que pour l'état SUP : 1 468 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/20_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_%281914%29_01.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Pick 3a"
+    },
+    "verification": "verifie",
+    "_req": 1914,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:20_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_(1914)_01.jpg",
+    "imageCredit": "The Imperial German Government — Public domain (Wikimedia Commons)",
+    "imageAlt": "20 Mark (German South West Africa) — 1914 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-278033-638716",
+    "slug": "100-mark-german-south-west-africa-1914-n278033",
+    "titre": "100 Mark (German South West Africa) — 1914",
+    "categorie": "Billets du monde",
+    "pays": "Sud-Ouest africain (1884-1990)",
+    "annee": 1914,
+    "type": "estimation",
+    "estimations": {
+      "vf": 3066
+    },
+    "gradeReference": "vf",
+    "prixEstime": 3066,
+    "sourceAdjudication": "Numista — catalogue (type n°278033, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/278033",
+    "numistaId": 278033,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1914. La cote du catalogue n'est renseignée que pour l'état TB : 3 066 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/100_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_%281914%29_01.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": null,
+      "reference": "Pick 5a"
+    },
+    "verification": "verifie",
+    "_req": 1914,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:100_Mark_-_Kaiserliches_Gouvernement_of_German_South-West_Africa_(1914)_01.jpg",
+    "imageCredit": "The Imperial German Government — Public domain (Wikimedia Commons)",
+    "imageAlt": "100 Mark (German South West Africa) — 1914 : photographie du type de pièce décrit"
+  },
+  {
+    "id": "numista-375551-804485",
+    "slug": "5-marks-australian-occupation-treasury-note-1914-n375551",
+    "titre": "5 Marks (Australian occupation; treasury note) — 1914",
+    "categorie": "Billets du monde",
+    "pays": "Nouvelle-Guinée allemande",
+    "annee": 1914,
+    "type": "estimation",
+    "estimations": {
+      "vf": 23881
+    },
+    "gradeReference": "vf",
+    "prixEstime": 23881,
+    "sourceAdjudication": "Numista — catalogue (type n°375551, estimation), consulté le 30 novembre 2026",
+    "urlSource": "https://fr.numista.com/375551",
+    "numistaId": 375551,
+    "raisonTechnique": "Estimation indicative du catalogue Numista pour le millésime 1914. La cote du catalogue n'est renseignée que pour l'état TB : 23 881 €. Les autres états ne sont pas cotés ; cote indicative, non constatée en vente.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/5_Marks_-_Treasury_of_German_New_Guinea_%281914%29.jpg",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": "123 x 82 mm",
+      "atelier": null,
+      "reference": "Pick 1"
+    },
+    "verification": "verifie",
+    "_req": 1914,
+    "imagePage": "https://commons.wikimedia.org/wiki/File:5_Marks_-_Treasury_of_German_New_Guinea_(1914).jpg",
+    "imageCredit": "The Treasury of German New Guinea — Public domain (Wikimedia Commons)",
+    "imageAlt": "5 Marks (Australian occupation; treasury note) — 1914 : photographie du type de pièce décrit"
   },
   {
     "id": "numista-2220-12266",
