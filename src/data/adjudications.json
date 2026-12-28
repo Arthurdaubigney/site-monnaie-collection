@@ -33090,6 +33090,43 @@
     }
   },
   {
+    "id": "drouot-36594804",
+    "slug": "1-000-000-de-marks-danzig-1923-nomisma-spa-drouot-36594804",
+    "titre": "1 000 000 de marks Danzig, 1923 — Nomisma Spa",
+    "categorie": "Billets du monde",
+    "pays": "Danzig",
+    "annee": 1923,
+    "type": "estimation",
+    "prixEstime": 100,
+    "sourceAdjudication": "Drouot — Nomisma Spa, vente du 3 février 2027, lot 2573",
+    "urlSource": "https://drouot.com/fr/l/36594804",
+    "dateVente": "2027-02-03",
+    "lot": "2573",
+    "grade": "BB",
+    "raisonTechnique": "Billet de 1 000 000 de marks émis en 1923 par la Ville libre de Dantzig en pleine hyperinflation, référencé Pick 24a. L'exemplaire décrit présente des plis et un numéro écrit au crayon ; il est classé BB. La photographie montre le même type de billet, de même millésime. Estimation de la maison de ventes : 100 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/DAN-24-Danzig-1MIL_Mark_%281923%29.jpg/960px-DAN-24-Danzig-1MIL_Mark_%281923%29.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:DAN-24-Danzig-1MIL_Mark_(1923).jpg",
+    "imageCredit": "National Museum of American History — Public domain (Wikimedia Commons)",
+    "imageAlt": "1 000 000 de marks Danzig, 1923 — Nomisma Spa : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": "Ville libre de Dantzig",
+      "reference": "Pick 24a"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Nomisma Spa",
+      "dateVente": "2027-02-03",
+      "lienLot": "https://drouot.com/fr/l/36594804",
+      "numeroLot": "2573",
+      "estimationBasse": 100,
+      "estimationHaute": 100
+    }
+  },
+  {
     "id": "drouot-36594805",
     "slug": "10-000-000-de-marks-danzig-1923-nomisma-spa-drouot-36594805",
     "titre": "10 000 000 de marks Danzig, 1923 — Nomisma Spa",
@@ -33272,6 +33309,42 @@
       "numeroLot": "133",
       "estimationBasse": 180,
       "estimationHaute": 240
+    }
+  },
+  {
+    "id": "drouot-36557044",
+    "slug": "souverain-or-george-v-1918-hutchinson-scott-drouot-36557044",
+    "titre": "Souverain or George V, 1918 — Hutchinson Scott",
+    "categorie": "Pièces du monde",
+    "pays": "Royaume-Uni",
+    "annee": 1918,
+    "type": "estimation",
+    "prixEstime": 590,
+    "sourceAdjudication": "Drouot — Hutchinson Scott, vente du 13 janvier 2027, lot 472",
+    "urlSource": "https://drouot.com/fr/l/36557044",
+    "dateVente": "2027-01-13",
+    "lot": "472",
+    "raisonTechnique": "Souverain en or 22 carats (7,98 g, environ 22 mm) du roi George V, millésime 1918, au revers de Saint Georges terrassant le dragon. Il est présenté avec un certificat d'authenticité, un étui doublé et un coffret de la maison Hattons de Londres. Le catalogue ne précise pas l'état de conservation. La photographie montre un exemplaire du même type, de millésime différent. Estimation de la maison de ventes : 590 € à 960 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/George_V_sovereign_MET_DP100407.jpg/960px-George_V_sovereign_MET_DP100407.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:George_V_sovereign_MET_DP100407.jpg",
+    "imageCredit": "Bertram Mackennal / Benedetto Pistrucci — CC0 (Wikimedia Commons)",
+    "imageAlt": "Souverain or George V, 1918 — Hutchinson Scott : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Or",
+      "poids": 7.98,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": "Londres",
+      "reference": "Spink 4006"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Hutchinson Scott",
+      "dateVente": "2027-01-13",
+      "lienLot": "https://drouot.com/fr/l/36557044",
+      "numeroLot": "472",
+      "estimationBasse": 590,
+      "estimationHaute": 960
     }
   }
 ]
