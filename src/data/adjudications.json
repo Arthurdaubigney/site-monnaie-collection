@@ -34382,5 +34382,79 @@
       "estimationBasse": 140,
       "estimationHaute": 240
     }
+  },
+  {
+    "id": "drouot-36594812",
+    "slug": "10-000-francs-genie-francais-1954-nomisma-spa-drouot-36594812",
+    "titre": "10 000 francs « Génie français », 1954 — Nomisma Spa",
+    "categorie": "Billets de France",
+    "pays": "France",
+    "annee": 1954,
+    "type": "estimation",
+    "prixEstime": 250,
+    "sourceAdjudication": "Drouot — Nomisma Spa, vente du 3 février 2027, lot 2581",
+    "urlSource": "https://drouot.com/fr/l/36594812",
+    "dateVente": "2027-02-03",
+    "lot": "2581",
+    "grade": "qSPL",
+    "raisonTechnique": "Billet de 10 000 francs de la Banque de France, type « Génie français », millésime 1954. Le catalogue de vente signale un billet pressé avec une petite entaille. La photographie montre un exemplaire du même type de billet, de millésime éventuellement différent. Estimation de la maison de ventes : 250 €.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/France_10000_francs_G%C3%A9nie_01.jpg/960px-France_10000_francs_G%C3%A9nie_01.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_10000_francs_G%C3%A9nie_01.jpg",
+    "imageCredit": "French Banknote Designers (No copyright) — Public domain (Wikimedia Commons)",
+    "imageAlt": "10 000 francs « Génie français », 1954 — Nomisma Spa : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": "Banque de France",
+      "reference": "Billet de 10 000 francs « Génie français », millésime 1954, référence n° 132 du catalogue de vente"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Nomisma Spa",
+      "dateVente": "2027-02-03",
+      "lienLot": "https://drouot.com/fr/l/36594812",
+      "numeroLot": "2581",
+      "estimationBasse": 250,
+      "estimationHaute": 250
+    }
+  },
+  {
+    "id": "drouot-36594813",
+    "slug": "300-francs-ceres-1938-nomisma-spa-drouot-36594813",
+    "titre": "300 francs Cérès, 1938 — Nomisma Spa",
+    "categorie": "Billets de France",
+    "pays": "France",
+    "annee": 1938,
+    "type": "estimation",
+    "prixEstime": 300,
+    "sourceAdjudication": "Drouot — Nomisma Spa, vente du 3 février 2027, lot 2582",
+    "urlSource": "https://drouot.com/fr/l/36594813",
+    "dateVente": "2027-02-03",
+    "lot": "2582",
+    "grade": "SPL+",
+    "raisonTechnique": "Billet de 300 francs de la Banque de France, type Cérès, millésime 1938 (Pick 87). Le catalogue de vente signale un billet bien imprimé avec une légère inscription au crayon en haut à gauche. La photographie montre le même type de billet, de même millésime. Estimation de la maison de ventes : 300 €.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/France_300_Francs-1938.jpg",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:France_300_Francs-1938.jpg",
+    "imageCredit": "Bank of France — Public domain (Wikimedia Commons)",
+    "imageAlt": "300 francs Cérès, 1938 — Nomisma Spa : photographie du type de pièce décrit",
+    "caracteristiques": {
+      "metal": "Papier",
+      "poids": null,
+      "diametre": null,
+      "dimensions": null,
+      "atelier": "Banque de France",
+      "reference": "Pick 87"
+    },
+    "verification": "verifie",
+    "drouot": {
+      "maison": "Nomisma Spa",
+      "dateVente": "2027-02-03",
+      "lienLot": "https://drouot.com/fr/l/36594813",
+      "numeroLot": "2582",
+      "estimationBasse": 300,
+      "estimationHaute": 300
+    }
   }
 ]
